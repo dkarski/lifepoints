@@ -26,6 +26,9 @@ These decisions are reflected in the application code through v1.2.1; earlier de
   contact on one screen without scrolling, then Privacy, Terms of use and Open source licenses, each on its own
   screen with a back arrow. A licence text opens as a document with the MMD scroll bar; Back returns to the same
   place in the list. This replaced the folded sections of one long About (InkApps review of 1.2.1, point 4).
+- Settings fits on one screen without scrolling: rows of 64 dp as in the template, with 8 dp above the table and
+  16 dp above the App heading (the template uses 16 and 32 dp; MMD 1.0.2 defines no list spacing). The spacing stays
+  the same when the pending Restart appears, so nothing jumps; the list then scrolls and Tip jar is below it, as in 1.2.1.
 
 The README and changelog describe the current feature scope. Source details live in `ui/GameCounterScreen.kt`,
 `ui/theme/AppTheme.kt`, `data/LifeSeries.kt`, and `data/SettingsStore.kt`, under

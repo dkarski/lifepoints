@@ -173,7 +173,7 @@ fun App(
                         contentPadding = padding,
                         // The table comes first, without a heading: the life and player tiles say what they are.
                         appSettings = {
-                            Column(Modifier.padding(top = 16.dp, end = 16.dp)) {
+                            Column(Modifier.padding(top = 8.dp, end = 16.dp)) {
                                 TableSettings(
                                     life = pendingLife ?: game.startingLife,
                                     onLifeSelect = { life ->

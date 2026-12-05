@@ -67,7 +67,8 @@ fun SettingsScreen(
         ) {
             appSettings?.let { content ->
                 content()
-                Spacer(Modifier.height(32.dp))
+                // Lifepoints: 16 dp instead of the template's 32 dp, so the whole list fits without scrolling (UI_DECISIONS).
+                Spacer(Modifier.height(16.dp))
                 SettingsSection(stringResource(R.string.settings_section_app)) // a heading only when there is another group
                 DottedDivider()
             }
