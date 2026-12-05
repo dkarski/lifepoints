@@ -15,7 +15,8 @@ export PROJECT_ROOT
 # App identity. The Kotlin namespace kept the earlier working name; the package is dev.dkarski.lifepoints.
 APP_ID="dev.dkarski.lifepoints"
 export APP_SLUG="lifepoints"
-export DEBUG_APP_ID="$APP_ID.debug"
+export DEBUG_APP_ID="${DEBUG_APP_ID:-$APP_ID.debug}" # UI tests: DEBUG_APP_ID=$APP_ID.test leaves the .debug data alone
+export TEST_APP_ID="$APP_ID.test" # gradlew -PtestInstall and minifiedTest
 export RELEASE_APP_ID="$APP_ID"
 export MAIN_ACTIVITY="dev.dkarski.tcglivecounter.MainActivity"
 

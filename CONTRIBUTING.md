@@ -24,6 +24,19 @@ python3 scripts/i18n_check.py
 ./gradlew :app:lintDebug :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease
 ```
 
+UI checks on a connected Kompakt run in a separate `.test` app, so the game and settings in the `.debug` and store
+builds stay untouched. Remove it afterwards with `adb uninstall dev.dkarski.lifepoints.test`.
+
+```sh
+./gradlew :app:installDebug -PtestInstall
+python3 scripts/uitest.py smoke                    # every shared screen opens, arrow and system Back return
+python3 scripts/upgrade_test.py v1.2.1             # update over an older version keeps the settings and the game
+DEBUG_APP_ID=dev.dkarski.lifepoints.test scripts/l10n_shots.sh pl fa   # screenshots per language, .test only
+./gradlew :app:assembleMinifiedTest                # release-mode (R8) build of the .test app
+```
+
+After a dependency change run `python3 scripts/licenses.py` and commit its outputs (see `docs/licenses/README.md`).
+
 The app targets the Mudita Kompakt (Android 12, API 31, 480×800 E Ink) and uses the
 [Mudita Mindful Design](https://central.sonatype.com/artifact/com.mudita/MMD) components. Keep it light: no new
 libraries or permissions without discussion first.
