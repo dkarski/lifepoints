@@ -63,6 +63,7 @@
     <string name="terms_liability">A jogszabályok által megengedett mértékben a fejlesztő (%1$s, %2$s) nem felel az alkalmazás használatából eredő károkért. Ez nem érinti a törvényes fogyasztói jogaidat.</string>
     <string name="licenses_intro">A Lifepoints ezekkel a nyílt forráskódú összetevőkkel készült:</string>
     <string name="license_text">A licenc szövege: %1$s</string>
+    <string name="runtime_libraries">Futtatókörnyezeti könyvtárak</string>
     <string name="legal_notes">A Lifepoints független alkalmazás. Nem kapcsolódik egyetlen gyűjthető kártyajáték-kiadóhoz sem, egyik sem támogatja, és nem tartalmaz harmadik féltől származó védjegyeket.</string>
     <string name="tip_jar_text">Tetszik a Lifepoints? Olvasd be a kódot egy másik telefonnal, és adj borravalót a Ko-fin. A borravaló önkéntes, és nem old fel semmit.</string>
     <string name="feature_players_3">3 játékos</string>

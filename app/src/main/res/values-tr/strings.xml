@@ -63,6 +63,7 @@
     <string name="terms_liability">Yasaların izin verdiği ölçüde geliştirici (%1$s, %2$s) uygulamanın kullanımından doğan zararlardan sorumlu değildir. Yasal tüketici haklarınız bundan etkilenmez.</string>
     <string name="licenses_intro">Lifepoints şu açık kaynak bileşenleriyle yapılmıştır:</string>
     <string name="license_text">Lisans metni: %1$s</string>
+    <string name="runtime_libraries">Çalışma zamanı kitaplıkları</string>
     <string name="legal_notes">Lifepoints bağımsız bir uygulamadır. Hiçbir koleksiyon kart oyunu yayıncısıyla bağlantılı değildir, onlar tarafından desteklenmez ve üçüncü taraf ticari markaları içermez.</string>
     <string name="tip_jar_text">Lifepoints\'i beğendiniz mi? Ko-fi üzerinden bahşiş bırakmak için kodu başka bir telefonla tarayın. Bahşişler isteğe bağlıdır ve hiçbir şeyin kilidini açmaz.</string>
     <string name="feature_players_3">3 oyuncu</string>

@@ -63,6 +63,7 @@
     <string name="terms_liability">Seadusega lubatud ulatuses ei vastuta arendaja (%1$s, %2$s) rakenduse kasutamisest tekkinud kahju eest. See ei mõjuta sinu seadusjärgseid tarbijaõigusi.</string>
     <string name="licenses_intro">Lifepoints on loodud nende avatud lähtekoodiga osadega:</string>
     <string name="license_text">Litsentsi tekst: %1$s</string>
+    <string name="runtime_libraries">Käitusteegid</string>
     <string name="legal_notes">Lifepoints on sõltumatu rakendus. See ei ole seotud ühegi kogumiskaardimängude kirjastajaga ega nende poolt heaks kiidetud ning ei sisalda kolmandate osapoolte kaubamärke.</string>
     <string name="tip_jar_text">Meeldib Lifepoints? Skanni kood teise telefoniga, et jätta Ko-fis jootraha. Jootraha on vabatahtlik ega ava midagi.</string>
     <string name="feature_players_3">3 mängijat</string>

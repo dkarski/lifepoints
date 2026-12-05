@@ -23,16 +23,17 @@ import dev.dkarski.tcglivecounter.ui.components.SecondaryLayout
 /**
  * The counter is the main screen. Its center button opens the Menu (Back to game, Restart, Settings).
  * Settings has the table (starting life, players) and the app settings; Language, About, TipJar and
- * ComingSoon (3/4 players) open from it.
+ * ComingSoon (3/4 players) open from it; About opens its Privacy, Terms and Licenses pages.
  */
-enum class Screen { Counter, Menu, Settings, ComingSoon, Language, About, TipJar }
+enum class Screen { Counter, Menu, Settings, ComingSoon, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
 /** Where Back goes from each screen; null = system Back (leaves the app; the game is already saved). */
-private fun Screen.parent(): Screen? = when (this) {
+internal fun Screen.parent(): Screen? = when (this) {
     Screen.Counter -> null
     Screen.Menu -> Screen.Counter
     Screen.Settings -> Screen.Menu
     Screen.ComingSoon, Screen.Language, Screen.About, Screen.TipJar -> Screen.Settings
+    Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> Screen.About
 }
 
 /**
@@ -86,6 +87,11 @@ fun App(
     }
     var emailAppAvailable by remember { mutableStateOf(hasEmailApp(context)) }
     var contactCopied by rememberSaveable { mutableStateOf(false) }
+    val contact = if (feedbackEnabled) {
+        ContactState(AppConfig.DEVELOPER_EMAIL, canOpenEmailApp = emailAppAvailable, copied = contactCopied)
+    } else {
+        null
+    }
 
     fun cancelRestart() {
         confirmingRestart = false
@@ -208,11 +214,7 @@ fun App(
                 Screen.About -> SecondaryLayout(title = stringResource(R.string.about_title), onBack = back) { padding ->
                     AboutScreen(
                         about = about,
-                        contact = if (feedbackEnabled) {
-                            ContactState(AppConfig.DEVELOPER_EMAIL, canOpenEmailApp = emailAppAvailable, copied = contactCopied)
-                        } else {
-                            null
-                        },
+                        contact = contact,
                         onContact = {
                             // The check can be stale (e-mail app removed meanwhile): fall back to copying.
                             if (!openContactEmail(context, AppConfig.CONTACT_SUBJECT)) emailAppAvailable = false
@@ -221,9 +223,27 @@ fun App(
                             copyDeveloperEmail(context)
                             contactCopied = true
                         },
+                        onPage = { page ->
+                            screen = when (page) {
+                                AboutPage.Privacy -> Screen.AboutPrivacy
+                                AboutPage.Terms -> Screen.AboutTerms
+                                AboutPage.Licenses -> Screen.AboutLicenses
+                            }
+                        },
                         contentPadding = padding,
                     )
                 }
+
+                Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> AboutPageScreen(
+                    page = when (screen) {
+                        Screen.AboutPrivacy -> AboutPage.Privacy
+                        Screen.AboutTerms -> AboutPage.Terms
+                        else -> AboutPage.Licenses
+                    },
+                    about = about,
+                    contact = contact,
+                    onBack = back,
+                )
 
                 Screen.TipJar -> SecondaryLayout(title = stringResource(R.string.about_tip_jar), onBack = back) { padding ->
                     TipJarScreen(url = TipJarQr.URL, contentPadding = padding)

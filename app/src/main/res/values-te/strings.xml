@@ -63,6 +63,7 @@
     <string name="terms_liability">చట్టం అనుమతించిన మేరకు, యాప్ వినియోగం వల్ల కలిగే నష్టానికి డెవలపర్ (%1$s, %2$s) బాధ్యులు కారు. దీని వల్ల వినియోగదారుగా మీ చట్టపరమైన హక్కులు ప్రభావితం కావు.</string>
     <string name="licenses_intro">Lifepoints ఈ ఓపెన్ సోర్స్ భాగాలతో రూపొందింది:</string>
     <string name="license_text">లైసెన్స్ పాఠం: %1$s</string>
+    <string name="runtime_libraries">రన్‌టైమ్ లైబ్రరీలు</string>
     <string name="legal_notes">Lifepoints ఒక స్వతంత్ర యాప్. ఇది ఏ ట్రేడింగ్ కార్డ్ గేమ్ ప్రచురణకర్తతోనూ అనుబంధం కలిగినది కాదు, వారిచే ఆమోదించబడినది కాదు, ఇందులో మూడవ పక్ష ట్రేడ్‌మార్క్‌లు లేవు.</string>
     <string name="tip_jar_text">Lifepoints నచ్చిందా? Ko-fiలో టిప్ ఇవ్వడానికి వేరే ఫోన్‌తో కోడ్‌ను స్కాన్ చేయండి. టిప్‌లు స్వచ్ఛందం, ఏదీ అన్‌లాక్ చేయవు.</string>
     <string name="feature_players_3">3 ఆటగాళ్లు</string>

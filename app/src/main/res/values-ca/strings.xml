@@ -63,6 +63,7 @@
     <string name="terms_liability">En la mesura que ho permeti la llei, el desenvolupador (%1$s, %2$s) no és responsable dels danys causats per l\'ús de l\'app. Els teus drets legals com a consumidor no es veuen afectats.</string>
     <string name="licenses_intro">Lifepoints està fet amb aquests components de codi obert:</string>
     <string name="license_text">Text de la llicència: %1$s</string>
+    <string name="runtime_libraries">Biblioteques d\'execució</string>
     <string name="legal_notes">Lifepoints és una app independent. No està afiliada ni avalada per cap editorial de jocs de cartes col·leccionables i no conté marques de tercers.</string>
     <string name="tip_jar_text">T\'agrada Lifepoints? Escaneja el codi amb un altre telèfon per deixar una propina a Ko-fi. Les propines són voluntàries i no desbloquegen res.</string>
     <string name="feature_players_3">3 jugadors</string>

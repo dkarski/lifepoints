@@ -63,6 +63,7 @@
     <string name="terms_liability">У межах, дозволених законом, розробник (%1$s, %2$s) не відповідає за шкоду від використання застосунку. Ваші законні права споживача при цьому не обмежуються.</string>
     <string name="licenses_intro">Lifepoints створено з використанням цих компонентів відкритого коду:</string>
     <string name="license_text">Текст ліцензії: %1$s</string>
+    <string name="runtime_libraries">Бібліотеки середовища виконання</string>
     <string name="legal_notes">Lifepoints — незалежний застосунок. Він не пов’язаний із жодним видавцем колекційних карткових ігор, не схвалений ними й не містить торговельних марок третіх осіб.</string>
     <string name="tip_jar_text">Подобається Lifepoints? Відскануйте код іншим телефоном, щоб залишити чайові на Ko-fi. Чайові добровільні й нічого не відкривають.</string>
     <string name="feature_players_3">3 гравці</string>

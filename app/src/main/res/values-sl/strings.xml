@@ -63,6 +63,7 @@
     <string name="terms_liability">V obsegu, ki ga dovoljuje zakon, razvijalec (%1$s, %2$s) ne odgovarja za škodo, nastalo z uporabo aplikacije. To ne vpliva na vaše zakonske pravice potrošnika.</string>
     <string name="licenses_intro">Lifepoints je narejen s temi odprtokodnimi deli:</string>
     <string name="license_text">Besedilo licence: %1$s</string>
+    <string name="runtime_libraries">Knjižnice izvajalnega okolja</string>
     <string name="legal_notes">Lifepoints je neodvisna aplikacija. Ni povezana z nobenim založnikom zbirateljskih igralnih kart niti je ti ne podpirajo in ne vsebuje blagovnih znamk tretjih oseb.</string>
     <string name="tip_jar_text">Vam je Lifepoints všeč? Skenirajte kodo z drugim telefonom in pustite napitnino na Ko-fi. Napitnine so prostovoljne in ničesar ne odklenejo.</string>
     <string name="feature_players_3">3 igralci</string>

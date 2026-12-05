@@ -63,6 +63,7 @@
     <string name="terms_liability">במידה המותרת בחוק, המפתח (%1$s, %2$s) אינו אחראי לנזק שנגרם משימוש באפליקציה. זכויות הצרכן שלך על פי חוק אינן נפגעות.</string>
     <string name="licenses_intro">Lifepoints בנויה עם רכיבי הקוד הפתוח האלה:</string>
     <string name="license_text">נוסח הרישיון: %1$s</string>
+    <string name="runtime_libraries">ספריות זמן ריצה</string>
     <string name="legal_notes">Lifepoints היא אפליקציה עצמאית. היא אינה קשורה לאף מו״ל של משחקי קלפים אספניים, אינה מאושרת על ידם ואינה מכילה סימני מסחר של צדדים שלישיים.</string>
     <string name="tip_jar_text">נהנים מ-Lifepoints? סרקו את הקוד בטלפון אחר כדי להשאיר טיפ ב-Ko-fi. טיפים הם וולונטריים ואינם פותחים דבר.</string>
     <string name="feature_players_3">3 שחקנים</string>

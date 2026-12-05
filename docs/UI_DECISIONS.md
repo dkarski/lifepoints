@@ -22,6 +22,10 @@ These decisions are reflected in the application code through v1.2.1; earlier de
 - Preserve localized labels and the player's left/right control orientation in all supported languages.
   Settings, About and Tip jar use the shared MMD layout conventions; product-specific DiceRoller experiments
   do not change these Lifepoints decisions.
+- About follows the Kompakt app template (December 2026): the app icon (AboutHeader.Icon), name, version and
+  contact on one screen without scrolling, then Privacy, Terms of use and Open source licenses, each on its own
+  screen with a back arrow. A licence text opens as a document with the MMD scroll bar; Back returns to the same
+  place in the list. This replaced the folded sections of one long About (InkApps review of 1.2.1, point 4).
 
 The README and changelog describe the current feature scope. Source details live in `ui/GameCounterScreen.kt`,
 `ui/theme/AppTheme.kt`, `data/LifeSeries.kt`, and `data/SettingsStore.kt`, under

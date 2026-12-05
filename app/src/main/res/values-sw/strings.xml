@@ -63,6 +63,7 @@
     <string name="terms_liability">Kwa kadiri sheria inavyoruhusu, msanidi (%1$s, %2$s) hawajibiki kwa madhara yatokanayo na matumizi ya programu. Haki zako za kisheria kama mtumiaji haziathiriwi.</string>
     <string name="licenses_intro">Lifepoints imejengwa kwa sehemu hizi za programu huria:</string>
     <string name="license_text">Maandishi ya leseni: %1$s</string>
+    <string name="runtime_libraries">Maktaba za utekelezaji</string>
     <string name="legal_notes">Lifepoints ni programu huru. Haihusiani na wala haiungwi mkono na mchapishaji yeyote wa michezo ya kadi za kukusanya na haina chapa za biashara za wengine.</string>
     <string name="tip_jar_text">Unapenda Lifepoints? Changanua msimbo kwa simu nyingine ili kuacha bakshishi kwenye Ko-fi. Bakshishi ni ya hiari na haifungui chochote.</string>
     <string name="feature_players_3">Wachezaji 3</string>

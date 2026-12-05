@@ -63,6 +63,7 @@
     <string name="terms_liability">Að því marki sem lög leyfa ber forritarinn (%1$s, %2$s) ekki ábyrgð á tjóni sem hlýst af notkun forritsins. Þetta hefur ekki áhrif á lögbundin neytendaréttindi þín.</string>
     <string name="licenses_intro">Lifepoints er byggt á þessum hlutum úr opnum hugbúnaði:</string>
     <string name="license_text">Texti leyfis: %1$s</string>
+    <string name="runtime_libraries">Keyrslusöfn</string>
     <string name="legal_notes">Lifepoints er sjálfstætt forrit. Það tengist engum útgefanda safnkortaspila, er ekki samþykkt af þeim og inniheldur engin vörumerki þriðja aðila.</string>
     <string name="tip_jar_text">Líkar þér Lifepoints? Skannaðu kóðann með öðrum síma til að gefa þjórfé á Ko-fi. Þjórfé er valfrjálst og opnar ekkert.</string>
     <string name="feature_players_3">3 leikmenn</string>
