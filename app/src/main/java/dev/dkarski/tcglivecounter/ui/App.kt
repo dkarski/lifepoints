@@ -1,7 +1,11 @@
 package dev.dkarski.tcglivecounter.ui
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
@@ -13,12 +17,18 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import com.mudita.mmd.components.buttons.ButtonMMD
+import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.tcglivecounter.AppConfig
 import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.data.AppLanguages
 import dev.dkarski.tcglivecounter.data.GameState
 import dev.dkarski.tcglivecounter.ui.components.SecondaryLayout
+import dev.dkarski.tcglivecounter.ui.components.TileHeight
 
 /**
  * The counter is the main screen. Its center button opens the Menu (Back to game, Restart, Settings).
@@ -148,27 +158,8 @@ fun App(
                 )
 
                 Screen.Settings -> SecondaryLayout(title = stringResource(R.string.settings_title), onBack = back) { padding ->
+                    val focusManager = LocalFocusManager.current
                     SettingsScreen(
-                        tableLife = pendingLife ?: game.startingLife,
-                        onTableLifeSelect = { life ->
-                            when {
-                                // Nothing to lose: the new table starts at once.
-                                !game.hasProgress -> {
-                                    if (life != game.startingLife) setGame(GameState.new(life, game.playerCount))
-                                    pendingLife = null
-                                }
-                                life == game.startingLife -> pendingLife = null
-                                else -> pendingLife = life
-                            }
-                        },
-                        onComingSoonPlayers = ::showComingSoon,
-                        pendingLife = pendingLife,
-                        // Restart in Settings opens the same confirmation as the menu, with the new starting life.
-                        onApplyTable = {
-                            confirmingFromSettings = true
-                            confirmingRestart = true
-                            screen = Screen.Menu
-                        },
                         vibration = vibration,
                         onVibrationChange = onVibrationChange,
                         languageName = AppLanguages.find(languageTag)?.nativeName
@@ -180,6 +171,42 @@ fun App(
                         },
                         onTipJar = if (TipJarQr.URL.isNotBlank()) { { screen = Screen.TipJar } } else null,
                         contentPadding = padding,
+                        // The table comes first, without a heading: the life and player tiles say what they are.
+                        appSettings = {
+                            Column(Modifier.padding(top = 16.dp, end = 16.dp)) {
+                                TableSettings(
+                                    life = pendingLife ?: game.startingLife,
+                                    onLifeSelect = { life ->
+                                        when {
+                                            // Nothing to lose: the new table starts at once.
+                                            !game.hasProgress -> {
+                                                if (life != game.startingLife) setGame(GameState.new(life, game.playerCount))
+                                                pendingLife = null
+                                            }
+                                            life == game.startingLife -> pendingLife = null
+                                            else -> pendingLife = life
+                                        }
+                                    },
+                                    onComingSoonPlayers = ::showComingSoon,
+                                )
+                            }
+                        },
+                        // While a table change waits for confirmation (the game has progress), Restart stays below
+                        // the list, named like the menu's Restart. It opens the same confirmation as the menu, with
+                        // the new starting life; leaving Settings drops the change. No animation (E Ink refreshes).
+                        bottomAction = if (pendingLife == null) null else { {
+                            ButtonMMD(
+                                onClick = {
+                                    focusManager.clearFocus()
+                                    confirmingFromSettings = true
+                                    confirmingRestart = true
+                                    screen = Screen.Menu
+                                },
+                                modifier = Modifier.fillMaxWidth().padding(16.dp).height(TileHeight),
+                            ) {
+                                TextMMD(stringResource(R.string.menu_restart), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            }
+                        } },
                     )
                 }
 
