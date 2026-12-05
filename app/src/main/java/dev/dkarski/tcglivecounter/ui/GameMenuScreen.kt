@@ -25,9 +25,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.buttons.ButtonMMD
+import com.mudita.mmd.components.buttons.OutlinedButtonMMD
 import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.tcglivecounter.R
-import dev.dkarski.tcglivecounter.ui.components.AppOutlinedButton
+import dev.dkarski.tcglivecounter.ui.theme.outlineBorder
 import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 
 private val MenuButtonHeight = 64.dp
@@ -124,7 +125,7 @@ private fun MenuButton(@StringRes text: Int, filled: Boolean, onClick: () -> Uni
     val label: @Composable () -> Unit = {
         TextMMD(stringResource(text), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
     }
-    if (filled) ButtonMMD(onClick = onClick, modifier = modifier) { label() } else AppOutlinedButton(onClick = onClick, modifier = modifier) { label() }
+    if (filled) ButtonMMD(onClick = onClick, modifier = modifier) { label() } else OutlinedButtonMMD(onClick = onClick, modifier = modifier, border = outlineBorder()) { label() }
 }
 
 @Preview(widthDp = 320, heightDp = 533)

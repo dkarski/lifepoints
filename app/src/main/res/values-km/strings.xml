@@ -63,6 +63,7 @@
     <string name="terms_liability">ក្នុងកម្រិតដែលច្បាប់អនុញ្ញាត អ្នកអភិវឌ្ឍ (%1$s, %2$s) មិនទទួលខុសត្រូវចំពោះការខូចខាតដែលបណ្ដាលមកពីការប្រើកម្មវិធីទេ។ សិទ្ធិស្របច្បាប់របស់អ្នកជាអ្នកប្រើប្រាស់មិនរងផលប៉ះពាល់ឡើយ។</string>
     <string name="licenses_intro">Lifepoints ត្រូវបានបង្កើតជាមួយផ្នែកកូដចំហទាំងនេះ៖</string>
     <string name="license_text">អត្ថបទអាជ្ញាប័ណ្ណ៖ %1$s</string>
+    <string name="runtime_libraries">បណ្ណាល័យពេលដំណើរការ</string>
     <string name="legal_notes">Lifepoints ជាកម្មវិធីឯករាជ្យ។ វាមិនពាក់ព័ន្ធ ឬទទួលការគាំទ្រពីអ្នកបោះពុម្ពហ្គេមកាតប្រមូលណាមួយទេ ហើយមិនមានពាណិជ្ជសញ្ញារបស់ភាគីទីបីឡើយ។</string>
     <string name="tip_jar_text">ចូលចិត្ត Lifepoints ទេ? ស្កេនកូដដោយទូរសព្ទផ្សេងដើម្បីផ្ដល់ទឹកតែនៅលើ Ko-fi។ ទឹកតែជាការស្ម័គ្រចិត្ត ហើយមិនដោះសោអ្វីទេ។</string>
     <string name="feature_players_3">អ្នកលេង 3 នាក់</string>

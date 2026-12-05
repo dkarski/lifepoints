@@ -63,6 +63,7 @@
     <string name="terms_liability">कानून द्वारा अनुमत सीमा तक डेवलपर (%1$s, %2$s) ऐप के उपयोग से हुए नुकसान के लिए ज़िम्मेदार नहीं है। इससे उपभोक्ता के रूप में आपके कानूनी अधिकार प्रभावित नहीं होते।</string>
     <string name="licenses_intro">Lifepoints इन ओपन सोर्स हिस्सों से बना है:</string>
     <string name="license_text">लाइसेंस का पाठ: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लाइब्रेरी</string>
     <string name="legal_notes">Lifepoints एक स्वतंत्र ऐप है। यह किसी भी ट्रेडिंग कार्ड गेम प्रकाशक से जुड़ा या समर्थित नहीं है और इसमें किसी तीसरे पक्ष के ट्रेडमार्क नहीं हैं।</string>
     <string name="tip_jar_text">Lifepoints पसंद आया? Ko-fi पर टिप देने के लिए कोड को दूसरे फ़ोन से स्कैन करें। टिप स्वैच्छिक है और कुछ भी अनलॉक नहीं करती।</string>
     <string name="feature_players_3">3 खिलाड़ी</string>

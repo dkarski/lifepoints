@@ -63,6 +63,7 @@
     <string name="terms_liability">சட்டம் அனுமதிக்கும் அளவுக்கு, ஆப்பைப் பயன்படுத்துவதால் ஏற்படும் சேதத்துக்கு டெவலப்பர் (%1$s, %2$s) பொறுப்பல்ல. நுகர்வோராக உங்கள் சட்ட உரிமைகள் பாதிக்கப்படாது.</string>
     <string name="licenses_intro">Lifepoints இந்த ஓப்பன் சோர்ஸ் பகுதிகளால் உருவானது:</string>
     <string name="license_text">உரிம உரை: %1$s</string>
+    <string name="runtime_libraries">இயக்க நேர நூலகங்கள்</string>
     <string name="legal_notes">Lifepoints ஒரு சுயாதீன ஆப். இது எந்த டிரேடிங் கார்டு கேம் வெளியீட்டாளருடனும் தொடர்புடையதோ அவர்களால் அங்கீகரிக்கப்பட்டதோ அல்ல, மூன்றாம் தரப்பு வர்த்தக முத்திரைகள் இதில் இல்லை.</string>
     <string name="tip_jar_text">Lifepoints பிடித்திருக்கிறதா? Ko-fi-இல் டிப்ஸ் தர வேறொரு ஃபோனால் குறியீட்டை ஸ்கேன் செய்யுங்கள். டிப்ஸ் விருப்பமானது, எதையும் திறக்காது.</string>
     <string name="feature_players_3">3 வீரர்கள்</string>

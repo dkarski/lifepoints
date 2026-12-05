@@ -63,6 +63,7 @@
     <string name="terms_liability">Soweit gesetzlich zulässig, haftet der Entwickler (%1$s, %2$s) nicht für Schäden durch die Nutzung der App. Deine gesetzlichen Verbraucherrechte bleiben unberührt.</string>
     <string name="licenses_intro">Lifepoints verwendet diese Open-Source-Bestandteile:</string>
     <string name="license_text">Lizenztext: %1$s</string>
+    <string name="runtime_libraries">Laufzeitbibliotheken</string>
     <string name="legal_notes">Lifepoints ist eine unabhängige App. Sie steht in keiner Verbindung zu einem Verlag von Sammelkartenspielen, wird von keinem unterstützt und enthält keine Marken Dritter.</string>
     <string name="tip_jar_text">Gefällt dir Lifepoints? Scanne den Code mit einem anderen Telefon, um auf Ko-fi Trinkgeld zu geben. Trinkgeld ist freiwillig und schaltet nichts frei.</string>
     <string name="feature_players_3">3 Spieler</string>

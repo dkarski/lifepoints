@@ -63,6 +63,7 @@
     <string name="terms_liability">Kiek leidžia įstatymai, kūrėjas (%1$s, %2$s) neatsako už žalą, patirtą naudojantis programėle. Tai neturi įtakos jūsų įstatyminėms vartotojo teisėms.</string>
     <string name="licenses_intro">Lifepoints sukurta naudojant šias atvirojo kodo dalis:</string>
     <string name="license_text">Licencijos tekstas: %1$s</string>
+    <string name="runtime_libraries">Vykdymo bibliotekos</string>
     <string name="legal_notes">Lifepoints yra nepriklausoma programėlė. Ji nesusijusi su jokiu kolekcionuojamų kortų žaidimų leidėju, jų neremiama ir neturi trečiųjų šalių prekių ženklų.</string>
     <string name="tip_jar_text">Patinka Lifepoints? Nuskaitykite kodą kitu telefonu ir palikite arbatpinigių Ko-fi. Arbatpinigiai yra savanoriški ir nieko neatrakina.</string>
     <string name="feature_players_3">3 žaidėjai</string>

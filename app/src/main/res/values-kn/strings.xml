@@ -63,6 +63,7 @@
     <string name="terms_liability">ಕಾನೂನು ಅನುಮತಿಸುವಷ್ಟು ಮಟ್ಟಿಗೆ, ಆ್ಯಪ್ ಬಳಕೆಯಿಂದಾದ ಹಾನಿಗೆ ಡೆವಲಪರ್ (%1$s, %2$s) ಹೊಣೆಯಲ್ಲ. ಇದು ಗ್ರಾಹಕರಾಗಿ ನಿಮ್ಮ ಕಾನೂನು ಹಕ್ಕುಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</string>
     <string name="licenses_intro">Lifepoints ಈ ಓಪನ್ ಸೋರ್ಸ್ ಭಾಗಗಳಿಂದ ನಿರ್ಮಿತವಾಗಿದೆ:</string>
     <string name="license_text">ಪರವಾನಗಿ ಪಠ್ಯ: %1$s</string>
+    <string name="runtime_libraries">ರನ್‌ಟೈಮ್ ಲೈಬ್ರರಿಗಳು</string>
     <string name="legal_notes">Lifepoints ಒಂದು ಸ್ವತಂತ್ರ ಆ್ಯಪ್. ಇದು ಯಾವುದೇ ಟ್ರೇಡಿಂಗ್ ಕಾರ್ಡ್ ಗೇಮ್ ಪ್ರಕಾಶಕರೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ ಅಥವಾ ಅವರಿಂದ ಅನುಮೋದಿತವಲ್ಲ ಮತ್ತು ಮೂರನೇ ಪಕ್ಷದ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳನ್ನು ಹೊಂದಿಲ್ಲ.</string>
     <string name="tip_jar_text">Lifepoints ಇಷ್ಟವಾಯಿತೇ? Ko-fi ನಲ್ಲಿ ಟಿಪ್ ನೀಡಲು ಬೇರೆ ಫೋನ್‌ನಿಂದ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಟಿಪ್ ಸ್ವಯಂಪ್ರೇರಿತ ಮತ್ತು ಏನನ್ನೂ ಅನ್‌ಲಾಕ್ ಮಾಡುವುದಿಲ್ಲ.</string>
     <string name="feature_players_3">3 ಆಟಗಾರರು</string>

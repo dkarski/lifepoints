@@ -20,9 +20,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.buttons.ButtonMMD
+import com.mudita.mmd.components.buttons.OutlinedButtonMMD
 import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.tcglivecounter.R
-import dev.dkarski.tcglivecounter.ui.components.AppOutlinedButton
+import dev.dkarski.tcglivecounter.ui.theme.outlineBorder
 import dev.dkarski.tcglivecounter.ui.components.TileHeight
 import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 
@@ -92,7 +93,7 @@ fun ComingSoonScreen(
                 textAlign = TextAlign.Center,
             )
             TextMMD(email, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
-            AppOutlinedButton(onClick = onCopyEmail, modifier = Modifier.fillMaxWidth().height(TileHeight)) {
+            OutlinedButtonMMD(onClick = onCopyEmail, modifier = Modifier.fillMaxWidth().height(TileHeight), border = outlineBorder()) {
                 TextMMD(
                     text = stringResource(if (feedback == FeedbackState.Copied) R.string.coming_soon_copied else R.string.coming_soon_copy),
                     style = MaterialTheme.typography.titleMedium,

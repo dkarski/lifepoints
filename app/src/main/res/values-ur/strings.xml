@@ -63,6 +63,7 @@
     <string name="terms_liability">قانون کی اجازت کی حد تک ڈیولپر (%1$s، %2$s) ایپ کے استعمال سے ہونے والے نقصان کا ذمہ دار نہیں۔ اس سے آپ کے قانونی صارف حقوق متاثر نہیں ہوتے۔</string>
     <string name="licenses_intro">Lifepoints ان اوپن سورس حصوں سے بنی ہے:</string>
     <string name="license_text">لائسنس کا متن: %1$s</string>
+    <string name="runtime_libraries">رن ٹائم لائبریریاں</string>
     <string name="legal_notes">Lifepoints ایک آزاد ایپ ہے۔ اس کا کسی بھی ٹریڈنگ کارڈ گیم پبلشر سے کوئی تعلق نہیں، نہ ہی وہ اس کی توثیق کرتے ہیں، اور اس میں کسی تیسرے فریق کے ٹریڈ مارک شامل نہیں۔</string>
     <string name="tip_jar_text">Lifepoints پسند آئی؟ Ko-fi پر ٹپ دینے کے لیے کوڈ کو دوسرے فون سے اسکین کریں۔ ٹپ اختیاری ہے اور کچھ بھی ان لاک نہیں کرتی۔</string>
     <string name="feature_players_3">3 کھلاڑی</string>

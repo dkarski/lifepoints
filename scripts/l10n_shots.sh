@@ -99,10 +99,9 @@ scroll_down() { adb shell input swipe 240 650 240 200 400; sleep "$WAIT"; }
 # One life lost on the bottom half, so the game has progress.
 progress() { tap_key "$1" counter_decrease "$(text_of "$1" player_name 1)"; }
 
-# About with one section expanded ($2: string key of the section), scrolled so its text is visible.
-about_section() {
+# One page of About ($2: string key of its row): Privacy, Terms of use (with the legal notes) or Licenses.
+about_page() {
   fresh "$1"; settings "$1"; scroll_down; tap_key "$1" settings_about; tap_key "$1" "$2"
-  adb shell input swipe 240 700 240 260 400; sleep "$WAIT"
   shot "$3"
 }
 
@@ -132,9 +131,10 @@ for L in "${LANGS[@]}"; do
   adb shell input swipe 240 200 240 650 400; sleep "$WAIT"
   tap_text "3 $(text_of "$L" soon)"; shot 13-players-coming-soon
   tap_key "$L" coming_soon_contact; shot 14-contact-no-email-app   # the emulator has no e-mail app
-  about_section "$L" about_privacy 15-about-privacy
-  about_section "$L" about_terms 16-about-terms
-  about_section "$L" about_licenses 17-about-licenses
-  about_section "$L" about_legal 18-about-legal
+  about_page "$L" about_privacy 15-about-privacy
+  about_page "$L" about_terms 16-about-terms
+  about_page "$L" about_licenses 17-about-licenses
+  adb shell input swipe 240 650 240 250 400; sleep "$WAIT"
+  tap_text "$(text_of "$L" license_text "$(text_of "$L" runtime_libraries)")"; shot 18-license-document
 done
 echo "Saved to $OUT_ROOT"

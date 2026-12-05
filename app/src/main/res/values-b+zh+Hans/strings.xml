@@ -63,6 +63,7 @@
     <string name="terms_liability">在法律允许的范围内，开发者（%1$s，%2$s）不对因使用本应用造成的损失承担责任。这不影响你作为消费者的法定权利。</string>
     <string name="licenses_intro">Lifepoints 使用了以下开源组件：</string>
     <string name="license_text">许可文本：%1$s</string>
+    <string name="runtime_libraries">运行时库</string>
     <string name="legal_notes">Lifepoints 是一款独立应用，与任何集换式卡牌游戏发行商均无关联，也未获其认可，且不包含任何第三方商标。</string>
     <string name="tip_jar_text">喜欢 Lifepoints 吗？用另一部手机扫描二维码，即可在 Ko-fi 上打赏。打赏完全自愿，不会解锁任何内容。</string>
     <string name="feature_players_3">3 名玩家</string>

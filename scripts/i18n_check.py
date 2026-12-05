@@ -27,7 +27,7 @@ SPECIAL = {"he": "iw", "id": "in", "zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant
 SHORT_LABELS = {
     "soon", "settings_title", "home_unit_life", "home_unit_players", "menu_continue", "menu_restart", "cancel",
     "settings_vibration", "settings_section_app",
-    "coming_soon_copy", "settings_language", "language_system_default", "settings_about", "about_tip_jar",
+    "coming_soon_copy", "settings_language", "language_system_default", "settings_about", "about_tip_jar", "back",
 }
 PLACEHOLDER = re.compile(r"%(\d+\$)?[sd]")
 

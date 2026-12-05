@@ -63,6 +63,7 @@
     <string name="terms_liability">Hangga\'t pinapayagan ng batas, hindi mananagot ang developer (%1$s, %2$s) sa pinsalang dulot ng paggamit ng app. Hindi naaapektuhan ang iyong mga karapatan bilang consumer ayon sa batas.</string>
     <string name="licenses_intro">Ginawa ang Lifepoints gamit ang mga open source na bahaging ito:</string>
     <string name="license_text">Teksto ng lisensya: %1$s</string>
+    <string name="runtime_libraries">Mga runtime library</string>
     <string name="legal_notes">Ang Lifepoints ay isang independiyenteng app. Hindi ito kaanib o inendorso ng anumang publisher ng trading card game at walang trademark ng iba.</string>
     <string name="tip_jar_text">Gusto mo ba ang Lifepoints? I-scan ang code gamit ang ibang telepono para mag-iwan ng tip sa Ko-fi. Boluntaryo ang mga tip at walang binubuksan.</string>
     <string name="feature_players_3">3 manlalaro</string>

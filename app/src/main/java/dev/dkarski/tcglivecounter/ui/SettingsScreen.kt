@@ -1,8 +1,6 @@
 package dev.dkarski.tcglivecounter.ui
 
 import androidx.annotation.DrawableRes
-import dev.dkarski.tcglivecounter.ui.components.TileHeight
-import com.mudita.mmd.components.buttons.ButtonMMD
 import com.mudita.mmd.components.switcher.SwitchMMD
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.platform.LocalFocusManager
@@ -18,6 +16,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.text.style.TextOverflow
@@ -29,6 +29,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -37,20 +39,12 @@ import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.ui.components.DottedDivider
 import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 
-/**
- * Settings, one scrolling screen. The table (starting life, players) comes first, without a heading, as it is used
- * most; the app settings follow under their heading.
- * While a table change waits for confirmation (the game has progress), [pendingLife] is set and a Restart button,
- * named like the menu's Restart, stays at the bottom outside the scrolling content and runs [onApplyTable], which
- * opens the same restart confirmation as the menu. Leaving Settings (Back) drops the change.
- */
+/** Rows of every list. MMD draws 65 to 80 dp; 64 dp shows one more row per E Ink page. */
+val ListRowHeight = 64.dp
+
+/** Common settings. App-specific controls precede the App section; actions stay below the scroll area. */
 @Composable
 fun SettingsScreen(
-    tableLife: Int,
-    onTableLifeSelect: (Int) -> Unit,
-    onComingSoonPlayers: (Feature) -> Unit,
-    pendingLife: Int?,
-    onApplyTable: () -> Unit,
     vibration: Boolean,
     onVibrationChange: (Boolean) -> Unit,
     languageName: String,
@@ -58,6 +52,8 @@ fun SettingsScreen(
     onAbout: () -> Unit,
     onTipJar: (() -> Unit)?,
     contentPadding: PaddingValues = PaddingValues(),
+    appSettings: (@Composable () -> Unit)? = null,
+    bottomAction: (@Composable () -> Unit)? = null,
 ) {
     val focusManager = LocalFocusManager.current
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
@@ -65,15 +61,18 @@ fun SettingsScreen(
             modifier = Modifier
                 .weight(1f)
                 .verticalScroll(rememberScrollState())
-                // Tapping empty space ends editing of the custom life.
+                // Tapping empty space ends editing of the domain fields.
                 .pointerInput(Unit) { detectTapGestures { focusManager.clearFocus() } }
-                .padding(horizontal = 16.dp, vertical = 16.dp),
+                .padding(start = 16.dp),
         ) {
-            // The table needs no heading: the life and player tiles say what they are.
-            TableSettings(life = tableLife, onLifeSelect = onTableLifeSelect, onComingSoonPlayers = onComingSoonPlayers)
-            Spacer(Modifier.height(32.dp))
-            SettingsSection(stringResource(R.string.settings_section_app))
-            DottedDivider()
+            appSettings?.let { content ->
+                content()
+                // Lifepoints: 16 dp instead of the template's 32 dp, so the whole list fits without scrolling (UI_DECISIONS).
+                Spacer(Modifier.height(16.dp))
+                SettingsSection(stringResource(R.string.settings_section_app)) // a heading only when there is another group
+                DottedDivider()
+            }
+            // The one switch first, then rows that open screens, so the list reads as one block of chevrons.
             SettingsSwitchRow(stringResource(R.string.settings_vibration), checked = vibration, onCheckedChange = onVibrationChange)
             DottedDivider()
             SettingsRow(stringResource(R.string.settings_language), onClick = onLanguage, value = languageName)
@@ -85,21 +84,13 @@ fun SettingsScreen(
                 DottedDivider()
             }
         }
-        if (pendingLife != null) {
-            // Appears at once, without animation (each animation frame is an E Ink refresh).
-            ButtonMMD(
-                onClick = { focusManager.clearFocus(); onApplyTable() },
-                modifier = Modifier.fillMaxWidth().padding(16.dp).height(TileHeight),
-            ) {
-                TextMMD(stringResource(R.string.menu_restart), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-            }
-        }
+        bottomAction?.invoke()
     }
 }
 
 /** A row with a switch; the whole row toggles it. */
 @Composable
-internal fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
+fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -110,7 +101,8 @@ internal fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange:
                 interactionSource = null,
                 indication = null,
             )
-            .padding(vertical = 8.dp),
+            .clearAndSetSemantics { contentDescription = label } // one node: the label with the switch state
+            .heightIn(min = ListRowHeight).padding(end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         TextMMD(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
@@ -121,13 +113,13 @@ internal fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange:
 
 /** Section heading (like "System" / "Information" in the system Settings). */
 @Composable
-internal fun SettingsSection(text: String) {
+fun SettingsSection(text: String) {
     TextMMD(text = text, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
     Spacer(Modifier.height(8.dp))
 }
 
 @Composable
-internal fun SettingsRow(
+fun SettingsRow(
     label: String,
     onClick: () -> Unit,
     @DrawableRes chevron: Int = R.drawable.ic_chevron_right,
@@ -137,7 +129,7 @@ internal fun SettingsRow(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick, role = Role.Button, interactionSource = null, indication = null)
-            .padding(vertical = 16.dp),
+            .heightIn(min = ListRowHeight).padding(end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         TextMMD(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
@@ -151,18 +143,12 @@ internal fun SettingsRow(
                 modifier = Modifier.padding(start = 12.dp, end = 4.dp).widthIn(max = 170.dp),
             )
         }
-        Icon(painterResource(chevron), contentDescription = null, tint = MaterialTheme.colorScheme.onSurface)
+        Icon(painterResource(chevron), contentDescription = null, modifier = Modifier.size(28.dp), tint = MaterialTheme.colorScheme.onSurface)
     }
-}
-
-@Preview(widthDp = 360, heightDp = 520, showBackground = true)
-@Composable
-private fun SettingsPreview() {
-    AppTheme { SettingsScreen(20, {}, {}, null, {}, true, {}, "English", {}, {}, {}) }
 }
 
 @Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable
-private fun SettingsPendingPreview() {
-    AppTheme { SettingsScreen(25, {}, {}, 30, {}, false, {}, "Polski", {}, {}, {}) }
+private fun SettingsPreview() {
+    AppTheme { SettingsScreen(true, {}, "English", {}, {}, null) }
 }

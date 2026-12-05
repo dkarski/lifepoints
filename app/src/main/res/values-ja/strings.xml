@@ -63,6 +63,7 @@
     <string name="terms_liability">法律で認められる範囲で、開発者（%1$s、%2$s）はアプリの使用により生じた損害について責任を負いません。消費者としての法的権利には影響しません。</string>
     <string name="licenses_intro">Lifepoints は次のオープンソースコンポーネントを使用しています：</string>
     <string name="license_text">ライセンス全文：%1$s</string>
+    <string name="runtime_libraries">ランタイムライブラリ</string>
     <string name="legal_notes">Lifepoints は独立したアプリです。トレーディングカードゲームの発行元とは一切関係がなく、承認も受けておらず、第三者の商標も含みません。</string>
     <string name="tip_jar_text">Lifepoints を気に入りましたか？別のスマートフォンでコードを読み取ると、Ko-fi でチップを送れます。チップは任意で、何も解除されません。</string>
     <string name="feature_players_3">3人</string>
