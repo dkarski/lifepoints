@@ -31,6 +31,13 @@ libraries or permissions without discussion first.
 English in `app/src/main/res/values/strings.xml` is the source for all 63 languages. To add or change a text, see
 [docs/TRANSLATIONS.md](docs/TRANSLATIONS.md).
 
+The Kotlin package `dev.dkarski.tcglivecounter` keeps the app's early working name. The application ID is
+`dev.dkarski.lifepoints`, and it must not change: updates are matched by it.
+
+The tip jar QR code is stored as data in `ui/TipJarQr.kt`, so the app needs no QR library. To change the link,
+regenerate the file with `python3 scripts/build_tip_jar_qr.py https://ko-fi.com/<name>` (needs `pip install qrcode`).
+An empty link hides the tip jar.
+
 ## Pull requests
 
 Pull requests are squash-merged. The title becomes the commit on `main` and, for `feat` and `fix`, a line in the
