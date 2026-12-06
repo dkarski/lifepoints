@@ -13,7 +13,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -23,10 +24,10 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.mudita.mmd.components.buttons.ButtonDefaultsMMD
 import com.mudita.mmd.components.buttons.ButtonMMD
 import com.mudita.mmd.components.buttons.OutlinedButtonMMD
 import com.mudita.mmd.components.text.TextMMD
-import dev.dkarski.tcglivecounter.ui.theme.muted
 import dev.dkarski.tcglivecounter.ui.theme.outlineBorder
 
 val TileHeight = 56.dp
@@ -40,7 +41,7 @@ private val TilePadding = PaddingValues(horizontal = 4.dp)
 /**
  * A selectable tile: filled when selected, outlined otherwise.
  * [caption] is a small line under the label (e.g. the unit "life"), so no separate section heading is needed.
- * [unavailable] marks an option that is not built yet (muted outline and text), still tappable.
+ * [unavailable] marks an option that is not built yet: a dotted outline instead of grey (E Ink), still tappable.
  * [icon] is shown alone when [label] is empty, or small after the caption (e.g. an edit pencil next to "life").
  * [description] replaces the spoken text (label and caption) for screen readers.
  */
@@ -63,7 +64,6 @@ fun ChoiceTile(
             role = Role.RadioButton
             contentDescription = description ?: listOfNotNull(label, caption).joinToString(" ")
         }
-    val textColor = if (unavailable) MaterialTheme.colorScheme.muted else Color.Unspecified
     val content: @Composable () -> Unit = {
         if (label.isEmpty() && icon != null) {
             Icon(painterResource(icon), contentDescription = null, tint = LocalContentColor.current, modifier = Modifier.size(28.dp))
@@ -73,12 +73,11 @@ fun ChoiceTile(
                     text = label,
                     style = if (caption != null) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
-                    color = textColor,
                     maxLines = 1,
                 )
                 if (caption != null) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        TextMMD(text = caption, style = MaterialTheme.typography.labelMedium, color = textColor, maxLines = 1)
+                        TextMMD(text = caption, style = MaterialTheme.typography.labelMedium, maxLines = 1)
                         if (icon != null) {
                             Icon(
                                 painterResource(icon),
@@ -95,10 +94,15 @@ fun ChoiceTile(
     if (selected) {
         ButtonMMD(onClick = onClick, modifier = tileModifier, contentPadding = TilePadding) { content() }
     } else {
+        val ink = MaterialTheme.colorScheme.onBackground
         OutlinedButtonMMD(
             onClick = onClick,
-            modifier = tileModifier,
-            border = outlineBorder(muted = unavailable),
+            modifier = if (unavailable) {
+                tileModifier.drawBehind { drawDottedBox(ink, Offset.Zero, size, ButtonDefaultsMMD.buttonCornerRadius) }
+            } else {
+                tileModifier
+            },
+            border = if (unavailable) null else outlineBorder(),
             contentPadding = TilePadding,
         ) { content() }
     }

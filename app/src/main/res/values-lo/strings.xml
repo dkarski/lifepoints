@@ -63,6 +63,7 @@
     <string name="terms_liability">ພາຍໃນຂອບເຂດທີ່ກົດໝາຍອະນຸຍາດ, ຜູ້ພັດທະນາ (%1$s, %2$s) ບໍ່ຮັບຜິດຊອບຕໍ່ຄວາມເສຍຫາຍຈາກການໃຊ້ແອັບ. ສິດທາງກົດໝາຍຂອງທ່ານໃນຖານະຜູ້ບໍລິໂພກບໍ່ໄດ້ຮັບຜົນກະທົບ.</string>
     <string name="licenses_intro">Lifepoints ສ້າງຂຶ້ນດ້ວຍສ່ວນປະກອບໂອເພັນຊອດເຫຼົ່ານີ້:</string>
     <string name="license_text">ຂໍ້ຄວາມໃບອະນຸຍາດ: %1$s</string>
+    <string name="runtime_libraries">ຄັງໂປຣແກຣມຣັນທາມ</string>
     <string name="legal_notes">Lifepoints ເປັນແອັບອິດສະຫຼະ. ມັນບໍ່ມີສ່ວນກ່ຽວຂ້ອງ ຫຼື ໄດ້ຮັບການຮັບຮອງຈາກຜູ້ຈັດພິມເກມບັດສະສົມໃດໆ ແລະ ບໍ່ມີເຄື່ອງໝາຍການຄ້າຂອງບຸກຄົນທີສາມ.</string>
     <string name="tip_jar_text">ມັກ Lifepoints ບໍ? ສະແກນລະຫັດດ້ວຍໂທລະສັບອື່ນເພື່ອໃຫ້ທິບໃນ Ko-fi. ທິບແມ່ນຕາມຄວາມສະໝັກໃຈ ແລະ ບໍ່ປົດລັອກຫຍັງ.</string>
     <string name="feature_players_3">ຜູ້ຫຼິ້ນ 3 ຄົນ</string>

@@ -63,6 +63,7 @@
     <string name="terms_liability">În măsura permisă de lege, dezvoltatorul (%1$s, %2$s) nu răspunde pentru daunele cauzate de utilizarea aplicației. Drepturile dvs. legale de consumator nu sunt afectate.</string>
     <string name="licenses_intro">Lifepoints este realizată cu aceste componente open source:</string>
     <string name="license_text">Textul licenței: %1$s</string>
+    <string name="runtime_libraries">Biblioteci de rulare</string>
     <string name="legal_notes">Lifepoints este o aplicație independentă. Nu este afiliată și nu este susținută de niciun editor de jocuri de cărți de colecție și nu conține mărci comerciale ale terților.</string>
     <string name="tip_jar_text">Vă place Lifepoints? Scanați codul cu alt telefon pentru a lăsa un bacșiș pe Ko-fi. Bacșișurile sunt voluntare și nu deblochează nimic.</string>
     <string name="feature_players_3">3 jucători</string>

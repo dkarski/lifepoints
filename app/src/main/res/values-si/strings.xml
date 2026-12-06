@@ -63,6 +63,7 @@
     <string name="terms_liability">නීතියෙන් ඉඩ දෙන තරමට, යෙදුම භාවිතයෙන් වන හානියට සංවර්ධකයා (%1$s, %2$s) වගකියන්නේ නැත. පාරිභෝගිකයෙකු ලෙස ඔබේ නීත්‍යනුකූල අයිතිවාසිකම්වලට මෙය බලපාන්නේ නැත.</string>
     <string name="licenses_intro">Lifepoints මෙම විවෘත මූලාශ්‍ර කොටස් සමඟ සාදා ඇත:</string>
     <string name="license_text">බලපත්‍ර පාඨය: %1$s</string>
+    <string name="runtime_libraries">ධාවන කාල පුස්තකාල</string>
     <string name="legal_notes">Lifepoints ස්වාධීන යෙදුමකි. එය කිසිදු එකතු කරන කාඩ්පත් ක්‍රීඩා ප්‍රකාශකයෙකු සමඟ සම්බන්ධ නැති අතර ඔවුන් විසින් අනුමත කර නැත, තෙවන පාර්ශ්ව වෙළඳ ලකුණු ද එහි නැත.</string>
     <string name="tip_jar_text">Lifepoints ඔබට කැමතිද? Ko-fi හි ටිප් එකක් තැබීමට වෙනත් දුරකථනයකින් කේතය ස්කෑන් කරන්න. ටිප් ස්වේච්ඡාවෙන් වන අතර කිසිවක් අගුළු නොහරී.</string>
     <string name="feature_players_3">ක්‍රීඩකයන් 3</string>

@@ -63,6 +63,7 @@
     <string name="terms_liability">ภายในขอบเขตที่กฎหมายอนุญาต ผู้พัฒนา (%1$s, %2$s) ไม่รับผิดชอบต่อความเสียหายจากการใช้แอป สิทธิตามกฎหมายของคุณในฐานะผู้บริโภคจะไม่ได้รับผลกระทบ</string>
     <string name="licenses_intro">Lifepoints สร้างขึ้นด้วยส่วนประกอบโอเพนซอร์สเหล่านี้:</string>
     <string name="license_text">ข้อความสัญญาอนุญาต: %1$s</string>
+    <string name="runtime_libraries">ไลบรารีรันไทม์</string>
     <string name="legal_notes">Lifepoints เป็นแอปอิสระ ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจากผู้จัดจำหน่ายเกมการ์ดสะสมรายใด และไม่มีเครื่องหมายการค้าของบุคคลที่สาม</string>
     <string name="tip_jar_text">ชอบ Lifepoints ไหม สแกนโค้ดด้วยโทรศัพท์อีกเครื่องเพื่อให้ทิปบน Ko-fi ทิปเป็นไปโดยสมัครใจและไม่ปลดล็อกสิ่งใด</string>
     <string name="feature_players_3">ผู้เล่น 3 คน</string>

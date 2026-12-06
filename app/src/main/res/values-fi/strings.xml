@@ -63,6 +63,7 @@
     <string name="terms_liability">Lain sallimissa rajoissa kehittäjä (%1$s, %2$s) ei vastaa sovelluksen käytöstä aiheutuvista vahingoista. Tämä ei vaikuta lakisääteisiin kuluttajan oikeuksiisi.</string>
     <string name="licenses_intro">Lifepoints on tehty näillä avoimen lähdekoodin osilla:</string>
     <string name="license_text">Lisenssin teksti: %1$s</string>
+    <string name="runtime_libraries">Ajonaikaiset kirjastot</string>
     <string name="legal_notes">Lifepoints on itsenäinen sovellus. Se ei liity mihinkään keräilykorttipelien julkaisijaan eikä ole minkään julkaisijan hyväksymä, eikä se sisällä kolmansien osapuolten tavaramerkkejä.</string>
     <string name="tip_jar_text">Pidätkö Lifepointsista? Skannaa koodi toisella puhelimella ja jätä juomaraha Ko-fihin. Juomarahat ovat vapaaehtoisia eivätkä avaa mitään.</string>
     <string name="feature_players_3">3 pelaajaa</string>

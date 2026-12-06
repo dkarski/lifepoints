@@ -89,6 +89,7 @@
     <string name="terms_liability">To the extent permitted by law, the developer (%1$s, %2$s) is not liable for damage caused by using the app. Your statutory consumer rights are not affected.</string>
     <string name="licenses_intro">Lifepoints is built with these open source parts:</string>
     <string name="license_text">License text: %1$s</string>
+    <string name="runtime_libraries">Runtime libraries</string>
     <string name="legal_notes">Lifepoints is an independent app. It is not affiliated with or endorsed by any trading card game publisher and contains no third-party trademarks.</string>
     <string name="tip_jar_text">Enjoying Lifepoints? Scan the code with another phone to leave a tip on Ko-fi. Tips are voluntary and unlock nothing.</string>
     <string name="feature_players_3">3 players</string>

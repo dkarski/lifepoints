@@ -18,3 +18,6 @@ screenshots/
 .env.*
 !store/screenshots/
 docs/i18n/gallery.html
+
+__pycache__/
+*.py[cod]

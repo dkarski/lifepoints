@@ -63,6 +63,7 @@
     <string name="terms_liability">V rozsahu povolenom zákonom vývojár (%1$s, %2$s) nezodpovedá za škody spôsobené používaním aplikácie. Vaše zákonné práva spotrebiteľa tým nie sú dotknuté.</string>
     <string name="licenses_intro">Lifepoints využíva tieto časti open source:</string>
     <string name="license_text">Text licencie: %1$s</string>
+    <string name="runtime_libraries">Knižnice runtime</string>
     <string name="legal_notes">Lifepoints je nezávislá aplikácia. Nie je spojená so žiadnym vydavateľom zberateľských kartových hier ani ním podporovaná a neobsahuje ochranné známky tretích strán.</string>
     <string name="tip_jar_text">Páči sa vám Lifepoints? Naskenujte kód iným telefónom a nechajte prepitné na Ko-fi. Prepitné je dobrovoľné a nič neodomyká.</string>
     <string name="feature_players_3">3 hráči</string>
