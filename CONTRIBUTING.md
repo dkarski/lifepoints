@@ -88,8 +88,11 @@ Releases are made by GitHub Actions only. The version lives in `version.txt`. `v
 1. After each merge to `main`, the Release workflow updates a pull request named `chore(release): vX.Y.Z` with
    the next version and the new `CHANGELOG.md` section.
 2. Review the version and the changelog. The section becomes the release notes.
-3. Squash-merge the release pull request. CI does not run on it, so use the administrator bypass.
-4. The workflow tags the commit, creates a draft release, builds and signs the APK, and verifies the signing
+3. Pull requests opened by the bot do not trigger CI. Run *Actions > CI > Run workflow* on the release branch
+   (`release-please--branches--main--components--lifepoints`), wait for the `Build` check, then squash-merge the
+   release pull request. This merge is the release decision.
+4. The workflow tags the commit and creates a draft release. On the tagged commit it runs the translation check,
+   lint and unit tests, then builds the APK without the key. A separate job signs it and verifies the signing
    certificate, package name, `versionName` and `versionCode`. It then attaches `lifepoints-X.Y.Z.apk` with its
    `.sha256` file and publishes the release.
 

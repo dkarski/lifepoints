@@ -5,6 +5,8 @@ on:
     branches: [main]
   push:
     branches: [main]
+  # Pull requests opened by release-please do not trigger CI: run it by hand on the release branch before merging.
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -14,9 +16,11 @@ permissions:
   contents: read
 
 jobs:
+  # The pull request title becomes the squash commit on main and, for feat/fix/perf, a changelog line
+  # (see CONTRIBUTING.md "Pull requests"). Release pull requests have a fixed title from release-please.
   pr-title:
     name: PR title
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && !startsWith(github.head_ref, 'release-please--')
     runs-on: ubuntu-24.04
     permissions:
       pull-requests: read
@@ -44,6 +48,7 @@ jobs:
             The subject "{subject}" must start with a capital letter and have no final period,
             for example: feat: Three-player games were added
 
+  # "Build" is the status check that the main branch rule requires; keep the name.
   build:
     name: Build
     runs-on: ubuntu-24.04
