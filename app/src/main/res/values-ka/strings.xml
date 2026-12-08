@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s: სიცოცხლის შემცირება</string>
     <string name="counter_increase_10">%1$s: სიცოცხლის გაზრდა 10-ით</string>
     <string name="counter_decrease_10">%1$s: სიცოცხლის შემცირება 10-ით</string>
+    <string name="counter_life">%1$s, %2$s სიცოცხლე</string>
     <string name="counter_series">ცვლილება: %1$s</string>
     <string name="counter_open_menu">თამაშის მენიუ</string>
     <string name="menu_continue">თამაშის გაგრძელება</string>

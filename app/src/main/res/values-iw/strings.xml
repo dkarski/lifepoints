@@ -13,6 +13,7 @@
     <string name="counter_decrease">הורד חיים ל%1$s</string>
     <string name="counter_increase_10">הוסף 10 חיים ל%1$s</string>
     <string name="counter_decrease_10">הורד 10 חיים ל%1$s</string>
+    <string name="counter_life">%1$s, חיים: %2$s</string>
     <string name="counter_series">שינוי: %1$s</string>
     <string name="counter_open_menu">תפריט משחק</string>
     <string name="menu_continue">המשך משחק</string>

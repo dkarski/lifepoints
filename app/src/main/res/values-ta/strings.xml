@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s உயிரைக் குறை</string>
     <string name="counter_increase_10">%1$s உயிரை 10 கூட்டு</string>
     <string name="counter_decrease_10">%1$s உயிரை 10 குறை</string>
+    <string name="counter_life">%1$s, உயிர்: %2$s</string>
     <string name="counter_series">மாற்றம்: %1$s</string>
     <string name="counter_open_menu">ஆட்ட மெனு</string>
     <string name="menu_continue">ஆட்டத்தைத் தொடர்</string>

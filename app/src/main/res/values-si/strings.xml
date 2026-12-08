@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s ගේ ජීවිත අඩු කරන්න</string>
     <string name="counter_increase_10">%1$s ගේ ජීවිත 10කින් වැඩි කරන්න</string>
     <string name="counter_decrease_10">%1$s ගේ ජීවිත 10කින් අඩු කරන්න</string>
+    <string name="counter_life">%1$s, ජීවිත: %2$s</string>
     <string name="counter_series">වෙනස: %1$s</string>
     <string name="counter_open_menu">ක්‍රීඩා මෙනුව</string>
     <string name="menu_continue">ක්‍රීඩාව දිගටම</string>

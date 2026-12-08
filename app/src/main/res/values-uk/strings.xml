@@ -13,6 +13,7 @@
     <string name="counter_decrease">Відняти життя: %1$s</string>
     <string name="counter_increase_10">Додати 10 життів: %1$s</string>
     <string name="counter_decrease_10">Відняти 10 життів: %1$s</string>
+    <string name="counter_life">%1$s, життя: %2$s</string>
     <string name="counter_series">Зміна: %1$s</string>
     <string name="counter_open_menu">Меню гри</string>
     <string name="menu_continue">Продовжити гру</string>

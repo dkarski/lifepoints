@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s ၏ အသက်ကို လျှော့ပါ</string>
     <string name="counter_increase_10">%1$s ၏ အသက်ကို 10 တိုးပါ</string>
     <string name="counter_decrease_10">%1$s ၏ အသက်ကို 10 လျှော့ပါ</string>
+    <string name="counter_life">%1$s, အသက်- %2$s</string>
     <string name="counter_series">အပြောင်းအလဲ- %1$s</string>
     <string name="counter_open_menu">ဂိမ်းမီနူး</string>
     <string name="menu_continue">ဆက်ကစားပါ</string>

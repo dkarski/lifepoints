@@ -13,6 +13,7 @@
     <string name="counter_decrease">Μείωση ζωών: %1$s</string>
     <string name="counter_increase_10">Αύξηση ζωών κατά 10: %1$s</string>
     <string name="counter_decrease_10">Μείωση ζωών κατά 10: %1$s</string>
+    <string name="counter_life">%1$s, ζωές: %2$s</string>
     <string name="counter_series">Αλλαγή: %1$s</string>
     <string name="counter_open_menu">Μενού παιχνιδιού</string>
     <string name="menu_continue">Συνέχεια παιχνιδιού</string>

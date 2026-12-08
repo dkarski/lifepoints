@@ -15,6 +15,7 @@
     <string name="counter_decrease">Zmniejsz życie: %1$s</string>
     <string name="counter_increase_10">Zwiększ życie o 10: %1$s</string>
     <string name="counter_decrease_10">Zmniejsz życie o 10: %1$s</string>
+    <string name="counter_life">%1$s, %2$s życia</string>
     <string name="counter_series">Zmiana: %1$s</string>
     <string name="counter_open_menu">Menu gry</string>
 

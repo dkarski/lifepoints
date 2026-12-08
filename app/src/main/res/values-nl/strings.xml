@@ -13,6 +13,7 @@
     <string name="counter_decrease">Levens van %1$s verlagen</string>
     <string name="counter_increase_10">Levens van %1$s met 10 verhogen</string>
     <string name="counter_decrease_10">Levens van %1$s met 10 verlagen</string>
+    <string name="counter_life">%1$s, levens: %2$s</string>
     <string name="counter_series">Wijziging: %1$s</string>
     <string name="counter_open_menu">Spelmenu</string>
     <string name="menu_continue">Spel hervatten</string>

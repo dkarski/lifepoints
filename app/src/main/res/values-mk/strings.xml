@@ -13,6 +13,7 @@
     <string name="counter_decrease">Одземи живот: %1$s</string>
     <string name="counter_increase_10">Додај 10 животи: %1$s</string>
     <string name="counter_decrease_10">Одземи 10 животи: %1$s</string>
+    <string name="counter_life">%1$s, животи: %2$s</string>
     <string name="counter_series">Промена: %1$s</string>
     <string name="counter_open_menu">Мени на играта</string>
     <string name="menu_continue">Продолжи ја играта</string>

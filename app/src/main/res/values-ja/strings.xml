@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$sのライフを減らす</string>
     <string name="counter_increase_10">%1$sのライフを10増やす</string>
     <string name="counter_decrease_10">%1$sのライフを10減らす</string>
+    <string name="counter_life">%1$s、ライフ：%2$s</string>
     <string name="counter_series">変化：%1$s</string>
     <string name="counter_open_menu">ゲームメニュー</string>
     <string name="menu_continue">ゲームを続ける</string>

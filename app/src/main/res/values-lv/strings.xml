@@ -13,6 +13,7 @@
     <string name="counter_decrease">Samazināt dzīvības: %1$s</string>
     <string name="counter_increase_10">Palielināt dzīvības par 10: %1$s</string>
     <string name="counter_decrease_10">Samazināt dzīvības par 10: %1$s</string>
+    <string name="counter_life">%1$s, dzīvības: %2$s</string>
     <string name="counter_series">Izmaiņas: %1$s</string>
     <string name="counter_open_menu">Spēles izvēlne</string>
     <string name="menu_continue">Turpināt spēli</string>

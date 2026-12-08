@@ -13,6 +13,7 @@
     <string name="counter_decrease">Mindsk liv for %1$s</string>
     <string name="counter_increase_10">Øg liv for %1$s med 10</string>
     <string name="counter_decrease_10">Mindsk liv for %1$s med 10</string>
+    <string name="counter_life">%1$s, %2$s liv</string>
     <string name="counter_series">Ændring: %1$s</string>
     <string name="counter_open_menu">Spilmenu</string>
     <string name="menu_continue">Fortsæt spil</string>

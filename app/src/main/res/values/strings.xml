@@ -20,7 +20,12 @@
     <!-- Screen reader actions on the buttons: what holding a button does (10 per step). -->
     <string name="counter_increase_10">Increase life of %1$s by 10</string>
     <string name="counter_decrease_10">Decrease life of %1$s by 10</string>
-    <!-- Screen reader label of the indicator above the life total. %1$s: the change, for example +3 or −10. -->
+    <!-- Screen reader label of a life total (the number itself has no visible label). %1$s: player_name, %2$s: the
+         life total, for example 20 or -5. Number and unit as players say it ("22 life"), where the unit does not
+         change with the number; otherwise a label and the number ("life: 22"), so no plural forms are needed. -->
+    <string name="counter_life">%1$s, %2$s life</string>
+    <!-- Appended to counter_life during a series ("Player 1, 23 life, Change: +3"). %1$s: the change, for example
+         +3 or -10. -->
     <string name="counter_series">Change: %1$s</string>
     <string name="counter_open_menu">Game menu</string>
 

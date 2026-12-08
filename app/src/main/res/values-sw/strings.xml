@@ -13,6 +13,7 @@
     <string name="counter_decrease">Punguza maisha ya %1$s</string>
     <string name="counter_increase_10">Ongeza maisha ya %1$s kwa 10</string>
     <string name="counter_decrease_10">Punguza maisha ya %1$s kwa 10</string>
+    <string name="counter_life">%1$s, maisha: %2$s</string>
     <string name="counter_series">Badiliko: %1$s</string>
     <string name="counter_open_menu">Menyu ya mchezo</string>
     <string name="menu_continue">Endelea na mchezo</string>
