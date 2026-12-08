@@ -13,6 +13,7 @@
     <string name="counter_decrease">Vähenda elusid: %1$s</string>
     <string name="counter_increase_10">Suurenda elusid 10 võrra: %1$s</string>
     <string name="counter_decrease_10">Vähenda elusid 10 võrra: %1$s</string>
+    <string name="counter_life">%1$s, elu: %2$s</string>
     <string name="counter_series">Muutus: %1$s</string>
     <string name="counter_open_menu">Mängumenüü</string>
     <string name="menu_continue">Jätka mängu</string>

@@ -13,6 +13,7 @@
     <string name="counter_decrease">کاهش جان %1$s</string>
     <string name="counter_increase_10">افزایش ۱۰ جان %1$s</string>
     <string name="counter_decrease_10">کاهش ۱۰ جان %1$s</string>
+    <string name="counter_life">%1$s، %2$s جان</string>
     <string name="counter_series">تغییر: %1$s</string>
     <string name="counter_open_menu">منوی بازی</string>
     <string name="menu_continue">ادامه بازی</string>

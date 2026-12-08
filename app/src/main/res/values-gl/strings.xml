@@ -13,6 +13,7 @@
     <string name="counter_decrease">Reducir as vidas de %1$s</string>
     <string name="counter_increase_10">Aumentar 10 vidas de %1$s</string>
     <string name="counter_decrease_10">Reducir 10 vidas de %1$s</string>
+    <string name="counter_life">%1$s, vidas: %2$s</string>
     <string name="counter_series">Cambio: %1$s</string>
     <string name="counter_open_menu">Menú da partida</string>
     <string name="menu_continue">Continuar partida</string>

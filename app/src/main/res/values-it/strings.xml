@@ -13,6 +13,7 @@
     <string name="counter_decrease">Diminuisci i punti vita di %1$s</string>
     <string name="counter_increase_10">Aumenta di 10 i punti vita di %1$s</string>
     <string name="counter_decrease_10">Diminuisci di 10 i punti vita di %1$s</string>
+    <string name="counter_life">%1$s, punti vita: %2$s</string>
     <string name="counter_series">Variazione: %1$s</string>
     <string name="counter_open_menu">Menu partita</string>
     <string name="menu_continue">Continua partita</string>

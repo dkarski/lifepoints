@@ -13,6 +13,7 @@
     <string name="counter_decrease">Minnka líf: %1$s</string>
     <string name="counter_increase_10">Auka líf um 10: %1$s</string>
     <string name="counter_decrease_10">Minnka líf um 10: %1$s</string>
+    <string name="counter_life">%1$s, %2$s líf</string>
     <string name="counter_series">Breyting: %1$s</string>
     <string name="counter_open_menu">Leikjavalmynd</string>
     <string name="menu_continue">Halda leik áfram</string>

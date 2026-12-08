@@ -13,6 +13,7 @@
     <string name="counter_decrease">បន្ថយជីវិតរបស់ %1$s</string>
     <string name="counter_increase_10">បង្កើនជីវិតរបស់ %1$s 10</string>
     <string name="counter_decrease_10">បន្ថយជីវិតរបស់ %1$s 10</string>
+    <string name="counter_life">%1$s, ជីវិត៖ %2$s</string>
     <string name="counter_series">ការផ្លាស់ប្ដូរ៖ %1$s</string>
     <string name="counter_open_menu">ម៉ឺនុយហ្គេម</string>
     <string name="menu_continue">លេងបន្ត</string>

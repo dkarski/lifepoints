@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s: өмірді азайту</string>
     <string name="counter_increase_10">%1$s: өмірді 10-ға көбейту</string>
     <string name="counter_decrease_10">%1$s: өмірді 10-ға азайту</string>
+    <string name="counter_life">%1$s, %2$s өмір</string>
     <string name="counter_series">Өзгеріс: %1$s</string>
     <string name="counter_open_menu">Ойын мәзірі</string>
     <string name="menu_continue">Ойынды жалғастыру</string>

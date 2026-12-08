@@ -13,6 +13,7 @@
     <string name="counter_decrease">Ubrať život: %1$s</string>
     <string name="counter_increase_10">Pridať 10 životov: %1$s</string>
     <string name="counter_decrease_10">Ubrať 10 životov: %1$s</string>
+    <string name="counter_life">%1$s, životy: %2$s</string>
     <string name="counter_series">Zmena: %1$s</string>
     <string name="counter_open_menu">Ponuka hry</string>
     <string name="menu_continue">Pokračovať v hre</string>

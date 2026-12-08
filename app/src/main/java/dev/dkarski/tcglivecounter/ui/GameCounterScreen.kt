@@ -1,6 +1,9 @@
 package dev.dkarski.tcglivecounter.ui
 
+import android.content.Context
 import android.os.SystemClock
+import android.view.View
+import android.view.accessibility.AccessibilityManager
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -49,11 +52,14 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.isTraversalGroup
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.traversalIndex
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -78,6 +84,10 @@ import kotlinx.coroutines.delay
  * Player 1 sits at the bottom edge; Player 2's half is rotated 180° so it reads from the top edge.
  * Each half: the change indicator of the current series, then − life +. A tap changes life by 1, a hold by 10 per
  * step. [onLifeChange] applies a change and returns the applied amount (less at a life limit).
+ *
+ * Screen readers: each half is read as its life total with the player and, during a series, the change, then − and +;
+ * Player 1 first, then Player 2 and the menu. After changes stop for [ANNOUNCE_DELAY_MS], the half's current state is
+ * announced once, so quick taps never queue outdated numbers. Nothing is announced without a screen reader.
  */
 @Composable
 fun GameCounterScreen(
@@ -96,7 +106,10 @@ fun GameCounterScreen(
 
     // The current series per player. Not saved: leaving the counter (menu, app closed) ends every series.
     val series = remember { mutableStateListOf<LifeSeries?>().apply { repeat(lives.size) { add(null) } } }
+    // Counts change attempts per player, also at a life limit, where the announcement repeats the unchanged total.
+    val attempts = remember { mutableStateListOf<Int>().apply { repeat(lives.size) { add(0) } } }
     val change: (player: Int, delta: Int, haptic: Haptic) -> Unit = { player, delta, haptic ->
+        attempts[player]++
         val applied = onLifeChange(player, delta)
         if (applied != 0) {
             series[player] = LifeSeries.record(series[player], applied, SystemClock.uptimeMillis())
@@ -115,21 +128,23 @@ fun GameCounterScreen(
                 colors = TopPlayerColors,
                 life = lives[1],
                 series = series[1],
+                attempts = attempts[1],
                 onSeriesEnd = { series[1] = null },
                 onChange = { delta, haptic -> change(1, delta, haptic) },
-                modifier = Modifier.weight(1f).rotate(180f),
+                modifier = Modifier.weight(1f).rotate(180f).semantics { traversalIndex = 1f },
             )
             PlayerPanel(
                 player = 0,
                 colors = BottomPlayerColors,
                 life = lives[0],
                 series = series[0],
+                attempts = attempts[0],
                 onSeriesEnd = { series[0] = null },
                 onChange = { delta, haptic -> change(0, delta, haptic) },
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).semantics { traversalIndex = 0f },
             )
         }
-        MenuButton(onClick = onMenu, modifier = Modifier.align(Alignment.Center))
+        MenuButton(onClick = onMenu, modifier = Modifier.align(Alignment.Center).semantics { traversalIndex = 2f })
     }
 }
 
@@ -160,11 +175,24 @@ private fun PlayerPanel(
     colors: PlayerColors,
     life: Int,
     series: LifeSeries?,
+    attempts: Int,
     onSeriesEnd: () -> Unit,
     onChange: (delta: Int, haptic: Haptic) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val name = stringResource(R.string.player_name, player + 1)
+    // Screen reader text of the half: "Player 1, 23 life, Change: +3". The indicator has no node of its own, so the
+    // change is never a separate stop that disappears when the series ends.
+    val lifeDescription = stringResource(R.string.counter_life, name, life.toString())
+    val description = series?.let { "$lifeDescription, ${stringResource(R.string.counter_series, spokenChange(it.total))}" }
+        ?: lifeDescription
+    val view = LocalView.current
+    val currentDescription by rememberUpdatedState(description)
+    LaunchedEffect(attempts) {
+        if (attempts == 0) return@LaunchedEffect
+        delay(ANNOUNCE_DELAY_MS) // a newer attempt cancels this one
+        if (view.isScreenReaderOn()) view.announceForAccessibility(currentDescription)
+    }
     // The series ends TIMEOUT_MS after its last change; a new change restarts the wait.
     if (series != null) {
         LaunchedEffect(series.lastChangeMs) {
@@ -176,7 +204,7 @@ private fun PlayerPanel(
     var plusPressed by remember { mutableStateOf(false) }
     // Minus stays on the left and plus on the right for every player, also in right-to-left languages.
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-        Box(modifier.background(colors.background).fillMaxWidth()) {
+        Box(modifier.background(colors.background).fillMaxWidth().semantics { isTraversalGroup = true }) {
             // Touch layer: two halves of the player's field, each the full height.
             Row(Modifier.fillMaxSize()) {
                 StepArea(
@@ -185,7 +213,7 @@ private fun PlayerPanel(
                     onTap = { onChange(-1, Haptic.Tap) },
                     onStep = { onChange(-10, Haptic.Step) },
                     onPressedChange = { minusPressed = it },
-                    modifier = Modifier.weight(1f).fillMaxHeight(),
+                    modifier = Modifier.weight(1f).fillMaxHeight().semantics { traversalIndex = 1f },
                 )
                 StepArea(
                     description = stringResource(R.string.counter_increase, name),
@@ -193,7 +221,7 @@ private fun PlayerPanel(
                     onTap = { onChange(+1, Haptic.Tap) },
                     onStep = { onChange(+10, Haptic.Step) },
                     onPressedChange = { plusPressed = it },
-                    modifier = Modifier.weight(1f).fillMaxHeight(),
+                    modifier = Modifier.weight(1f).fillMaxHeight().semantics { traversalIndex = 2f },
                 )
             }
             // Drawing layer on top: no touch handling, so touches reach the halves underneath.
@@ -205,15 +233,13 @@ private fun PlayerPanel(
                 // Fixed slot: the indicator appearing or disappearing never moves the number or the buttons.
                 Box(Modifier.fillMaxWidth().height(IndicatorHeight), contentAlignment = Alignment.Center) {
                     if (series != null) {
-                        val text = formatChange(series.total)
-                        val description = stringResource(R.string.counter_series, text)
                         TextMMD(
-                            text = text,
+                            text = formatChange(series.total),
                             style = NumberStyle,
                             fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
                             color = colors.content,
-                            modifier = Modifier.semantics { contentDescription = description },
+                            modifier = Modifier.clearAndSetSemantics {}, // read with the life total
                         )
                     }
                 }
@@ -234,7 +260,9 @@ private fun PlayerPanel(
                             textAlign = TextAlign.Center,
                             maxLines = 1,
                             softWrap = false,
-                            modifier = Modifier.wrapContentHeight(unbounded = true),
+                            modifier = Modifier
+                                .wrapContentHeight(unbounded = true)
+                                .clearAndSetSemantics { contentDescription = description; traversalIndex = 0f },
                         )
                     }
                     StepCircle(colors, R.drawable.ic_plus, plusPressed, Modifier.width(SideWidth))
@@ -253,6 +281,17 @@ internal fun formatChange(total: Int): String = when {
 }
 
 internal fun formatLife(life: Int): String = if (life < 0) "\u2212${-life}" else life.toString()
+
+/** [formatChange] for screen readers: a plain hyphen-minus, which every speech engine reads as "minus". */
+internal fun spokenChange(total: Int): String = formatChange(total).replace('\u2212', '-')
+
+/** Quiet time after the last change before the current state is announced. */
+private const val ANNOUNCE_DELAY_MS = 700L
+
+/** A screen reader such as TalkBack is running (touch exploration), not just any accessibility service. */
+private fun View.isScreenReaderOn(): Boolean =
+    (context.getSystemService(Context.ACCESSIBILITY_SERVICE) as AccessibilityManager)
+        .let { it.isEnabled && it.isTouchExplorationEnabled }
 
 /**
  * Touch area of − or + (half of the player's field). A tap runs [onTap], a hold runs [onStep] repeatedly

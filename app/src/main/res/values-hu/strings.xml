@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s életének csökkentése</string>
     <string name="counter_increase_10">%1$s életének növelése 10-zel</string>
     <string name="counter_decrease_10">%1$s életének csökkentése 10-zel</string>
+    <string name="counter_life">%1$s, %2$s élet</string>
     <string name="counter_series">Változás: %1$s</string>
     <string name="counter_open_menu">Játékmenü</string>
     <string name="menu_continue">Játék folytatása</string>

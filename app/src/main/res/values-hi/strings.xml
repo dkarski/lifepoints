@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s की लाइफ़ घटाएँ</string>
     <string name="counter_increase_10">%1$s की लाइफ़ 10 बढ़ाएँ</string>
     <string name="counter_decrease_10">%1$s की लाइफ़ 10 घटाएँ</string>
+    <string name="counter_life">%1$s, लाइफ़: %2$s</string>
     <string name="counter_series">बदलाव: %1$s</string>
     <string name="counter_open_menu">गेम मेन्यू</string>
     <string name="menu_continue">गेम जारी रखें</string>

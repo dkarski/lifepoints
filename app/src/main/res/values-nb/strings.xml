@@ -13,6 +13,7 @@
     <string name="counter_decrease">Reduser liv for %1$s</string>
     <string name="counter_increase_10">Øk liv for %1$s med 10</string>
     <string name="counter_decrease_10">Reduser liv for %1$s med 10</string>
+    <string name="counter_life">%1$s, %2$s liv</string>
     <string name="counter_series">Endring: %1$s</string>
     <string name="counter_open_menu">Spillmeny</string>
     <string name="menu_continue">Fortsett spill</string>

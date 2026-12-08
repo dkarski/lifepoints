@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s ലൈഫ് കുറയ്ക്കുക</string>
     <string name="counter_increase_10">%1$s ലൈഫ് 10 കൂട്ടുക</string>
     <string name="counter_decrease_10">%1$s ലൈഫ് 10 കുറയ്ക്കുക</string>
+    <string name="counter_life">%1$s, ലൈഫ്: %2$s</string>
     <string name="counter_series">മാറ്റം: %1$s</string>
     <string name="counter_open_menu">കളിയുടെ മെനു</string>
     <string name="menu_continue">കളി തുടരുക</string>

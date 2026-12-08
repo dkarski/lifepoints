@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$s-ийн амийг хасах</string>
     <string name="counter_increase_10">%1$s-ийн амийг 10-аар нэмэх</string>
     <string name="counter_decrease_10">%1$s-ийн амийг 10-аар хасах</string>
+    <string name="counter_life">%1$s, %2$s амь</string>
     <string name="counter_series">Өөрчлөлт: %1$s</string>
     <string name="counter_open_menu">Тоглоомын цэс</string>
     <string name="menu_continue">Тоглоомыг үргэлжлүүлэх</string>

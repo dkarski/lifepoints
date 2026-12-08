@@ -13,6 +13,7 @@
     <string name="counter_decrease">Giảm máu của %1$s</string>
     <string name="counter_increase_10">Tăng 10 máu của %1$s</string>
     <string name="counter_decrease_10">Giảm 10 máu của %1$s</string>
+    <string name="counter_life">%1$s, %2$s máu</string>
     <string name="counter_series">Thay đổi: %1$s</string>
     <string name="counter_open_menu">Menu trò chơi</string>
     <string name="menu_continue">Tiếp tục</string>

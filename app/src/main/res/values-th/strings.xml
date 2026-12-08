@@ -13,6 +13,7 @@
     <string name="counter_decrease">ลดไลฟ์ของ %1$s</string>
     <string name="counter_increase_10">เพิ่มไลฟ์ของ %1$s 10</string>
     <string name="counter_decrease_10">ลดไลฟ์ของ %1$s 10</string>
+    <string name="counter_life">%1$s, ไลฟ์: %2$s</string>
     <string name="counter_series">การเปลี่ยนแปลง: %1$s</string>
     <string name="counter_open_menu">เมนูเกม</string>
     <string name="menu_continue">เล่นต่อ</string>

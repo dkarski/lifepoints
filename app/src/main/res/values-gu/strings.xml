@@ -13,6 +13,7 @@
     <string name="counter_decrease">%1$sની લાઇફ ઘટાડો</string>
     <string name="counter_increase_10">%1$sની લાઇફ 10 વધારો</string>
     <string name="counter_decrease_10">%1$sની લાઇફ 10 ઘટાડો</string>
+    <string name="counter_life">%1$s, લાઇફ: %2$s</string>
     <string name="counter_series">ફેરફાર: %1$s</string>
     <string name="counter_open_menu">રમતનું મેનૂ</string>
     <string name="menu_continue">રમત ચાલુ રાખો</string>

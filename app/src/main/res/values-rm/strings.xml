@@ -13,6 +13,7 @@
     <string name="counter_decrease">Reducir las vitas da %1$s</string>
     <string name="counter_increase_10">Augmentar las vitas da %1$s per 10</string>
     <string name="counter_decrease_10">Reducir las vitas da %1$s per 10</string>
+    <string name="counter_life">%1$s, vitas: %2$s</string>
     <string name="counter_series">Midada: %1$s</string>
     <string name="counter_open_menu">Menu dal gieu</string>
     <string name="menu_continue">Cuntinuar il gieu</string>

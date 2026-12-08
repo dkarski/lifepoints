@@ -13,6 +13,7 @@
     <string name="counter_decrease">Smanji živote: %1$s</string>
     <string name="counter_increase_10">Povećaj živote za 10: %1$s</string>
     <string name="counter_decrease_10">Smanji živote za 10: %1$s</string>
+    <string name="counter_life">%1$s, životi: %2$s</string>
     <string name="counter_series">Promjena: %1$s</string>
     <string name="counter_open_menu">Izbornik igre</string>
     <string name="menu_continue">Nastavi igru</string>

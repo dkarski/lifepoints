@@ -79,4 +79,10 @@ class PressTest {
         assertEquals("−999", formatLife(-999))
         assertEquals("20", formatLife(20))
     }
+
+    @Test fun spokenChangeUsesAPlainMinus() {
+        assertEquals("+3", spokenChange(3))
+        assertEquals("-10", spokenChange(-10))
+        assertEquals("0", spokenChange(0))
+    }
 }

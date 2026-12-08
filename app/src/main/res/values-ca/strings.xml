@@ -13,6 +13,7 @@
     <string name="counter_decrease">Redueix les vides de %1$s</string>
     <string name="counter_increase_10">Augmenta 10 vides de %1$s</string>
     <string name="counter_decrease_10">Redueix 10 vides de %1$s</string>
+    <string name="counter_life">%1$s, vides: %2$s</string>
     <string name="counter_series">Canvi: %1$s</string>
     <string name="counter_open_menu">Menú de la partida</string>
     <string name="menu_continue">Continua la partida</string>

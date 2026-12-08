@@ -13,6 +13,7 @@
     <string name="counter_decrease">Kurangkan nyawa %1$s</string>
     <string name="counter_increase_10">Tambah 10 nyawa %1$s</string>
     <string name="counter_decrease_10">Kurangkan 10 nyawa %1$s</string>
+    <string name="counter_life">%1$s, %2$s nyawa</string>
     <string name="counter_series">Perubahan: %1$s</string>
     <string name="counter_open_menu">Menu permainan</string>
     <string name="menu_continue">Teruskan permainan</string>
