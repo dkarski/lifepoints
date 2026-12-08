@@ -1,0 +1,7 @@
+# Lifepoints' short labels for scripts/i18n_check.py: table units, game menu and Coming Soon tiles.
+soon
+coming_soon_copy
+home_unit_life
+home_unit_players
+menu_continue
+menu_restart

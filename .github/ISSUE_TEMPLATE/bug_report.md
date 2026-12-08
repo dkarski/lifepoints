@@ -3,7 +3,7 @@ name: Bug report
 about: Report something that does not work as expected
 ---
 
-<!-- For security vulnerabilities, use https://github.com/dkarski/lifepoints/security/advisories/new. -->
+<!-- For security vulnerabilities, follow SECURITY.md and report privately. -->
 
 ## What happened?
 
