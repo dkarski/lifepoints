@@ -10,14 +10,24 @@ local.properties
 captures/
 dist/
 screenshots/
+!store/screenshots/
+*.apk
+*.idsig
+
+# Secrets: signing keys and credentials never belong in Git.
 *.p12
 *.pfx
 *.pem
 *.key
 .env
 .env.*
-!store/screenshots/
-docs/i18n/gallery.html
+
+# Local notes for coding agents (AGENTS.md says to read them).
+AGENTS.local.md
+CLAUDE.local.md
 
 __pycache__/
 *.py[cod]
+
+# Local localization review page, not kept in Git.
+docs/i18n/gallery.html
