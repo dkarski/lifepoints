@@ -45,6 +45,8 @@ android {
             "sk", "sl", "fi", "sv", "vi", "tr", "el", "be", "bg", "kk", "ky", "mk", "mn", "ru", "sr", "uk",
             "ka", "iw", "ur", "fa", "ne", "mr", "hi", "pa", "gu", "ta", "te", "kn", "ml", "si",
             "th", "lo", "my", "km", "zh", "b+zh+Hans", "b+zh+Hant", "ja", "ko",
+            // Pseudo-locales: only debug builds generate them, see isPseudoLocalesEnabled below. No parentheses in this list: scripts/translate.py rewrites it.
+            "en-rXA", "ar-rXB",
         )
     }
 
@@ -71,6 +73,9 @@ android {
             // -PtestInstall: a separate app for UI tests on the phone, so the data in .debug stays untouched.
             applicationIdSuffix = if (project.hasProperty("testInstall")) ".test" else ".debug"
             versionNameSuffix = "-debug"
+            // Pseudo-locales en-XA (accented, ~30% longer) and ar-XB (mirrored): a screen that survives them survives
+            // the long and right-to-left languages. Select them in the system language settings; debug builds only.
+            isPseudoLocalesEnabled = true
         }
         release {
             isMinifyEnabled = true
