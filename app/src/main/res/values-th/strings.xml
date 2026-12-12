@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">เร็วๆ นี้</string>
     <string name="settings_title">การตั้งค่า</string>
     <string name="home_unit_life">ไลฟ์</string>
     <string name="home_custom_edit">ป้อนไลฟ์เริ่มต้น</string>
     <string name="custom_life">ไลฟ์เริ่มต้นที่กำหนดเอง</string>
     <string name="custom_life_value">ไลฟ์เริ่มต้นที่กำหนดเอง: %1$d</string>
-    <string name="home_unit_players">ผู้เล่น</string>
     <string name="player_name">ผู้เล่น %1$d</string>
     <string name="counter_increase">เพิ่มไลฟ์ของ %1$s</string>
     <string name="counter_decrease">ลดไลฟ์ของ %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">ไลฟ์จะกลับไปเป็น %1$d</string>
     <string name="cancel">ยกเลิก</string>
     <string name="settings_contact_tap_email">แตะเพื่อเขียนอีเมล</string>
-    <string name="settings_contact_tap_copy">แตะเพื่อคัดลอก</string>
     <string name="settings_vibration">การสั่น</string>
-    <string name="coming_soon_title">เร็วๆ นี้</string>
-    <string name="coming_soon_body">ฟีเจอร์นี้กำลังพัฒนา</string>
-    <string name="coming_soon_feedback_prompt">มีไอเดียหรือความคิดเห็นไหม ยินดีรับฟังเสมอ</string>
-    <string name="coming_soon_contact">ติดต่อผู้พัฒนา</string>
-    <string name="coming_soon_no_email_app">ไม่พบแอปอีเมล เขียนถึง:</string>
-    <string name="coming_soon_copy">คัดลอกอีเมล</string>
     <string name="coming_soon_copied">คัดลอกอีเมลแล้ว</string>
     <string name="feedback_body">สวัสดี! ความคิดเห็นของฉัน:\n\n</string>
     <string name="settings_about">เกี่ยวกับ</string>
-    <string name="settings_section_app">แอป</string>
     <string name="back">ย้อนกลับ</string>
     <string name="settings_language">ภาษา</string>
     <string name="language_system_default">ภาษาของระบบ</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">ไลบรารีรันไทม์</string>
     <string name="legal_notes">Lifepoints เป็นแอปอิสระ ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจากผู้จัดจำหน่ายเกมการ์ดสะสมรายใด และไม่มีเครื่องหมายการค้าของบุคคลที่สาม</string>
     <string name="tip_jar_text">ชอบ Lifepoints ไหม สแกนโค้ดด้วยโทรศัพท์อีกเครื่องเพื่อให้ทิปบน Ko-fi ทิปเป็นไปโดยสมัครใจและไม่ปลดล็อกสิ่งใด</string>
-    <string name="feature_players_3">ผู้เล่น 3 คน</string>
-    <string name="feature_players_4">ผู้เล่น 4 คน</string>
+    <string name="new_game">เกมใหม่</string>
+    <string name="start_game">เริ่มเกม</string>
+    <string name="starting_life">พลังชีวิตเริ่มต้น</string>
+    <string name="custom_life_range">ป้อนตัวเลขตั้งแต่ 1 ถึง 9999</string>
+    <string name="custom_life_error">ป้อนตัวเลขที่ถูกต้องตั้งแต่ 1 ถึง 9999</string>
+    <string name="new_game_question">เริ่มเกมใหม่หรือไม่?</string>
+    <string name="new_game_body">เกมนี้จะแทนที่เกมปัจจุบัน ผู้เล่นแต่ละคนเริ่มต้นด้วยพลังชีวิต %1$d</string>
+    <string name="layouts_more">เพิ่มเติม</string>
+    <string name="layout_empty_bottom_left">ที่ว่าง: ล่างซ้าย</string>
+    <string name="layout_empty_bottom_right">ที่ว่าง: ล่างขวา</string>
+    <string name="layout_empty_top_left">ที่ว่าง: บนซ้าย</string>
+    <string name="layout_empty_top_right">ที่ว่าง: บนขวา</string>
+    <string name="layouts_title">ผัง</string>
+    <string name="layout_description">ผู้เล่น: %1$d ล่าง: %2$d ซ้าย: %3$d บน: %4$d ขวา: %5$d</string>
+    <string name="save_custom">บันทึก</string>
 </resources>

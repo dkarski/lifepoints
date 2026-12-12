@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Bráðum</string>
     <string name="settings_title">Stillingar</string>
     <string name="home_unit_life">líf</string>
     <string name="home_custom_edit">Sláðu inn upphafslíf</string>
     <string name="custom_life">Eigið upphafslíf</string>
     <string name="custom_life_value">Eigið upphafslíf: %1$d</string>
-    <string name="home_unit_players">leikmenn</string>
     <string name="player_name">Leikmaður %1$d</string>
     <string name="counter_increase">Auka líf: %1$s</string>
     <string name="counter_decrease">Minnka líf: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Lífið fer aftur í %1$d.</string>
     <string name="cancel">Hætta við</string>
     <string name="settings_contact_tap_email">Ýttu til að skrifa tölvupóst</string>
-    <string name="settings_contact_tap_copy">Ýttu til að afrita</string>
     <string name="settings_vibration">Titringur</string>
-    <string name="coming_soon_title">Væntanlegt</string>
-    <string name="coming_soon_body">Þessi eiginleiki er í vinnslu.</string>
-    <string name="coming_soon_feedback_prompt">Ertu með hugmynd eða ábendingu? Ég myndi gjarnan vilja heyra hana.</string>
-    <string name="coming_soon_contact">Hafa samband við forritara</string>
-    <string name="coming_soon_no_email_app">Ekkert tölvupóstforrit fannst. Skrifaðu á:</string>
-    <string name="coming_soon_copy">Afrita netfang</string>
     <string name="coming_soon_copied">Netfang afritað</string>
     <string name="feedback_body">Hæ! Ábendingin mín:\n\n</string>
     <string name="settings_about">Um forritið</string>
-    <string name="settings_section_app">Forrit</string>
     <string name="back">Til baka</string>
     <string name="settings_language">Tungumál</string>
     <string name="language_system_default">Tungumál kerfis</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Keyrslusöfn</string>
     <string name="legal_notes">Lifepoints er sjálfstætt forrit. Það tengist engum útgefanda safnkortaspila, er ekki samþykkt af þeim og inniheldur engin vörumerki þriðja aðila.</string>
     <string name="tip_jar_text">Líkar þér Lifepoints? Skannaðu kóðann með öðrum síma til að gefa þjórfé á Ko-fi. Þjórfé er valfrjálst og opnar ekkert.</string>
-    <string name="feature_players_3">3 leikmenn</string>
-    <string name="feature_players_4">4 leikmenn</string>
+    <string name="new_game">Nýr leikur</string>
+    <string name="start_game">Hefja leik</string>
+    <string name="starting_life">Upphafslíf</string>
+    <string name="custom_life_range">Sláðu inn tölu frá 1 til 9999.</string>
+    <string name="custom_life_error">Sláðu inn gilda tölu frá 1 til 9999.</string>
+    <string name="new_game_question">Hefja nýjan leik?</string>
+    <string name="new_game_body">Þetta kemur í stað núverandi leiks. Hver leikmaður byrjar með %1$d lífstig.</string>
+    <string name="layouts_more">Meira</string>
+    <string name="layout_empty_bottom_left">Autt pláss: neðst til vinstri.</string>
+    <string name="layout_empty_bottom_right">Autt pláss: neðst til hægri.</string>
+    <string name="layout_empty_top_left">Autt pláss: efst til vinstri.</string>
+    <string name="layout_empty_top_right">Autt pláss: efst til hægri.</string>
+    <string name="layouts_title">Uppraðanir</string>
+    <string name="layout_description">Leikmenn: %1$d. Neðst: %2$d, vinstra megin: %3$d, efst: %4$d, hægra megin: %5$d.</string>
+    <string name="save_custom">Vista</string>
 </resources>

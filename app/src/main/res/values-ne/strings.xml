@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">छिट्टै</string>
     <string name="settings_title">सेटिङहरू</string>
     <string name="home_unit_life">लाइफ</string>
     <string name="home_custom_edit">सुरुको लाइफ हाल्नुहोस्</string>
     <string name="custom_life">आफ्नै सुरुको लाइफ</string>
     <string name="custom_life_value">आफ्नै सुरुको लाइफ: %1$d</string>
-    <string name="home_unit_players">खेलाडी</string>
     <string name="player_name">खेलाडी %1$d</string>
     <string name="counter_increase">%1$s को लाइफ बढाउनुहोस्</string>
     <string name="counter_decrease">%1$s को लाइफ घटाउनुहोस्</string>
@@ -17,23 +14,15 @@
     <string name="counter_series">परिवर्तन: %1$s</string>
     <string name="counter_open_menu">खेलको मेनु</string>
     <string name="menu_continue">खेल जारी राख्नुहोस्</string>
-    <string name="menu_restart">फेरि सुरु गर्नुहोस्</string>
+    <string name="menu_restart">फेरि सुरु</string>
     <string name="restart_question">खेल फेरि सुरु गर्ने?</string>
     <string name="restart_body">लाइफ %1$d मा फर्कन्छ।</string>
     <string name="cancel">रद्द गर्नुहोस्</string>
     <string name="settings_contact_tap_email">इमेल लेख्न ट्याप गर्नुहोस्</string>
-    <string name="settings_contact_tap_copy">कपी गर्न ट्याप गर्नुहोस्</string>
     <string name="settings_vibration">कम्पन</string>
-    <string name="coming_soon_title">छिट्टै आउँदै</string>
-    <string name="coming_soon_body">यो सुविधा बन्दै छ।</string>
-    <string name="coming_soon_feedback_prompt">कुनै विचार वा प्रतिक्रिया छ? सुन्न पाउँदा खुसी लाग्नेछ।</string>
-    <string name="coming_soon_contact">डेभलपरलाई सम्पर्क गर्नुहोस्</string>
-    <string name="coming_soon_no_email_app">इमेल एप भेटिएन। यो ठेगानामा लेख्नुहोस्:</string>
-    <string name="coming_soon_copy">इमेल कपी गर्नुहोस्</string>
     <string name="coming_soon_copied">इमेल कपी भयो</string>
     <string name="feedback_body">नमस्ते! मेरो प्रतिक्रिया:\n\n</string>
     <string name="settings_about">एपबारे</string>
-    <string name="settings_section_app">एप</string>
     <string name="back">पछाडि</string>
     <string name="settings_language">भाषा</string>
     <string name="language_system_default">प्रणालीको भाषा</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">रनटाइम लाइब्रेरीहरू</string>
     <string name="legal_notes">Lifepoints एउटा स्वतन्त्र एप हो। यो कुनै पनि ट्रेडिङ कार्ड गेम प्रकाशकसँग सम्बद्ध वा उनीहरूबाट समर्थित छैन र यसमा तेस्रो पक्षका ट्रेडमार्कहरू छैनन्।</string>
     <string name="tip_jar_text">Lifepoints मन पर्‍यो? Ko-fi मा टिप दिन अर्को फोनबाट कोड स्क्यान गर्नुहोस्। टिप स्वैच्छिक हो र केही पनि अनलक गर्दैन।</string>
-    <string name="feature_players_3">3 खेलाडी</string>
-    <string name="feature_players_4">4 खेलाडी</string>
+    <string name="new_game">नयाँ खेल</string>
+    <string name="start_game">खेल सुरु गर्नुहोस्</string>
+    <string name="starting_life">सुरुको जीवन</string>
+    <string name="custom_life_range">1 देखि 9999 सम्मको सङ्ख्या लेख्नुहोस्।</string>
+    <string name="custom_life_error">1 देखि 9999 सम्मको मान्य सङ्ख्या लेख्नुहोस्।</string>
+    <string name="new_game_question">नयाँ खेल सुरु गर्ने?</string>
+    <string name="new_game_body">यसले हालको खेललाई प्रतिस्थापन गर्छ। प्रत्येक खेलाडीले %1$d जीवनबाट सुरु गर्छ।</string>
+    <string name="layouts_more">थप</string>
+    <string name="layout_empty_bottom_left">खाली ठाउँ: तल बायाँ.</string>
+    <string name="layout_empty_bottom_right">खाली ठाउँ: तल दायाँ.</string>
+    <string name="layout_empty_top_left">खाली ठाउँ: माथि बायाँ.</string>
+    <string name="layout_empty_top_right">खाली ठाउँ: माथि दायाँ.</string>
+    <string name="layouts_title">लेआउटहरू</string>
+    <string name="layout_description">खेलाडी: %1$d. तल: %2$d, बायाँ: %3$d, माथि: %4$d, दायाँ: %5$d.</string>
+    <string name="save_custom">सेभ गर्नुहोस्</string>
 </resources>

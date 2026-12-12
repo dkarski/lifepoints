@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">မကြာမီ</string>
     <string name="settings_title">ဆက်တင်များ</string>
     <string name="home_unit_life">အသက်</string>
     <string name="home_custom_edit">စတင်အသက်ကို ထည့်ပါ</string>
     <string name="custom_life">ကိုယ်ပိုင် စတင်အသက်</string>
     <string name="custom_life_value">ကိုယ်ပိုင် စတင်အသက်: %1$d</string>
-    <string name="home_unit_players">ကစားသူ</string>
     <string name="player_name">ကစားသူ %1$d</string>
     <string name="counter_increase">%1$s ၏ အသက်ကို တိုးပါ</string>
     <string name="counter_decrease">%1$s ၏ အသက်ကို လျှော့ပါ</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">အသက်သည် %1$d သို့ ပြန်ရောက်မည်။</string>
     <string name="cancel">မလုပ်တော့ပါ</string>
     <string name="settings_contact_tap_email">အီးမေးလ်ရေးရန် တို့ပါ</string>
-    <string name="settings_contact_tap_copy">ကူးယူရန် တို့ပါ</string>
     <string name="settings_vibration">တုန်ခါမှု</string>
-    <string name="coming_soon_title">မကြာမီ လာမည်</string>
-    <string name="coming_soon_body">ဤလုပ်ဆောင်ချက်ကို ပြင်ဆင်နေဆဲဖြစ်သည်။</string>
-    <string name="coming_soon_feedback_prompt">အကြံဉာဏ် သို့မဟုတ် တုံ့ပြန်ချက် ရှိပါသလား။ ကြားရလျှင် ဝမ်းသာပါမည်။</string>
-    <string name="coming_soon_contact">ဖန်တီးသူကို ဆက်သွယ်ပါ</string>
-    <string name="coming_soon_no_email_app">အီးမေးလ်အက်ပ် မတွေ့ပါ။ ဤလိပ်စာသို့ ရေးပါ-</string>
-    <string name="coming_soon_copy">အီးမေးလ် ကူးယူပါ</string>
     <string name="coming_soon_copied">အီးမေးလ် ကူးယူပြီး</string>
     <string name="feedback_body">မင်္ဂလာပါ! ကျွန်ုပ်၏ တုံ့ပြန်ချက်-\n\n</string>
     <string name="settings_about">အကြောင်း</string>
-    <string name="settings_section_app">အက်ပ်</string>
     <string name="back">နောက်သို့</string>
     <string name="settings_language">ဘာသာစကား</string>
     <string name="language_system_default">စနစ်ဘာသာစကား</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Runtime လိုက်ဘရီများ</string>
     <string name="legal_notes">Lifepoints သည် လွတ်လပ်သော အက်ပ်ဖြစ်သည်။ မည်သည့် စုဆောင်းကတ်ဂိမ်း ထုတ်ဝေသူနှင့်မျှ ဆက်စပ်ခြင်း သို့မဟုတ် ထောက်ခံခြင်း မရှိဘဲ တတိယပုဂ္ဂိုလ်၏ ကုန်အမှတ်တံဆိပ်များလည်း မပါဝင်ပါ။</string>
     <string name="tip_jar_text">Lifepoints ကို နှစ်သက်ပါသလား။ Ko-fi တွင် ဆုကြေးပေးရန် အခြားဖုန်းဖြင့် ကုဒ်ကို စကင်ဖတ်ပါ။ ဆုကြေးသည် ဆန္ဒအလျောက်ဖြစ်ပြီး မည်သည့်အရာကိုမျှ ဖွင့်မပေးပါ။</string>
-    <string name="feature_players_3">ကစားသူ ၃ ဦး</string>
-    <string name="feature_players_4">ကစားသူ ၄ ဦး</string>
+    <string name="new_game">ဂိမ်းအသစ်</string>
+    <string name="start_game">ဂိမ်းစပါ</string>
+    <string name="starting_life">အစပြုအသက်မှတ်</string>
+    <string name="custom_life_range">1 မှ 9999 အတွင်းရှိ ဂဏန်းတစ်ခု ထည့်ပါ။</string>
+    <string name="custom_life_error">1 မှ 9999 အတွင်းရှိ မှန်ကန်သော ဂဏန်းတစ်ခု ထည့်ပါ။</string>
+    <string name="new_game_question">ဂိမ်းအသစ် စမလား။</string>
+    <string name="new_game_body">လက်ရှိဂိမ်းကို အစားထိုးပါမည်။ ကစားသူတစ်ဦးစီသည် အသက်မှတ် %1$d ဖြင့် စတင်ပါမည်။</string>
+    <string name="layouts_more">နောက်ထပ်</string>
+    <string name="layout_empty_bottom_left">နေရာလွတ်- ဘယ်ဘက်အောက်။</string>
+    <string name="layout_empty_bottom_right">နေရာလွတ်- ညာဘက်အောက်။</string>
+    <string name="layout_empty_top_left">နေရာလွတ်- ဘယ်ဘက်အပေါ်။</string>
+    <string name="layout_empty_top_right">နေရာလွတ်- ညာဘက်အပေါ်။</string>
+    <string name="layouts_title">အပြင်အဆင်များ</string>
+    <string name="layout_description">ကစားသမား- %1$d။ အောက်- %2$d၊ ဘယ်- %3$d၊ အပေါ်- %4$d၊ ညာ- %5$d။</string>
+    <string name="save_custom">သိမ်းရန်</string>
 </resources>

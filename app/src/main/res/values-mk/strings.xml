@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Наскоро</string>
     <string name="settings_title">Поставки</string>
     <string name="home_unit_life">животи</string>
     <string name="home_custom_edit">Внесете почетни животи</string>
     <string name="custom_life">Сопствени почетни животи</string>
     <string name="custom_life_value">Сопствени почетни животи: %1$d</string>
-    <string name="home_unit_players">играчи</string>
     <string name="player_name">Играч %1$d</string>
     <string name="counter_increase">Додај живот: %1$s</string>
     <string name="counter_decrease">Одземи живот: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Животите се враќаат на %1$d.</string>
     <string name="cancel">Откажи</string>
     <string name="settings_contact_tap_email">Допрете за да напишете е-пошта</string>
-    <string name="settings_contact_tap_copy">Допрете за да копирате</string>
     <string name="settings_vibration">Вибрации</string>
-    <string name="coming_soon_title">Наскоро</string>
-    <string name="coming_soon_body">Оваа функција е во изработка.</string>
-    <string name="coming_soon_feedback_prompt">Имате идеја или повратна информација? Со задоволство ќе ја слушнам.</string>
-    <string name="coming_soon_contact">Пишете му на развивачот</string>
-    <string name="coming_soon_no_email_app">Не е пронајдена апликација за е-пошта. Пишете на:</string>
-    <string name="coming_soon_copy">Копирај е-пошта</string>
     <string name="coming_soon_copied">Е-поштата е копирана</string>
     <string name="feedback_body">Здраво! Мојата повратна информација:\n\n</string>
     <string name="settings_about">За апликацијата</string>
-    <string name="settings_section_app">Апликација</string>
     <string name="back">Назад</string>
     <string name="settings_language">Јазик</string>
     <string name="language_system_default">Јазик на системот</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Библиотеки за извршување</string>
     <string name="legal_notes">Lifepoints е независна апликација. Не е поврзана со ниту еден издавач на колекционерски игри со карти, не е одобрена од нив и не содржи заштитни знаци на трети страни.</string>
     <string name="tip_jar_text">Ви се допаѓа Lifepoints? Скенирајте го кодот со друг телефон за да оставите бакшиш на Ko-fi. Бакшишите се доброволни и не отклучуваат ништо.</string>
-    <string name="feature_players_3">3 играчи</string>
-    <string name="feature_players_4">4 играчи</string>
+    <string name="new_game">Нова игра</string>
+    <string name="start_game">Почни игра</string>
+    <string name="starting_life">Почетни животи</string>
+    <string name="custom_life_range">Внесете број од 1 до 9999.</string>
+    <string name="custom_life_error">Внесете важечки број од 1 до 9999.</string>
+    <string name="new_game_question">Да започне нова игра?</string>
+    <string name="new_game_body">Ова ќе ја замени тековната игра. Почетни животи за секој играч: %1$d.</string>
+    <string name="layouts_more">Повеќе</string>
+    <string name="layout_empty_bottom_left">Празно место: долу лево.</string>
+    <string name="layout_empty_bottom_right">Празно место: долу десно.</string>
+    <string name="layout_empty_top_left">Празно место: горе лево.</string>
+    <string name="layout_empty_top_right">Празно место: горе десно.</string>
+    <string name="layouts_title">Распореди</string>
+    <string name="layout_description">Играчи: %1$d. Долу: %2$d, лево: %3$d, горе: %4$d, десно: %5$d.</string>
+    <string name="save_custom">Зачувај</string>
 </resources>

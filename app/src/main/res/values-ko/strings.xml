@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">곧 출시</string>
     <string name="settings_title">설정</string>
     <string name="home_unit_life">생명</string>
     <string name="home_custom_edit">시작 생명 입력</string>
     <string name="custom_life">직접 입력한 시작 생명</string>
     <string name="custom_life_value">직접 입력한 시작 생명: %1$d</string>
-    <string name="home_unit_players">명</string>
     <string name="player_name">플레이어 %1$d</string>
     <string name="counter_increase">%1$s 생명 증가</string>
     <string name="counter_decrease">%1$s 생명 감소</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">생명이 %1$d(으)로 돌아갑니다.</string>
     <string name="cancel">취소</string>
     <string name="settings_contact_tap_email">탭하여 이메일 쓰기</string>
-    <string name="settings_contact_tap_copy">탭하여 복사</string>
     <string name="settings_vibration">진동</string>
-    <string name="coming_soon_title">곧 출시</string>
-    <string name="coming_soon_body">이 기능은 개발 중입니다.</string>
-    <string name="coming_soon_feedback_prompt">아이디어나 의견이 있나요? 기꺼이 듣겠습니다.</string>
-    <string name="coming_soon_contact">개발자에게 문의</string>
-    <string name="coming_soon_no_email_app">이메일 앱이 없습니다. 다음 주소로 보내 주세요:</string>
-    <string name="coming_soon_copy">이메일 복사</string>
     <string name="coming_soon_copied">이메일 복사됨</string>
     <string name="feedback_body">안녕하세요! 제 의견:\n\n</string>
     <string name="settings_about">정보</string>
-    <string name="settings_section_app">앱</string>
     <string name="back">뒤로</string>
     <string name="settings_language">언어</string>
     <string name="language_system_default">시스템 기본값</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">런타임 라이브러리</string>
     <string name="legal_notes">Lifepoints는 독립 앱입니다. 어떤 트레이딩 카드 게임 퍼블리셔와도 제휴하거나 승인받지 않았으며 제3자 상표를 포함하지 않습니다.</string>
     <string name="tip_jar_text">Lifepoints가 마음에 드나요? 다른 휴대폰으로 코드를 스캔하면 Ko-fi에서 팁을 보낼 수 있습니다. 팁은 자율이며 아무것도 잠금 해제하지 않습니다.</string>
-    <string name="feature_players_3">3명</string>
-    <string name="feature_players_4">4명</string>
+    <string name="new_game">새 게임</string>
+    <string name="start_game">게임 시작</string>
+    <string name="starting_life">시작 생명력</string>
+    <string name="custom_life_range">1부터 9999 사이의 숫자를 입력하세요.</string>
+    <string name="custom_life_error">1부터 9999 사이의 올바른 숫자를 입력하세요.</string>
+    <string name="new_game_question">새 게임을 시작할까요?</string>
+    <string name="new_game_body">현재 게임을 대체합니다. 각 플레이어는 생명력 %1$d로 시작합니다.</string>
+    <string name="layouts_more">더보기</string>
+    <string name="layout_empty_bottom_left">빈자리: 왼쪽 아래.</string>
+    <string name="layout_empty_bottom_right">빈자리: 오른쪽 아래.</string>
+    <string name="layout_empty_top_left">빈자리: 왼쪽 위.</string>
+    <string name="layout_empty_top_right">빈자리: 오른쪽 위.</string>
+    <string name="layouts_title">배치</string>
+    <string name="layout_description">플레이어: %1$d명. 아래: %2$d, 왼쪽: %3$d, 위: %4$d, 오른쪽: %5$d.</string>
+    <string name="save_custom">저장</string>
 </resources>

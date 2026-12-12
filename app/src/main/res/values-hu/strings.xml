@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Hamarosan</string>
     <string name="settings_title">Beállítások</string>
     <string name="home_unit_life">élet</string>
     <string name="home_custom_edit">Kezdő élet megadása</string>
     <string name="custom_life">Egyéni kezdő élet</string>
     <string name="custom_life_value">Egyéni kezdő élet: %1$d</string>
-    <string name="home_unit_players">játékos</string>
     <string name="player_name">%1$d. játékos</string>
     <string name="counter_increase">%1$s életének növelése</string>
     <string name="counter_decrease">%1$s életének csökkentése</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Az élet visszaáll %1$d értékre.</string>
     <string name="cancel">Mégse</string>
     <string name="settings_contact_tap_email">Koppints e-mail írásához</string>
-    <string name="settings_contact_tap_copy">Koppints a másoláshoz</string>
     <string name="settings_vibration">Rezgés</string>
-    <string name="coming_soon_title">Hamarosan</string>
-    <string name="coming_soon_body">Ez a funkció fejlesztés alatt áll.</string>
-    <string name="coming_soon_feedback_prompt">Van ötleted vagy visszajelzésed? Szívesen meghallgatom.</string>
-    <string name="coming_soon_contact">Kapcsolat a fejlesztővel</string>
-    <string name="coming_soon_no_email_app">Nem található levelezőalkalmazás. Írj ide:</string>
-    <string name="coming_soon_copy">E-mail másolása</string>
     <string name="coming_soon_copied">E-mail másolva</string>
     <string name="feedback_body">Szia! A visszajelzésem:\n\n</string>
     <string name="settings_about">Névjegy</string>
-    <string name="settings_section_app">Alkalmazás</string>
     <string name="back">Vissza</string>
     <string name="settings_language">Nyelv</string>
     <string name="language_system_default">Rendszer nyelve</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Futtatókörnyezeti könyvtárak</string>
     <string name="legal_notes">A Lifepoints független alkalmazás. Nem kapcsolódik egyetlen gyűjthető kártyajáték-kiadóhoz sem, egyik sem támogatja, és nem tartalmaz harmadik féltől származó védjegyeket.</string>
     <string name="tip_jar_text">Tetszik a Lifepoints? Olvasd be a kódot egy másik telefonnal, és adj borravalót a Ko-fin. A borravaló önkéntes, és nem old fel semmit.</string>
-    <string name="feature_players_3">3 játékos</string>
-    <string name="feature_players_4">4 játékos</string>
+    <string name="new_game">Új játék</string>
+    <string name="start_game">Játék indítása</string>
+    <string name="starting_life">Kezdő életpontok</string>
+    <string name="custom_life_range">Adj meg egy számot 1 és 9999 között.</string>
+    <string name="custom_life_error">Adj meg egy érvényes számot 1 és 9999 között.</string>
+    <string name="new_game_question">Új játék indítása?</string>
+    <string name="new_game_body">Ez lecseréli a jelenlegi játékot. Minden játékos %1$d életponttal kezd.</string>
+    <string name="layouts_more">Több</string>
+    <string name="layout_empty_bottom_left">Üres hely: bal alul.</string>
+    <string name="layout_empty_bottom_right">Üres hely: jobb alul.</string>
+    <string name="layout_empty_top_left">Üres hely: bal felül.</string>
+    <string name="layout_empty_top_right">Üres hely: jobb felül.</string>
+    <string name="layouts_title">Elrendezések</string>
+    <string name="layout_description">Játékosok: %1$d. Alul: %2$d, balra: %3$d, felül: %4$d, jobbra: %5$d.</string>
+    <string name="save_custom">Mentés</string>
 </resources>

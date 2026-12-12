@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Segera</string>
     <string name="settings_title">Setelan</string>
     <string name="home_unit_life">nyawa</string>
     <string name="home_custom_edit">Masukkan nyawa awal</string>
     <string name="custom_life">Nyawa awal kustom</string>
     <string name="custom_life_value">Nyawa awal kustom: %1$d</string>
-    <string name="home_unit_players">pemain</string>
     <string name="player_name">Pemain %1$d</string>
     <string name="counter_increase">Tambah nyawa %1$s</string>
     <string name="counter_decrease">Kurangi nyawa %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Nyawa kembali ke %1$d.</string>
     <string name="cancel">Batal</string>
     <string name="settings_contact_tap_email">Ketuk untuk menulis email</string>
-    <string name="settings_contact_tap_copy">Ketuk untuk menyalin</string>
     <string name="settings_vibration">Getaran</string>
-    <string name="coming_soon_title">Segera hadir</string>
-    <string name="coming_soon_body">Fitur ini sedang dikembangkan.</string>
-    <string name="coming_soon_feedback_prompt">Punya ide atau masukan? Saya ingin sekali mendengarnya.</string>
-    <string name="coming_soon_contact">Hubungi pengembang</string>
-    <string name="coming_soon_no_email_app">Aplikasi email tidak ditemukan. Tulis ke:</string>
-    <string name="coming_soon_copy">Salin email</string>
     <string name="coming_soon_copied">Email disalin</string>
     <string name="feedback_body">Halo! Masukan saya:\n\n</string>
     <string name="settings_about">Tentang</string>
-    <string name="settings_section_app">Aplikasi</string>
     <string name="back">Kembali</string>
     <string name="settings_language">Bahasa</string>
     <string name="language_system_default">Bawaan sistem</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Pustaka runtime</string>
     <string name="legal_notes">Lifepoints adalah aplikasi independen. Aplikasi ini tidak berafiliasi dengan atau didukung oleh penerbit permainan kartu koleksi mana pun dan tidak memuat merek dagang pihak ketiga.</string>
     <string name="tip_jar_text">Suka Lifepoints? Pindai kode dengan ponsel lain untuk memberi tip di Ko-fi. Tip bersifat sukarela dan tidak membuka apa pun.</string>
-    <string name="feature_players_3">3 pemain</string>
-    <string name="feature_players_4">4 pemain</string>
+    <string name="new_game">Permainan Baru</string>
+    <string name="start_game">Mulai Permainan</string>
+    <string name="starting_life">Nyawa awal</string>
+    <string name="custom_life_range">Masukkan angka dari 1 hingga 9999.</string>
+    <string name="custom_life_error">Masukkan angka yang valid dari 1 hingga 9999.</string>
+    <string name="new_game_question">Mulai permainan baru?</string>
+    <string name="new_game_body">Ini menggantikan permainan saat ini. Setiap pemain mulai dengan %1$d nyawa.</string>
+    <string name="layouts_more">Lainnya</string>
+    <string name="layout_empty_bottom_left">Tempat kosong: kiri bawah.</string>
+    <string name="layout_empty_bottom_right">Tempat kosong: kanan bawah.</string>
+    <string name="layout_empty_top_left">Tempat kosong: kiri atas.</string>
+    <string name="layout_empty_top_right">Tempat kosong: kanan atas.</string>
+    <string name="layouts_title">Tata letak</string>
+    <string name="layout_description">Pemain: %1$d. Bawah: %2$d, kiri: %3$d, atas: %4$d, kanan: %5$d.</string>
+    <string name="save_custom">Simpan</string>
 </resources>

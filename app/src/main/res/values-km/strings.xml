@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">ឆាប់ៗ</string>
     <string name="settings_title">ការកំណត់</string>
     <string name="home_unit_life">ជីវិត</string>
     <string name="home_custom_edit">បញ្ចូលជីវិតចាប់ផ្ដើម</string>
     <string name="custom_life">ជីវិតចាប់ផ្ដើមផ្ទាល់ខ្លួន</string>
     <string name="custom_life_value">ជីវិតចាប់ផ្ដើមផ្ទាល់ខ្លួន៖ %1$d</string>
-    <string name="home_unit_players">អ្នកលេង</string>
     <string name="player_name">អ្នកលេង %1$d</string>
     <string name="counter_increase">បង្កើនជីវិតរបស់ %1$s</string>
     <string name="counter_decrease">បន្ថយជីវិតរបស់ %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">ជីវិតនឹងត្រឡប់ទៅ %1$d វិញ។</string>
     <string name="cancel">បោះបង់</string>
     <string name="settings_contact_tap_email">ចុចដើម្បីសរសេរអ៊ីមែល</string>
-    <string name="settings_contact_tap_copy">ចុចដើម្បីចម្លង</string>
     <string name="settings_vibration">ការញ័រ</string>
-    <string name="coming_soon_title">មកដល់ឆាប់ៗ</string>
-    <string name="coming_soon_body">មុខងារនេះកំពុងរៀបចំ។</string>
-    <string name="coming_soon_feedback_prompt">មានគំនិត ឬមតិយោបល់ទេ? ខ្ញុំសប្បាយចិត្តនឹងស្ដាប់។</string>
-    <string name="coming_soon_contact">ទាក់ទងអ្នកអភិវឌ្ឍ</string>
-    <string name="coming_soon_no_email_app">រកមិនឃើញកម្មវិធីអ៊ីមែលទេ។ សរសេរទៅ៖</string>
-    <string name="coming_soon_copy">ចម្លងអ៊ីមែល</string>
     <string name="coming_soon_copied">បានចម្លងអ៊ីមែល</string>
     <string name="feedback_body">សួស្ដី! មតិយោបល់របស់ខ្ញុំ៖\n\n</string>
     <string name="settings_about">អំពី</string>
-    <string name="settings_section_app">កម្មវិធី</string>
     <string name="back">ថយក្រោយ</string>
     <string name="settings_language">ភាសា</string>
     <string name="language_system_default">ភាសាប្រព័ន្ធ</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">បណ្ណាល័យពេលដំណើរការ</string>
     <string name="legal_notes">Lifepoints ជាកម្មវិធីឯករាជ្យ។ វាមិនពាក់ព័ន្ធ ឬទទួលការគាំទ្រពីអ្នកបោះពុម្ពហ្គេមកាតប្រមូលណាមួយទេ ហើយមិនមានពាណិជ្ជសញ្ញារបស់ភាគីទីបីឡើយ។</string>
     <string name="tip_jar_text">ចូលចិត្ត Lifepoints ទេ? ស្កេនកូដដោយទូរសព្ទផ្សេងដើម្បីផ្ដល់ទឹកតែនៅលើ Ko-fi។ ទឹកតែជាការស្ម័គ្រចិត្ត ហើយមិនដោះសោអ្វីទេ។</string>
-    <string name="feature_players_3">អ្នកលេង 3 នាក់</string>
-    <string name="feature_players_4">អ្នកលេង 4 នាក់</string>
+    <string name="new_game">ហ្គេមថ្មី</string>
+    <string name="start_game">ចាប់ផ្ដើមហ្គេម</string>
+    <string name="starting_life">ពិន្ទុជីវិតដំបូង</string>
+    <string name="custom_life_range">បញ្ចូលលេខពី 1 ដល់ 9999។</string>
+    <string name="custom_life_error">បញ្ចូលលេខត្រឹមត្រូវពី 1 ដល់ 9999។</string>
+    <string name="new_game_question">ចាប់ផ្ដើមហ្គេមថ្មីឬ?</string>
+    <string name="new_game_body">ហ្គេមនេះនឹងជំនួសហ្គេមបច្ចុប្បន្ន។ អ្នកលេងម្នាក់ៗចាប់ផ្ដើមដោយមានពិន្ទុជីវិត %1$d។</string>
+    <string name="layouts_more">ច្រើនទៀត</string>
+    <string name="layout_empty_bottom_left">កន្លែងទំនេរ៖ ខាងក្រោមឆ្វេង។</string>
+    <string name="layout_empty_bottom_right">កន្លែងទំនេរ៖ ខាងក្រោមស្ដាំ។</string>
+    <string name="layout_empty_top_left">កន្លែងទំនេរ៖ ខាងលើឆ្វេង។</string>
+    <string name="layout_empty_top_right">កន្លែងទំនេរ៖ ខាងលើស្ដាំ។</string>
+    <string name="layouts_title">ប្លង់</string>
+    <string name="layout_description">អ្នកលេង៖ %1$d។ ខាងក្រោម៖ %2$d ខាងឆ្វេង៖ %3$d ខាងលើ៖ %4$d ខាងស្ដាំ៖ %5$d។</string>
+    <string name="save_custom">រក្សាទុក</string>
 </resources>

@@ -13,9 +13,6 @@ import dev.dkarski.tcglivecounter.R
 fun hasEmailApp(context: Context): Boolean =
     Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:")).resolveActivity(context.packageManager) != null
 
-/** Feedback about a Coming Soon feature: subject "Lifepoints — History" etc. */
-fun openFeedbackEmail(context: Context, feature: Feature): Boolean = openContactEmail(context, feature.subject)
-
 /**
  * Opens the user's e-mail app with recipient, subject ("Lifepoints — [subjectSuffix]") and an editable body.
  * Nothing is sent automatically. Returns false when no app can handle e-mail.

@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Malapit na</string>
     <string name="settings_title">Mga Setting</string>
     <string name="home_unit_life">buhay</string>
     <string name="home_custom_edit">Ilagay ang panimulang buhay</string>
     <string name="custom_life">Sariling panimulang buhay</string>
     <string name="custom_life_value">Sariling panimulang buhay: %1$d</string>
-    <string name="home_unit_players">manlalaro</string>
     <string name="player_name">Manlalaro %1$d</string>
     <string name="counter_increase">Dagdagan ang buhay ni %1$s</string>
     <string name="counter_decrease">Bawasan ang buhay ni %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Babalik ang buhay sa %1$d.</string>
     <string name="cancel">Kanselahin</string>
     <string name="settings_contact_tap_email">I-tap para mag-email</string>
-    <string name="settings_contact_tap_copy">I-tap para kopyahin</string>
     <string name="settings_vibration">Vibration</string>
-    <string name="coming_soon_title">Malapit na</string>
-    <string name="coming_soon_body">Ginagawa pa ang feature na ito.</string>
-    <string name="coming_soon_feedback_prompt">May ideya o feedback ka ba? Gusto kong marinig.</string>
-    <string name="coming_soon_contact">Kontakin ang developer</string>
-    <string name="coming_soon_no_email_app">Walang nakitang email app. Sumulat sa:</string>
-    <string name="coming_soon_copy">Kopyahin ang email</string>
     <string name="coming_soon_copied">Nakopya ang email</string>
     <string name="feedback_body">Kumusta! Ang aking feedback:\n\n</string>
     <string name="settings_about">Tungkol</string>
-    <string name="settings_section_app">App</string>
     <string name="back">Bumalik</string>
     <string name="settings_language">Wika</string>
     <string name="language_system_default">Default ng system</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Mga runtime library</string>
     <string name="legal_notes">Ang Lifepoints ay isang independiyenteng app. Hindi ito kaanib o inendorso ng anumang publisher ng trading card game at walang trademark ng iba.</string>
     <string name="tip_jar_text">Gusto mo ba ang Lifepoints? I-scan ang code gamit ang ibang telepono para mag-iwan ng tip sa Ko-fi. Boluntaryo ang mga tip at walang binubuksan.</string>
-    <string name="feature_players_3">3 manlalaro</string>
-    <string name="feature_players_4">4 na manlalaro</string>
+    <string name="new_game">Bagong Laro</string>
+    <string name="start_game">Simulan ang Laro</string>
+    <string name="starting_life">Panimulang buhay</string>
+    <string name="custom_life_range">Maglagay ng numero mula 1 hanggang 9999.</string>
+    <string name="custom_life_error">Maglagay ng wastong numero mula 1 hanggang 9999.</string>
+    <string name="new_game_question">Magsimula ng bagong laro?</string>
+    <string name="new_game_body">Papalitan nito ang kasalukuyang laro. Magsisimula ang bawat manlalaro sa %1$d buhay.</string>
+    <string name="layouts_more">Iba pa</string>
+    <string name="layout_empty_bottom_left">Bakanteng puwesto: ibabang kaliwa.</string>
+    <string name="layout_empty_bottom_right">Bakanteng puwesto: ibabang kanan.</string>
+    <string name="layout_empty_top_left">Bakanteng puwesto: itaas na kaliwa.</string>
+    <string name="layout_empty_top_right">Bakanteng puwesto: itaas na kanan.</string>
+    <string name="layouts_title">Mga ayos</string>
+    <string name="layout_description">Mga manlalaro: %1$d. Ibaba: %2$d, kaliwa: %3$d, itaas: %4$d, kanan: %5$d.</string>
+    <string name="save_custom">I-save</string>
 </resources>

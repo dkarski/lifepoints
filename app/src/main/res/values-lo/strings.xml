@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">ໄວໆນີ້</string>
     <string name="settings_title">ການຕັ້ງຄ່າ</string>
     <string name="home_unit_life">ຊີວິດ</string>
     <string name="home_custom_edit">ປ້ອນຊີວິດເລີ່ມຕົ້ນ</string>
     <string name="custom_life">ຊີວິດເລີ່ມຕົ້ນທີ່ກຳນົດເອງ</string>
     <string name="custom_life_value">ຊີວິດເລີ່ມຕົ້ນທີ່ກຳນົດເອງ: %1$d</string>
-    <string name="home_unit_players">ຜູ້ຫຼິ້ນ</string>
     <string name="player_name">ຜູ້ຫຼິ້ນ %1$d</string>
     <string name="counter_increase">ເພີ່ມຊີວິດຂອງ %1$s</string>
     <string name="counter_decrease">ຫຼຸດຊີວິດຂອງ %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">ຊີວິດຈະກັບໄປເປັນ %1$d.</string>
     <string name="cancel">ຍົກເລີກ</string>
     <string name="settings_contact_tap_email">ແຕະເພື່ອຂຽນອີເມວ</string>
-    <string name="settings_contact_tap_copy">ແຕະເພື່ອສຳເນົາ</string>
     <string name="settings_vibration">ການສັ່ນ</string>
-    <string name="coming_soon_title">ໄວໆນີ້</string>
-    <string name="coming_soon_body">ຄຸນສົມບັດນີ້ກຳລັງພັດທະນາ.</string>
-    <string name="coming_soon_feedback_prompt">ມີແນວຄິດ ຫຼື ຄຳຕິຊົມບໍ? ຍິນດີຮັບຟັງ.</string>
-    <string name="coming_soon_contact">ຕິດຕໍ່ຜູ້ພັດທະນາ</string>
-    <string name="coming_soon_no_email_app">ບໍ່ພົບແອັບອີເມວ. ຂຽນຫາ:</string>
-    <string name="coming_soon_copy">ສຳເນົາອີເມວ</string>
     <string name="coming_soon_copied">ສຳເນົາອີເມວແລ້ວ</string>
     <string name="feedback_body">ສະບາຍດີ! ຄຳຕິຊົມຂອງຂ້ອຍ:\n\n</string>
     <string name="settings_about">ກ່ຽວກັບ</string>
-    <string name="settings_section_app">ແອັບ</string>
     <string name="back">ກັບຄືນ</string>
     <string name="settings_language">ພາສາ</string>
     <string name="language_system_default">ພາສາຂອງລະບົບ</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">ຄັງໂປຣແກຣມຣັນທາມ</string>
     <string name="legal_notes">Lifepoints ເປັນແອັບອິດສະຫຼະ. ມັນບໍ່ມີສ່ວນກ່ຽວຂ້ອງ ຫຼື ໄດ້ຮັບການຮັບຮອງຈາກຜູ້ຈັດພິມເກມບັດສະສົມໃດໆ ແລະ ບໍ່ມີເຄື່ອງໝາຍການຄ້າຂອງບຸກຄົນທີສາມ.</string>
     <string name="tip_jar_text">ມັກ Lifepoints ບໍ? ສະແກນລະຫັດດ້ວຍໂທລະສັບອື່ນເພື່ອໃຫ້ທິບໃນ Ko-fi. ທິບແມ່ນຕາມຄວາມສະໝັກໃຈ ແລະ ບໍ່ປົດລັອກຫຍັງ.</string>
-    <string name="feature_players_3">ຜູ້ຫຼິ້ນ 3 ຄົນ</string>
-    <string name="feature_players_4">ຜູ້ຫຼິ້ນ 4 ຄົນ</string>
+    <string name="new_game">ເກມໃໝ່</string>
+    <string name="start_game">ເລີ່ມເກມ</string>
+    <string name="starting_life">ພະລັງຊີວິດເລີ່ມຕົ້ນ</string>
+    <string name="custom_life_range">ປ້ອນຕົວເລກຕັ້ງແຕ່ 1 ຫາ 9999.</string>
+    <string name="custom_life_error">ປ້ອນຕົວເລກທີ່ຖືກຕ້ອງຕັ້ງແຕ່ 1 ຫາ 9999.</string>
+    <string name="new_game_question">ເລີ່ມເກມໃໝ່ບໍ?</string>
+    <string name="new_game_body">ນີ້ຈະແທນທີ່ເກມປັດຈຸບັນ. ຜູ້ຫຼິ້ນແຕ່ລະຄົນເລີ່ມດ້ວຍພະລັງຊີວິດ %1$d.</string>
+    <string name="layouts_more">ເພີ່ມເຕີມ</string>
+    <string name="layout_empty_bottom_left">ບ່ອນຫວ່າງ: ລຸ່ມຊ້າຍ.</string>
+    <string name="layout_empty_bottom_right">ບ່ອນຫວ່າງ: ລຸ່ມຂວາ.</string>
+    <string name="layout_empty_top_left">ບ່ອນຫວ່າງ: ເທິງຊ້າຍ.</string>
+    <string name="layout_empty_top_right">ບ່ອນຫວ່າງ: ເທິງຂວາ.</string>
+    <string name="layouts_title">ການຈັດວາງ</string>
+    <string name="layout_description">ຜູ້ຫຼິ້ນ: %1$d. ລຸ່ມ: %2$d, ຊ້າຍ: %3$d, ເທິງ: %4$d, ຂວາ: %5$d.</string>
+    <string name="save_custom">ບັນທຶກ</string>
 </resources>

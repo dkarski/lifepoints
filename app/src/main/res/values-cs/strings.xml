@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Brzy</string>
     <string name="settings_title">Nastavení</string>
     <string name="home_unit_life">životů</string>
     <string name="home_custom_edit">Zadejte počet životů</string>
     <string name="custom_life">Vlastní počet životů</string>
     <string name="custom_life_value">Vlastní počet životů: %1$d</string>
-    <string name="home_unit_players">hráči</string>
     <string name="player_name">Hráč %1$d</string>
     <string name="counter_increase">Přidat život: %1$s</string>
     <string name="counter_decrease">Ubrat život: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Životy se vrátí na %1$d.</string>
     <string name="cancel">Zrušit</string>
     <string name="settings_contact_tap_email">Klepnutím napíšete e-mail</string>
-    <string name="settings_contact_tap_copy">Klepnutím zkopírujete</string>
     <string name="settings_vibration">Vibrace</string>
-    <string name="coming_soon_title">Již brzy</string>
-    <string name="coming_soon_body">Tato funkce se připravuje.</string>
-    <string name="coming_soon_feedback_prompt">Máte nápad nebo připomínku? Rád si ji přečtu.</string>
-    <string name="coming_soon_contact">Napsat vývojáři</string>
-    <string name="coming_soon_no_email_app">Nebyla nalezena e-mailová aplikace. Napište na:</string>
-    <string name="coming_soon_copy">Kopírovat e-mail</string>
     <string name="coming_soon_copied">E-mail zkopírován</string>
     <string name="feedback_body">Dobrý den! Moje zpětná vazba:\n\n</string>
     <string name="settings_about">O aplikaci</string>
-    <string name="settings_section_app">Aplikace</string>
     <string name="back">Zpět</string>
     <string name="settings_language">Jazyk</string>
     <string name="language_system_default">Jazyk systému</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Běhové knihovny</string>
     <string name="legal_notes">Lifepoints je nezávislá aplikace. Není spojena s žádným vydavatelem sběratelských karetních her ani jím podporována a neobsahuje ochranné známky třetích stran.</string>
     <string name="tip_jar_text">Líbí se vám Lifepoints? Naskenujte kód jiným telefonem a nechte spropitné na Ko-fi. Spropitné je dobrovolné a nic neodemyká.</string>
-    <string name="feature_players_3">3 hráči</string>
-    <string name="feature_players_4">4 hráči</string>
+    <string name="new_game">Nová hra</string>
+    <string name="start_game">Začít hru</string>
+    <string name="starting_life">Počáteční životy</string>
+    <string name="custom_life_range">Zadej číslo od 1 do 9999.</string>
+    <string name="custom_life_error">Zadej platné číslo od 1 do 9999.</string>
+    <string name="new_game_question">Začít novou hru?</string>
+    <string name="new_game_body">Tím se nahradí aktuální hra. Počáteční počet životů každého hráče: %1$d.</string>
+    <string name="layouts_more">Další</string>
+    <string name="layout_empty_bottom_left">Prázdné místo: vlevo dole.</string>
+    <string name="layout_empty_bottom_right">Prázdné místo: vpravo dole.</string>
+    <string name="layout_empty_top_left">Prázdné místo: vlevo nahoře.</string>
+    <string name="layout_empty_top_right">Prázdné místo: vpravo nahoře.</string>
+    <string name="layouts_title">Rozložení</string>
+    <string name="layout_description">Hráči: %1$d. Dole: %2$d, vlevo: %3$d, nahoře: %4$d, vpravo: %5$d.</string>
+    <string name="save_custom">Uložit</string>
 </resources>

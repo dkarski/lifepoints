@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Aviat</string>
     <string name="settings_title">Configuració</string>
     <string name="home_unit_life">vides</string>
     <string name="home_custom_edit">Introdueix les vides inicials</string>
     <string name="custom_life">Vides inicials personalitzades</string>
     <string name="custom_life_value">Vides inicials personalitzades: %1$d</string>
-    <string name="home_unit_players">jugadors</string>
     <string name="player_name">Jugador %1$d</string>
     <string name="counter_increase">Augmenta les vides de %1$s</string>
     <string name="counter_decrease">Redueix les vides de %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Les vides tornen a %1$d.</string>
     <string name="cancel">Cancel·la</string>
     <string name="settings_contact_tap_email">Toca per escriure un correu</string>
-    <string name="settings_contact_tap_copy">Toca per copiar</string>
     <string name="settings_vibration">Vibració</string>
-    <string name="coming_soon_title">Properament</string>
-    <string name="coming_soon_body">Aquesta funció està en desenvolupament.</string>
-    <string name="coming_soon_feedback_prompt">Tens una idea o un comentari? M\'encantaria saber-ho.</string>
-    <string name="coming_soon_contact">Escriu al desenvolupador</string>
-    <string name="coming_soon_no_email_app">No s\'ha trobat cap app de correu. Escriu a:</string>
-    <string name="coming_soon_copy">Copia el correu</string>
     <string name="coming_soon_copied">Correu copiat</string>
     <string name="feedback_body">Hola! La meva opinió:\n\n</string>
     <string name="settings_about">Quant a</string>
-    <string name="settings_section_app">Aplicació</string>
     <string name="back">Enrere</string>
     <string name="settings_language">Idioma</string>
     <string name="language_system_default">Idioma del sistema</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Biblioteques d\'execució</string>
     <string name="legal_notes">Lifepoints és una app independent. No està afiliada ni avalada per cap editorial de jocs de cartes col·leccionables i no conté marques de tercers.</string>
     <string name="tip_jar_text">T\'agrada Lifepoints? Escaneja el codi amb un altre telèfon per deixar una propina a Ko-fi. Les propines són voluntàries i no desbloquegen res.</string>
-    <string name="feature_players_3">3 jugadors</string>
-    <string name="feature_players_4">4 jugadors</string>
+    <string name="new_game">Nova partida</string>
+    <string name="start_game">Inicia la partida</string>
+    <string name="starting_life">Vida inicial</string>
+    <string name="custom_life_range">Introdueix un nombre de l’1 al 9999.</string>
+    <string name="custom_life_error">Introdueix un nombre vàlid de l’1 al 9999.</string>
+    <string name="new_game_question">Vols iniciar una nova partida?</string>
+    <string name="new_game_body">Es reemplaçarà la partida actual. Vida inicial de cada jugador: %1$d.</string>
+    <string name="layouts_more">Més</string>
+    <string name="layout_empty_bottom_left">Lloc buit: a baix a l’esquerra.</string>
+    <string name="layout_empty_bottom_right">Lloc buit: a baix a la dreta.</string>
+    <string name="layout_empty_top_left">Lloc buit: a dalt a l’esquerra.</string>
+    <string name="layout_empty_top_right">Lloc buit: a dalt a la dreta.</string>
+    <string name="layouts_title">Disposicions</string>
+    <string name="layout_description">Jugadors: %1$d. A baix: %2$d, a l’esquerra: %3$d, a dalt: %4$d, a la dreta: %5$d.</string>
+    <string name="save_custom">Desa</string>
 </resources>

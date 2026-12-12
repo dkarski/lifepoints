@@ -3,7 +3,7 @@
 #
 # Usage: scripts/l10n_shots.sh [lang ...]      default: the 9 MuditaOS system languages
 #   Runs on the Kompakt_K1 emulator (L10N_SERIAL, default emulator-5554) or a Kompakt, with the debug build
-#   installed. The language is set by writing the app's preferences with run-as (debug builds only), so no test
+#   installed as .test. The language is set by writing the app's preferences with run-as (debug builds only), so no test
 #   code is needed in the app. Buttons and rows are found by their translated text (from the language's
 #   strings.xml) in a UI dump, so the script works for every language, also right-to-left ones.
 #   L10N_QUICK=1: only the screens with buttons and tiles, to catch overflow in many languages.
@@ -14,7 +14,7 @@ source "$(dirname "$0")/env.sh"
 export ANDROID_SERIAL="${L10N_SERIAL:-emulator-5554}"
 require_device
 
-PKG="$DEBUG_APP_ID"
+PKG="$TEST_APP_ID"
 ACT="$PKG/$MAIN_ACTIVITY"
 RES="$PROJECT_ROOT/app/src/main/res"
 LANGS=("$@")
@@ -101,7 +101,7 @@ progress() { tap_key "$1" counter_decrease "$(text_of "$1" player_name 1)"; }
 
 # One page of About ($2: string key of its row): Privacy, Terms of use (with the legal notes) or Licenses.
 about_page() {
-  fresh "$1"; settings "$1"; scroll_down; tap_key "$1" settings_about; tap_key "$1" "$2"
+  fresh "$1"; settings "$1"; tap_key "$1" settings_about; tap_key "$1" "$2"
   shot "$3"
 }
 
@@ -111,30 +111,23 @@ for L in "${LANGS[@]}"; do
   fresh "$L"; shot 01-counter
   tap_key "$L" counter_open_menu; shot 02-menu
   tap_key "$L" settings_title; shot 03-settings
-  if [[ -n "${L10N_QUICK:-}" ]]; then
-    back; back; progress "$L"; tap_key "$L" counter_open_menu; tap_key "$L" menu_restart; shot 06-restart-confirm
-    tap_key "$L" cancel; tap_key "$L" settings_title
-    tap_text "40 $(text_of "$L" home_unit_life)"; shot 07-settings-pending
-    continue
-  fi
-  tap_key "$L" custom_life; shot 04-custom-edit
-  adb shell input text 25; adb shell input keyevent KEYCODE_ENTER; sleep "$WAIT"; shot 05-custom-value
+  back; tap_key "$L" new_game; shot 04-new-game
+  tap_key "$L" custom_life; shot 05-custom-edit
+  adb shell input text 25; adb shell input keyevent KEYCODE_ENTER; sleep "$WAIT"; shot 06-custom-value
   back; back; progress "$L"
-  tap_key "$L" counter_open_menu; tap_key "$L" menu_restart; shot 06-restart-confirm
-  tap_key "$L" cancel; tap_key "$L" settings_title
-  tap_text "40 $(text_of "$L" home_unit_life)"; shot 07-settings-pending   # the game has progress: pending change
-  scroll_down; shot 08-settings-app
+  tap_key "$L" counter_open_menu; tap_key "$L" menu_restart; shot 07-restart-confirm
+  tap_key "$L" cancel; tap_key "$L" new_game
+  tap_text "40 $(text_of "$L" home_unit_life)"; tap_key "$L" start_game; shot 08-new-game-confirm
+  if [[ -n "${L10N_QUICK:-}" ]]; then continue; fi
+  tap_key "$L" cancel; back; tap_key "$L" settings_title
   tap_key "$L" settings_language; shot 09-language
-  tap_key "$L" language_search; shot 10-language-search; back_to "$L" settings_about   # the About row is only in Settings
+  tap_key "$L" language_search; shot 10-language-search; back_to "$L" settings_about
   tap_key "$L" settings_about; shot 11-about; back
   tap_key "$L" about_tip_jar; shot 12-tip-jar; back
-  adb shell input swipe 240 200 240 650 400; sleep "$WAIT"
-  tap_text "3 $(text_of "$L" soon)"; shot 13-players-coming-soon
-  tap_key "$L" coming_soon_contact; shot 14-contact-no-email-app   # the emulator has no e-mail app
-  about_page "$L" about_privacy 15-about-privacy
-  about_page "$L" about_terms 16-about-terms
-  about_page "$L" about_licenses 17-about-licenses
+  about_page "$L" about_privacy 13-about-privacy
+  about_page "$L" about_terms 14-about-terms
+  about_page "$L" about_licenses 15-about-licenses
   adb shell input swipe 240 650 240 250 400; sleep "$WAIT"
-  tap_text "$(text_of "$L" license_text "$(text_of "$L" runtime_libraries)")"; shot 18-license-document
+  tap_text "$(text_of "$L" license_text "$(text_of "$L" runtime_libraries)")"; shot 16-license-document
 done
 echo "Saved to $OUT_ROOT"

@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Binnenkort</string>
     <string name="settings_title">Instellingen</string>
     <string name="home_unit_life">levens</string>
     <string name="home_custom_edit">Startlevens invoeren</string>
     <string name="custom_life">Eigen startlevens</string>
     <string name="custom_life_value">Eigen startlevens: %1$d</string>
-    <string name="home_unit_players">spelers</string>
     <string name="player_name">Speler %1$d</string>
     <string name="counter_increase">Levens van %1$s verhogen</string>
     <string name="counter_decrease">Levens van %1$s verlagen</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">De levens gaan terug naar %1$d.</string>
     <string name="cancel">Annuleren</string>
     <string name="settings_contact_tap_email">Tik om een e-mail te schrijven</string>
-    <string name="settings_contact_tap_copy">Tik om te kopiëren</string>
     <string name="settings_vibration">Trillen</string>
-    <string name="coming_soon_title">Binnenkort</string>
-    <string name="coming_soon_body">Deze functie wordt nog ontwikkeld.</string>
-    <string name="coming_soon_feedback_prompt">Heb je een idee of feedback? Ik hoor het graag.</string>
-    <string name="coming_soon_contact">Mail de ontwikkelaar</string>
-    <string name="coming_soon_no_email_app">Geen e-mailapp gevonden. Schrijf naar:</string>
-    <string name="coming_soon_copy">E-mail kopiëren</string>
     <string name="coming_soon_copied">E-mail gekopieerd</string>
     <string name="feedback_body">Hoi! Mijn feedback:\n\n</string>
     <string name="settings_about">Over</string>
-    <string name="settings_section_app">App</string>
     <string name="back">Terug</string>
     <string name="settings_language">Taal</string>
     <string name="language_system_default">Systeemtaal</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Runtimebibliotheken</string>
     <string name="legal_notes">Lifepoints is een onafhankelijke app. De app is niet verbonden aan of goedgekeurd door een uitgever van verzamelkaartspellen en bevat geen handelsmerken van derden.</string>
     <string name="tip_jar_text">Vind je Lifepoints leuk? Scan de code met een andere telefoon om een fooi te geven op Ko-fi. Fooien zijn vrijwillig en ontgrendelen niets.</string>
-    <string name="feature_players_3">3 spelers</string>
-    <string name="feature_players_4">4 spelers</string>
+    <string name="new_game">Nieuw spel</string>
+    <string name="start_game">Spel starten</string>
+    <string name="starting_life">Beginlevenspunten</string>
+    <string name="custom_life_range">Voer een getal van 1 tot 9999 in.</string>
+    <string name="custom_life_error">Voer een geldig getal van 1 tot 9999 in.</string>
+    <string name="new_game_question">Een nieuw spel starten?</string>
+    <string name="new_game_body">Dit vervangt het huidige spel. Beginlevenspunten per speler: %1$d.</string>
+    <string name="layouts_more">Meer</string>
+    <string name="layout_empty_bottom_left">Lege plek: linksonder.</string>
+    <string name="layout_empty_bottom_right">Lege plek: rechtsonder.</string>
+    <string name="layout_empty_top_left">Lege plek: linksboven.</string>
+    <string name="layout_empty_top_right">Lege plek: rechtsboven.</string>
+    <string name="layouts_title">Opstellingen</string>
+    <string name="layout_description">Spelers: %1$d. Onder: %2$d, links: %3$d, boven: %4$d, rechts: %5$d.</string>
+    <string name="save_custom">Opslaan</string>
 </resources>

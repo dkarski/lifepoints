@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Незабаром</string>
     <string name="settings_title">Налаштування</string>
     <string name="home_unit_life">життя</string>
     <string name="home_custom_edit">Введіть початкові життя</string>
     <string name="custom_life">Власні початкові життя</string>
     <string name="custom_life_value">Власні початкові життя: %1$d</string>
-    <string name="home_unit_players">гравці</string>
     <string name="player_name">Гравець %1$d</string>
     <string name="counter_increase">Додати життя: %1$s</string>
     <string name="counter_decrease">Відняти життя: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Життя повернуться до %1$d.</string>
     <string name="cancel">Скасувати</string>
     <string name="settings_contact_tap_email">Торкніться, щоб написати листа</string>
-    <string name="settings_contact_tap_copy">Торкніться, щоб скопіювати</string>
     <string name="settings_vibration">Вібрація</string>
-    <string name="coming_soon_title">Незабаром</string>
-    <string name="coming_soon_body">Ця функція в розробці.</string>
-    <string name="coming_soon_feedback_prompt">Маєте ідею чи відгук? Буду радий почути.</string>
-    <string name="coming_soon_contact">Написати розробнику</string>
-    <string name="coming_soon_no_email_app">Поштовий застосунок не знайдено. Напишіть на адресу:</string>
-    <string name="coming_soon_copy">Скопіювати адресу</string>
     <string name="coming_soon_copied">Адресу скопійовано</string>
     <string name="feedback_body">Вітаю! Мій відгук:\n\n</string>
     <string name="settings_about">Про застосунок</string>
-    <string name="settings_section_app">Застосунок</string>
     <string name="back">Назад</string>
     <string name="settings_language">Мова</string>
     <string name="language_system_default">Як у системі</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Бібліотеки середовища виконання</string>
     <string name="legal_notes">Lifepoints — незалежний застосунок. Він не пов’язаний із жодним видавцем колекційних карткових ігор, не схвалений ними й не містить торговельних марок третіх осіб.</string>
     <string name="tip_jar_text">Подобається Lifepoints? Відскануйте код іншим телефоном, щоб залишити чайові на Ko-fi. Чайові добровільні й нічого не відкривають.</string>
-    <string name="feature_players_3">3 гравці</string>
-    <string name="feature_players_4">4 гравці</string>
+    <string name="new_game">Нова гра</string>
+    <string name="start_game">Почати гру</string>
+    <string name="starting_life">Початкові життя</string>
+    <string name="custom_life_range">Введіть число від 1 до 9999.</string>
+    <string name="custom_life_error">Введіть допустиме число від 1 до 9999.</string>
+    <string name="new_game_question">Почати нову гру?</string>
+    <string name="new_game_body">Це замінить поточну гру. Початкові життя кожного гравця: %1$d.</string>
+    <string name="layouts_more">Ще</string>
+    <string name="layout_empty_bottom_left">Порожнє місце: знизу ліворуч.</string>
+    <string name="layout_empty_bottom_right">Порожнє місце: знизу праворуч.</string>
+    <string name="layout_empty_top_left">Порожнє місце: зверху ліворуч.</string>
+    <string name="layout_empty_top_right">Порожнє місце: зверху праворуч.</string>
+    <string name="layouts_title">Розташування</string>
+    <string name="layout_description">Гравців: %1$d. Знизу: %2$d, ліворуч: %3$d, зверху: %4$d, праворуч: %5$d.</string>
+    <string name="save_custom">Зберегти</string>
 </resources>

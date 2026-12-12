@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Yakında</string>
     <string name="settings_title">Ayarlar</string>
     <string name="home_unit_life">can</string>
     <string name="home_custom_edit">Başlangıç canını girin</string>
     <string name="custom_life">Özel başlangıç canı</string>
     <string name="custom_life_value">Özel başlangıç canı: %1$d</string>
-    <string name="home_unit_players">oyuncu</string>
     <string name="player_name">Oyuncu %1$d</string>
     <string name="counter_increase">%1$s canını artır</string>
     <string name="counter_decrease">%1$s canını azalt</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Canlar %1$d değerine döner.</string>
     <string name="cancel">İptal</string>
     <string name="settings_contact_tap_email">E-posta yazmak için dokunun</string>
-    <string name="settings_contact_tap_copy">Kopyalamak için dokunun</string>
     <string name="settings_vibration">Titreşim</string>
-    <string name="coming_soon_title">Yakında</string>
-    <string name="coming_soon_body">Bu özellik geliştiriliyor.</string>
-    <string name="coming_soon_feedback_prompt">Bir fikriniz veya geri bildiriminiz mi var? Duymaktan memnuniyet duyarım.</string>
-    <string name="coming_soon_contact">Geliştiriciyle iletişime geç</string>
-    <string name="coming_soon_no_email_app">E-posta uygulaması bulunamadı. Şu adrese yazın:</string>
-    <string name="coming_soon_copy">E-postayı kopyala</string>
     <string name="coming_soon_copied">E-posta kopyalandı</string>
     <string name="feedback_body">Merhaba! Geri bildirimim:\n\n</string>
     <string name="settings_about">Hakkında</string>
-    <string name="settings_section_app">Uygulama</string>
     <string name="back">Geri</string>
     <string name="settings_language">Dil</string>
     <string name="language_system_default">Sistem dili</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Çalışma zamanı kitaplıkları</string>
     <string name="legal_notes">Lifepoints bağımsız bir uygulamadır. Hiçbir koleksiyon kart oyunu yayıncısıyla bağlantılı değildir, onlar tarafından desteklenmez ve üçüncü taraf ticari markaları içermez.</string>
     <string name="tip_jar_text">Lifepoints\'i beğendiniz mi? Ko-fi üzerinden bahşiş bırakmak için kodu başka bir telefonla tarayın. Bahşişler isteğe bağlıdır ve hiçbir şeyin kilidini açmaz.</string>
-    <string name="feature_players_3">3 oyuncu</string>
-    <string name="feature_players_4">4 oyuncu</string>
+    <string name="new_game">Yeni oyun</string>
+    <string name="start_game">Oyunu başlat</string>
+    <string name="starting_life">Başlangıç canı</string>
+    <string name="custom_life_range">1 ile 9999 arasında bir sayı gir.</string>
+    <string name="custom_life_error">1 ile 9999 arasında geçerli bir sayı gir.</string>
+    <string name="new_game_question">Yeni bir oyun başlatılsın mı?</string>
+    <string name="new_game_body">Bu, mevcut oyunun yerini alır. Her oyuncu %1$d canla başlar.</string>
+    <string name="layouts_more">Diğer</string>
+    <string name="layout_empty_bottom_left">Boş yer: sol alt.</string>
+    <string name="layout_empty_bottom_right">Boş yer: sağ alt.</string>
+    <string name="layout_empty_top_left">Boş yer: sol üst.</string>
+    <string name="layout_empty_top_right">Boş yer: sağ üst.</string>
+    <string name="layouts_title">Düzenler</string>
+    <string name="layout_description">Oyuncular: %1$d. Alt: %2$d, sol: %3$d, üst: %4$d, sağ: %5$d.</string>
+    <string name="save_custom">Kaydet</string>
 </resources>
