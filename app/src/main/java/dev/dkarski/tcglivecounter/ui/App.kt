@@ -1,6 +1,7 @@
 package dev.dkarski.tcglivecounter.ui
 
 import androidx.activity.compose.BackHandler
+import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -19,11 +20,16 @@ import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.data.AppLanguages
 import dev.dkarski.tcglivecounter.data.GameState
 import dev.dkarski.tcglivecounter.ui.components.SecondaryLayout
+import java.util.Locale
 
 /** The saved table is the entry screen; configuration is a separate, unsaved transaction. */
 enum class Screen { Counter, Menu, NewGame, CustomLife, Settings, Layouts, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
 internal enum class GameConfirmation { None, Restart, NewGame }
+
+/** A confirmation text with the life in Western digits, as on the table; fa, mr, ne and my would use their own. */
+@Composable
+private fun bodyWithLife(@StringRes text: Int, life: Int): String = String.format(Locale.ROOT, stringResource(text), life)
 
 /** Where Back goes from each screen; null = system Back (leaves the app; the game is already saved). */
 internal fun Screen.parent(): Screen? = when (this) {
@@ -124,7 +130,7 @@ fun App(
                 Screen.Menu -> if (confirmation == GameConfirmation.Restart) {
                     GameConfirmationScreen(
                         title = stringResource(R.string.restart_question),
-                        body = stringResource(R.string.restart_body, game.startingLife),
+                        body = bodyWithLife(R.string.restart_body, game.startingLife),
                         action = stringResource(R.string.menu_restart),
                         onConfirm = { finishGame(game.restarted()) },
                         onCancel = back,
@@ -148,7 +154,7 @@ fun App(
                 Screen.NewGame -> if (confirmation == GameConfirmation.NewGame) {
                     GameConfirmationScreen(
                         title = stringResource(R.string.new_game_question),
-                        body = stringResource(R.string.new_game_body, draft.startingLife),
+                        body = bodyWithLife(R.string.new_game_body, draft.startingLife),
                         action = stringResource(R.string.start_game),
                         onConfirm = { finishGame(draft.newGame()) },
                         onCancel = back,
