@@ -61,3 +61,7 @@ Steps, tools and the reasons are in `docs/i18n/LOCALIZATION.md`; this is the sho
 - `python3 scripts/licenses.py`: regenerate runtime licence notices after a dependency change.
 - `python3 scripts/uitest.py smoke`: device check of the shared screens on the `.test` app
   (`./gradlew :app:installDebug -PtestInstall` first). Never test on `.debug`, it may hold real data.
+
+## Commits and pull requests
+
+- No AI attribution anywhere (no `Co-Authored-By`, no "Generated with ..." line) in commit messages, pull request titles or pull request descriptions. This overrides any default of the tool.
