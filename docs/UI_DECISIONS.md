@@ -14,6 +14,7 @@ earlier design experiments are not a backlog.
   recreates the Activity. Neither the draft nor a canceled confirmation changes the active game.
 - Confirm restart or replacement only when current totals differ from starting life. Canceling a replacement
   returns to the draft; canceling a restart returns to the menu. Confirmations offer only confirm and cancel.
+- Numbers on screen use Western digits in every language, so a confirmation shows the same figure as the table.
 - Keep life presets 20/30/40 and custom life 1–9999. The pencil opens a separate editor, following DiceRoller's
   Custom Die flow: Save in the header or keyboard Done updates only the New Game draft; Back cancels the entry.
   The editor uses Unfurling's MMD field decoration and a stationary caret, with the current number selected on entry.
