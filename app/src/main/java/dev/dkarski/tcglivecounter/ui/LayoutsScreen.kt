@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -27,7 +28,7 @@ internal fun LayoutsScreen(selected: TableLayout, life: Int, onSelect: (TableLay
         // opens with the chosen layout in view.
         val rows = TableLayout.entries.chunked(COLUMNS)
         val list = rememberLazyListState(initialFirstVisibleItemIndex = selected.ordinal / COLUMNS)
-        LazyColumnMMD(Modifier.fillMaxSize().padding(padding), state = list) {
+        LazyColumnMMD(Modifier.fillMaxSize().padding(padding).navigationBarsPadding(), state = list) {
             items(rows) { row ->
                 Row(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                     row.forEach { layout ->
