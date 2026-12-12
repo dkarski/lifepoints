@@ -14,7 +14,23 @@
     "MuditaOS",
     "GitHub"
   ],
-  "terms": [],
+  "terms": [
+    {
+      "en": "New Game",
+      "pl": "Nowa gra",
+      "meaning": "Open an unsaved configuration for a new game; only Start Game replaces the current game."
+    },
+    {
+      "en": "Restart",
+      "pl": "Restart",
+      "meaning": "Reset life totals using the current game configuration, without opening configuration."
+    },
+    {
+      "en": "Start Game",
+      "pl": "Rozpocznij grę",
+      "meaning": "Apply the New Game configuration and begin playing."
+    }
+  ],
   "style": [
     "Calm, plain, second person, no pressure: never congratulate, never scold, no exclamation marks unless the English has one.",
     "Use the form that fits a button (short imperative or infinitive as the language normally does on buttons).",
