@@ -1,8 +1,8 @@
 """Store screenshots of Lifepoints (see store_shots.py).
 
 The games are written to the .test app's preferences (shared_prefs/game.xml, data/GameStore.kt) with run-as: 2 players,
-starting life 30, both at 20, as in the screenshots published with 1.0.0, and
-4 players at starting life 40 for the table of four. Nothing random and no code in the app.
+starting life 20, both at 20, and
+4 players in a game started at 20 for the table of four. Nothing random and no code in the app.
 """
 import tempfile
 from pathlib import Path
@@ -11,7 +11,7 @@ TIME = '2026-11-30 10:00'
 APP = 'dev.dkarski.lifepoints.test'
 GAME = """<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
-    <int name="starting_life" value="30" />
+    <int name="starting_life" value="20" />
     <int name="player_count" value="2" />
     <string name="lives">20,20</string>
 </map>
@@ -20,9 +20,9 @@ GAME = """<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 
 FOUR = """<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
-    <int name="starting_life" value="40" />
+    <int name="starting_life" value="20" />
     <int name="player_count" value="4" />
-    <string name="lives">32,40,27,35</string>
+    <string name="lives">14,9,20,17</string>
     <string name="layout">FourGrid</string>
 </map>
 """
