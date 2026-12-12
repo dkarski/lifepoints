@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.3.0](https://github.com/dkarski/lifepoints/compare/v1.2.1...v1.3.0) (2026-12-12)
+
+
+### New
+
+* About and the shared screens were aligned with the Kompakt app template ([#24](https://github.com/dkarski/lifepoints/issues/24)) ([8795656](https://github.com/dkarski/lifepoints/commit/87956568c4b26de43a8a3087982451fe22828bc7))
+* Games for two to six players with a choice of table layouts were added ([234436c](https://github.com/dkarski/lifepoints/commit/234436c210188e7aa0ba4fb20f28714625f06628))
+* Life totals and the last change were made readable by screen readers with the player's name ([#27](https://github.com/dkarski/lifepoints/issues/27)) ([d3cbf02](https://github.com/dkarski/lifepoints/commit/d3cbf029742b5f27143559aec953b253a59b8c69))
+* New Game was separated from Settings, so a new configuration applies only when the game starts ([234436c](https://github.com/dkarski/lifepoints/commit/234436c210188e7aa0ba4fb20f28714625f06628))
+* The custom starting life was given its own editor ([234436c](https://github.com/dkarski/lifepoints/commit/234436c210188e7aa0ba4fb20f28714625f06628))
+* The store screenshot generator was added, with the game state written to the test app's preferences, and the settings screenshots were regenerated ([#31](https://github.com/dkarski/lifepoints/issues/31)) ([a3fc1f3](https://github.com/dkarski/lifepoints/commit/a3fc1f386d9c28e07ccbf5948a662b52bff15c3b))
+
+
+### Fixes
+
+* The monochrome layer of the launcher icon was drawn without its filled frame, since themed icons used its alpha and showed a solid square ([#30](https://github.com/dkarski/lifepoints/issues/30)) ([9e1f22e](https://github.com/dkarski/lifepoints/commit/9e1f22e2bc41743bc0e076b7796fe41df8d4b22a))
+
 ## [1.2.1](https://github.com/dkarski/lifepoints/compare/v1.2.0...v1.2.1) (2026-11-22)
 
 
