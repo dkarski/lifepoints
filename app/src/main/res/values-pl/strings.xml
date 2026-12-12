@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="soon">Wkrótce</string>
 
     <string name="settings_title">Ustawienia</string>
 
@@ -8,7 +7,6 @@
     <string name="home_custom_edit">Wpisz życie startowe</string>
     <string name="custom_life">Własne życie startowe</string>
     <string name="custom_life_value">Własne życie startowe: %1$d</string>
-    <string name="home_unit_players">graczy</string>
 
     <string name="player_name">Gracz %1$d</string>
     <string name="counter_increase">Zwiększ życie: %1$s</string>
@@ -25,21 +23,13 @@
     <string name="restart_body">Życie graczy wróci do %1$d.</string>
     <string name="cancel">Anuluj</string>
     <string name="settings_contact_tap_email">Stuknij, aby napisać e-mail</string>
-    <string name="settings_contact_tap_copy">Stuknij, aby skopiować</string>
     <string name="settings_vibration">Wibracje</string>
 
-    <string name="coming_soon_title">Wkrótce</string>
-    <string name="coming_soon_body">Ta funkcja jest w przygotowaniu.</string>
-    <string name="coming_soon_feedback_prompt">Masz pomysł lub uwagi? Chętnie je poznam.</string>
-    <string name="coming_soon_contact">Napisz do twórcy</string>
-    <string name="coming_soon_no_email_app">Brak aplikacji pocztowej. Napisz na adres:</string>
-    <string name="coming_soon_copy">Kopiuj e-mail</string>
     <string name="coming_soon_copied">E-mail skopiowany</string>
     <string name="feedback_body">Cześć! Moja opinia:\n\n</string>
 
     <!-- Ustawienia i O aplikacji -->
     <string name="settings_about">O aplikacji</string>
-    <string name="settings_section_app">Aplikacja</string>
     <string name="back">Wstecz</string>
     <string name="settings_language">Język</string>
     <string name="language_system_default">Język systemu</string>
@@ -74,6 +64,21 @@
     <string name="runtime_libraries">Biblioteki aplikacji</string>
     <string name="legal_notes">Lifepoints to niezależna aplikacja. Nie jest powiązana z żadnym wydawcą gier karcianych ani przez niego wspierana i nie zawiera cudzych znaków towarowych.</string>
     <string name="tip_jar_text">Podoba Ci się Lifepoints? Zeskanuj kod innym telefonem, żeby zostawić napiwek na Ko-fi. Napiwki są dobrowolne i niczego nie odblokowują.</string>
-    <string name="feature_players_3">3 graczy</string>
-    <string name="feature_players_4">4 graczy</string>
+
+    <!-- New Game edits an unsaved draft; Restart always keeps the active configuration. -->
+    <string name="new_game">Nowa gra</string>
+    <string name="start_game">Rozpocznij grę</string>
+    <string name="starting_life">Początkowe życie</string>
+    <string name="custom_life_range">Wpisz liczbę od 1 do 9999.</string>
+    <string name="custom_life_error">Wpisz poprawną liczbę od 1 do 9999.</string>
+    <string name="new_game_question">Rozpocząć nową grę?</string>
+    <string name="new_game_body">Zastąpi to obecną grę. Początkowe życie każdego gracza: %1$d.</string>
+    <string name="layouts_more">Więcej</string>
+    <string name="layout_empty_bottom_left">Puste miejsce: lewy dolny róg.</string>
+    <string name="layout_empty_bottom_right">Puste miejsce: prawy dolny róg.</string>
+    <string name="layout_empty_top_left">Puste miejsce: lewy górny róg.</string>
+    <string name="layout_empty_top_right">Puste miejsce: prawy górny róg.</string>
+    <string name="layouts_title">Układy</string>
+    <string name="layout_description">Graczy: %1$d. Dół: %2$d, lewo: %3$d, góra: %4$d, prawo: %5$d.</string>
+    <string name="save_custom">Zapisz</string>
 </resources>

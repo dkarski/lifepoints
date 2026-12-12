@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Drīzumā</string>
     <string name="settings_title">Iestatījumi</string>
     <string name="home_unit_life">dzīvības</string>
     <string name="home_custom_edit">Ievadiet sākuma dzīvības</string>
     <string name="custom_life">Savas sākuma dzīvības</string>
     <string name="custom_life_value">Savas sākuma dzīvības: %1$d</string>
-    <string name="home_unit_players">spēlētāji</string>
     <string name="player_name">Spēlētājs %1$d</string>
     <string name="counter_increase">Palielināt dzīvības: %1$s</string>
     <string name="counter_decrease">Samazināt dzīvības: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Dzīvības atgriezīsies uz %1$d.</string>
     <string name="cancel">Atcelt</string>
     <string name="settings_contact_tap_email">Pieskarieties, lai rakstītu e-pastu</string>
-    <string name="settings_contact_tap_copy">Pieskarieties, lai kopētu</string>
     <string name="settings_vibration">Vibrācija</string>
-    <string name="coming_soon_title">Drīzumā</string>
-    <string name="coming_soon_body">Šī funkcija tiek izstrādāta.</string>
-    <string name="coming_soon_feedback_prompt">Ir ideja vai atsauksme? Labprāt to uzzināšu.</string>
-    <string name="coming_soon_contact">Sazināties ar izstrādātāju</string>
-    <string name="coming_soon_no_email_app">Netika atrasta e-pasta lietotne. Rakstiet uz:</string>
-    <string name="coming_soon_copy">Kopēt e-pastu</string>
     <string name="coming_soon_copied">E-pasts nokopēts</string>
     <string name="feedback_body">Sveiki! Mana atsauksme:\n\n</string>
     <string name="settings_about">Par lietotni</string>
-    <string name="settings_section_app">Lietotne</string>
     <string name="back">Atpakaļ</string>
     <string name="settings_language">Valoda</string>
     <string name="language_system_default">Sistēmas valoda</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Izpildlaika bibliotēkas</string>
     <string name="legal_notes">Lifepoints ir neatkarīga lietotne. Tā nav saistīta ne ar vienu kolekcionējamo kāršu spēļu izdevēju, netiek tā atbalstīta un nesatur trešo personu preču zīmes.</string>
     <string name="tip_jar_text">Patīk Lifepoints? Noskenējiet kodu ar citu tālruni, lai atstātu dzeramnaudu vietnē Ko-fi. Dzeramnauda ir brīvprātīga un neko neatbloķē.</string>
-    <string name="feature_players_3">3 spēlētāji</string>
-    <string name="feature_players_4">4 spēlētāji</string>
+    <string name="new_game">Jauna spēle</string>
+    <string name="start_game">Sākt spēli</string>
+    <string name="starting_life">Sākuma dzīvības punkti</string>
+    <string name="custom_life_range">Ievadi skaitli no 1 līdz 9999.</string>
+    <string name="custom_life_error">Ievadi derīgu skaitli no 1 līdz 9999.</string>
+    <string name="new_game_question">Sākt jaunu spēli?</string>
+    <string name="new_game_body">Tas aizstās pašreizējo spēli. Katra spēlētāja sākuma dzīvības punktu skaits: %1$d.</string>
+    <string name="layouts_more">Vairāk</string>
+    <string name="layout_empty_bottom_left">Tukša vieta: apakšā pa kreisi.</string>
+    <string name="layout_empty_bottom_right">Tukša vieta: apakšā pa labi.</string>
+    <string name="layout_empty_top_left">Tukša vieta: augšā pa kreisi.</string>
+    <string name="layout_empty_top_right">Tukša vieta: augšā pa labi.</string>
+    <string name="layouts_title">Izkārtojumi</string>
+    <string name="layout_description">Spēlētāji: %1$d. Apakšā: %2$d, pa kreisi: %3$d, augšā: %4$d, pa labi: %5$d.</string>
+    <string name="save_custom">Saglabāt</string>
 </resources>

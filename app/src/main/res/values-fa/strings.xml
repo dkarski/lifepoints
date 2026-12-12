@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">به‌زودی</string>
     <string name="settings_title">تنظیمات</string>
     <string name="home_unit_life">جان</string>
     <string name="home_custom_edit">جان اولیه را وارد کنید</string>
     <string name="custom_life">جان اولیهٔ دلخواه</string>
     <string name="custom_life_value">جان اولیهٔ دلخواه: %1$d</string>
-    <string name="home_unit_players">بازیکن</string>
     <string name="player_name">بازیکن %1$d</string>
     <string name="counter_increase">افزایش جان %1$s</string>
     <string name="counter_decrease">کاهش جان %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">جان‌ها به %1$d برمی‌گردند.</string>
     <string name="cancel">لغو</string>
     <string name="settings_contact_tap_email">برای نوشتن ایمیل ضربه بزنید</string>
-    <string name="settings_contact_tap_copy">برای کپی ضربه بزنید</string>
     <string name="settings_vibration">لرزش</string>
-    <string name="coming_soon_title">به‌زودی</string>
-    <string name="coming_soon_body">این قابلیت در حال ساخت است.</string>
-    <string name="coming_soon_feedback_prompt">ایده یا نظری دارید؟ خوشحال می‌شوم بشنوم.</string>
-    <string name="coming_soon_contact">تماس با سازنده</string>
-    <string name="coming_soon_no_email_app">برنامه ایمیل پیدا نشد. به این نشانی بنویسید:</string>
-    <string name="coming_soon_copy">کپی ایمیل</string>
     <string name="coming_soon_copied">ایمیل کپی شد</string>
     <string name="feedback_body">سلام! نظر من:\n\n</string>
     <string name="settings_about">درباره</string>
-    <string name="settings_section_app">برنامه</string>
     <string name="back">بازگشت</string>
     <string name="settings_language">زبان</string>
     <string name="language_system_default">زبان سیستم</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">کتابخانه‌های زمان اجرا</string>
     <string name="legal_notes">Lifepoints یک برنامه مستقل است. با هیچ ناشر بازی کارتی کلکسیونی وابستگی ندارد، مورد تأیید آن‌ها نیست و هیچ علامت تجاری شخص ثالثی ندارد.</string>
     <string name="tip_jar_text">از Lifepoints لذت می‌برید؟ کد را با تلفن دیگری اسکن کنید تا در Ko-fi انعام بدهید. انعام داوطلبانه است و چیزی را باز نمی‌کند.</string>
-    <string name="feature_players_3">۳ بازیکن</string>
-    <string name="feature_players_4">۴ بازیکن</string>
+    <string name="new_game">بازی جدید</string>
+    <string name="start_game">شروع بازی</string>
+    <string name="starting_life">جان اولیه</string>
+    <string name="custom_life_range">عددی از 1 تا 9999 وارد کنید.</string>
+    <string name="custom_life_error">عدد معتبری از 1 تا 9999 وارد کنید.</string>
+    <string name="new_game_question">بازی جدید شروع شود؟</string>
+    <string name="new_game_body">این بازی جایگزین بازی فعلی می‌شود. هر بازیکن با %1$d جان شروع می‌کند.</string>
+    <string name="layouts_more">بیشتر</string>
+    <string name="layout_empty_bottom_left">جای خالی: پایین چپ.</string>
+    <string name="layout_empty_bottom_right">جای خالی: پایین راست.</string>
+    <string name="layout_empty_top_left">جای خالی: بالا چپ.</string>
+    <string name="layout_empty_top_right">جای خالی: بالا راست.</string>
+    <string name="layouts_title">چیدمان‌ها</string>
+    <string name="layout_description">بازیکنان: %1$d. پایین: %2$d، چپ: %3$d، بالا: %4$d، راست: %5$d.</string>
+    <string name="save_custom">ذخیره</string>
 </resources>

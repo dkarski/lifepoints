@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">בקרוב</string>
     <string name="settings_title">הגדרות</string>
     <string name="home_unit_life">חיים</string>
     <string name="home_custom_edit">הזן חיים התחלתיים</string>
     <string name="custom_life">חיים התחלתיים מותאמים</string>
     <string name="custom_life_value">חיים התחלתיים מותאמים: %1$d</string>
-    <string name="home_unit_players">שחקנים</string>
     <string name="player_name">שחקן %1$d</string>
     <string name="counter_increase">הוסף חיים ל%1$s</string>
     <string name="counter_decrease">הורד חיים ל%1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">החיים יחזרו ל־%1$d.</string>
     <string name="cancel">ביטול</string>
     <string name="settings_contact_tap_email">הקש כדי לכתוב אימייל</string>
-    <string name="settings_contact_tap_copy">הקש כדי להעתיק</string>
     <string name="settings_vibration">רטט</string>
-    <string name="coming_soon_title">בקרוב</string>
-    <string name="coming_soon_body">התכונה הזו בפיתוח.</string>
-    <string name="coming_soon_feedback_prompt">יש לך רעיון או משוב? אשמח לשמוע.</string>
-    <string name="coming_soon_contact">פנייה למפתח</string>
-    <string name="coming_soon_no_email_app">לא נמצאה אפליקציית אימייל. כתבו אל:</string>
-    <string name="coming_soon_copy">העתק אימייל</string>
     <string name="coming_soon_copied">האימייל הועתק</string>
     <string name="feedback_body">שלום! המשוב שלי:\n\n</string>
     <string name="settings_about">אודות</string>
-    <string name="settings_section_app">אפליקציה</string>
     <string name="back">חזרה</string>
     <string name="settings_language">שפה</string>
     <string name="language_system_default">שפת המערכת</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">ספריות זמן ריצה</string>
     <string name="legal_notes">Lifepoints היא אפליקציה עצמאית. היא אינה קשורה לאף מו״ל של משחקי קלפים אספניים, אינה מאושרת על ידם ואינה מכילה סימני מסחר של צדדים שלישיים.</string>
     <string name="tip_jar_text">נהנים מ-Lifepoints? סרקו את הקוד בטלפון אחר כדי להשאיר טיפ ב-Ko-fi. טיפים הם וולונטריים ואינם פותחים דבר.</string>
-    <string name="feature_players_3">3 שחקנים</string>
-    <string name="feature_players_4">4 שחקנים</string>
+    <string name="new_game">משחק חדש</string>
+    <string name="start_game">התחלת משחק</string>
+    <string name="starting_life">חיים התחלתיים</string>
+    <string name="custom_life_range">יש להזין מספר מ־1 עד 9999.</string>
+    <string name="custom_life_error">יש להזין מספר תקין מ־1 עד 9999.</string>
+    <string name="new_game_question">להתחיל משחק חדש?</string>
+    <string name="new_game_body">המשחק הנוכחי יוחלף. החיים ההתחלתיים של כל שחקן: %1$d.</string>
+    <string name="layouts_more">עוד</string>
+    <string name="layout_empty_bottom_left">מקום ריק: למטה משמאל.</string>
+    <string name="layout_empty_bottom_right">מקום ריק: למטה מימין.</string>
+    <string name="layout_empty_top_left">מקום ריק: למעלה משמאל.</string>
+    <string name="layout_empty_top_right">מקום ריק: למעלה מימין.</string>
+    <string name="layouts_title">סידורים</string>
+    <string name="layout_description">שחקנים: %1$d. למטה: %2$d, משמאל: %3$d, למעלה: %4$d, מימין: %5$d.</string>
+    <string name="save_custom">שמירה</string>
 </resources>

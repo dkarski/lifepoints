@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">விரைவில்</string>
     <string name="settings_title">அமைப்புகள்</string>
     <string name="home_unit_life">உயிர்</string>
     <string name="home_custom_edit">தொடக்க உயிரை உள்ளிடுக</string>
     <string name="custom_life">சொந்த தொடக்க உயிர்</string>
     <string name="custom_life_value">சொந்த தொடக்க உயிர்: %1$d</string>
-    <string name="home_unit_players">வீரர்கள்</string>
     <string name="player_name">வீரர் %1$d</string>
     <string name="counter_increase">%1$s உயிரைக் கூட்டு</string>
     <string name="counter_decrease">%1$s உயிரைக் குறை</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">உயிர் மீண்டும் %1$d ஆகும்.</string>
     <string name="cancel">ரத்துசெய்</string>
     <string name="settings_contact_tap_email">மின்னஞ்சல் எழுத தட்டவும்</string>
-    <string name="settings_contact_tap_copy">நகலெடுக்க தட்டவும்</string>
     <string name="settings_vibration">அதிர்வு</string>
-    <string name="coming_soon_title">விரைவில் வருகிறது</string>
-    <string name="coming_soon_body">இந்த அம்சம் உருவாக்கத்தில் உள்ளது.</string>
-    <string name="coming_soon_feedback_prompt">யோசனை அல்லது கருத்து உள்ளதா? கேட்க மகிழ்ச்சி.</string>
-    <string name="coming_soon_contact">தொடர்புகொள்</string>
-    <string name="coming_soon_no_email_app">மின்னஞ்சல் ஆப் இல்லை. இந்த முகவரிக்கு எழுதவும்:</string>
-    <string name="coming_soon_copy">மின்னஞ்சலை நகலெடு</string>
     <string name="coming_soon_copied">மின்னஞ்சல் நகலெடுக்கப்பட்டது</string>
     <string name="feedback_body">வணக்கம்! என் கருத்து:\n\n</string>
     <string name="settings_about">அறிமுகம்</string>
-    <string name="settings_section_app">ஆப்</string>
     <string name="back">பின்செல்</string>
     <string name="settings_language">மொழி</string>
     <string name="language_system_default">சிஸ்டம் மொழி</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">இயக்க நேர நூலகங்கள்</string>
     <string name="legal_notes">Lifepoints ஒரு சுயாதீன ஆப். இது எந்த டிரேடிங் கார்டு கேம் வெளியீட்டாளருடனும் தொடர்புடையதோ அவர்களால் அங்கீகரிக்கப்பட்டதோ அல்ல, மூன்றாம் தரப்பு வர்த்தக முத்திரைகள் இதில் இல்லை.</string>
     <string name="tip_jar_text">Lifepoints பிடித்திருக்கிறதா? Ko-fi-இல் டிப்ஸ் தர வேறொரு ஃபோனால் குறியீட்டை ஸ்கேன் செய்யுங்கள். டிப்ஸ் விருப்பமானது, எதையும் திறக்காது.</string>
-    <string name="feature_players_3">3 வீரர்கள்</string>
-    <string name="feature_players_4">4 வீரர்கள்</string>
+    <string name="new_game">புதிய விளையாட்டு</string>
+    <string name="start_game">தொடங்கு</string>
+    <string name="starting_life">தொடக்க உயிர்</string>
+    <string name="custom_life_range">1 முதல் 9999 வரையிலான எண்ணை உள்ளிடவும்.</string>
+    <string name="custom_life_error">1 முதல் 9999 வரையிலான செல்லுபடியான எண்ணை உள்ளிடவும்.</string>
+    <string name="new_game_question">புதிய விளையாட்டைத் தொடங்கவா?</string>
+    <string name="new_game_body">இது தற்போதைய விளையாட்டை மாற்றும். ஒவ்வொரு வீரரின் தொடக்க உயிர்: %1$d.</string>
+    <string name="layouts_more">மேலும்</string>
+    <string name="layout_empty_bottom_left">காலி இடம்: கீழ் இடது.</string>
+    <string name="layout_empty_bottom_right">காலி இடம்: கீழ் வலது.</string>
+    <string name="layout_empty_top_left">காலி இடம்: மேல் இடது.</string>
+    <string name="layout_empty_top_right">காலி இடம்: மேல் வலது.</string>
+    <string name="layouts_title">அமைப்புகள்</string>
+    <string name="layout_description">ஆட்டக்காரர்கள்: %1$d. கீழே: %2$d, இடது: %3$d, மேலே: %4$d, வலது: %5$d.</string>
+    <string name="save_custom">சேமி</string>
 </resources>

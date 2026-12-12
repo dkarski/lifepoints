@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Bientôt</string>
     <string name="settings_title">Réglages</string>
     <string name="home_unit_life">PV</string>
     <string name="home_custom_edit">Saisir les points de vie de départ</string>
     <string name="custom_life">Points de vie de départ personnalisés</string>
     <string name="custom_life_value">Points de vie de départ personnalisés : %1$d</string>
-    <string name="home_unit_players">joueurs</string>
     <string name="player_name">Joueur %1$d</string>
     <string name="counter_increase">Augmenter les points de vie de %1$s</string>
     <string name="counter_decrease">Diminuer les points de vie de %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Les points de vie reviennent à %1$d.</string>
     <string name="cancel">Annuler</string>
     <string name="settings_contact_tap_email">Touchez pour écrire un e-mail</string>
-    <string name="settings_contact_tap_copy">Touchez pour copier</string>
     <string name="settings_vibration">Vibration</string>
-    <string name="coming_soon_title">Bientôt disponible</string>
-    <string name="coming_soon_body">Fonction en développement.</string>
-    <string name="coming_soon_feedback_prompt">Une idée ou une remarque ? Écrivez-moi !</string>
-    <string name="coming_soon_contact">Écrire au développeur</string>
-    <string name="coming_soon_no_email_app">Pas d\'app de messagerie. Écrivez à :</string>
-    <string name="coming_soon_copy">Copier l\'e-mail</string>
     <string name="coming_soon_copied">E-mail copié</string>
     <string name="feedback_body">Bonjour ! Mon avis :\n\n</string>
     <string name="settings_about">À propos</string>
-    <string name="settings_section_app">Application</string>
     <string name="back">Retour</string>
     <string name="settings_language">Langue</string>
     <string name="language_system_default">Langue du système</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Bibliothèques d\'exécution</string>
     <string name="legal_notes">Lifepoints est une app indépendante. Elle n\'est affiliée à aucun éditeur de jeux de cartes à collectionner, n\'est approuvée par aucun d\'entre eux et ne contient aucune marque de tiers.</string>
     <string name="tip_jar_text">Vous aimez Lifepoints ? Scannez le code avec un autre téléphone pour laisser un pourboire sur Ko-fi. Les pourboires sont facultatifs et ne débloquent rien.</string>
-    <string name="feature_players_3">3 joueurs</string>
-    <string name="feature_players_4">4 joueurs</string>
+    <string name="new_game">Nouvelle partie</string>
+    <string name="start_game">Lancer la partie</string>
+    <string name="starting_life">Vie initiale</string>
+    <string name="custom_life_range">Saisis un nombre de 1 à 9999.</string>
+    <string name="custom_life_error">Saisis un nombre valide de 1 à 9999.</string>
+    <string name="new_game_question">Lancer une nouvelle partie ?</string>
+    <string name="new_game_body">La partie actuelle sera remplacée. Vie initiale de chaque joueur : %1$d.</string>
+    <string name="layouts_more">Plus</string>
+    <string name="layout_empty_bottom_left">Place vide : en bas à gauche.</string>
+    <string name="layout_empty_bottom_right">Place vide : en bas à droite.</string>
+    <string name="layout_empty_top_left">Place vide : en haut à gauche.</string>
+    <string name="layout_empty_top_right">Place vide : en haut à droite.</string>
+    <string name="layouts_title">Dispositions</string>
+    <string name="layout_description">Joueurs : %1$d. En bas : %2$d, à gauche : %3$d, en haut : %4$d, à droite : %5$d.</string>
+    <string name="save_custom">Enregistrer</string>
 </resources>

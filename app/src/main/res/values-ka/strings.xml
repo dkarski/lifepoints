@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">მალე</string>
     <string name="settings_title">პარამეტრები</string>
     <string name="home_unit_life">სიცოცხლე</string>
     <string name="home_custom_edit">შეიყვანეთ საწყისი სიცოცხლე</string>
     <string name="custom_life">საკუთარი საწყისი სიცოცხლე</string>
     <string name="custom_life_value">საკუთარი საწყისი სიცოცხლე: %1$d</string>
-    <string name="home_unit_players">მოთამაშე</string>
     <string name="player_name">მოთამაშე %1$d</string>
     <string name="counter_increase">%1$s: სიცოცხლის გაზრდა</string>
     <string name="counter_decrease">%1$s: სიცოცხლის შემცირება</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">სიცოცხლე დაბრუნდება %1$d-ზე.</string>
     <string name="cancel">გაუქმება</string>
     <string name="settings_contact_tap_email">შეეხეთ ელფოსტის დასაწერად</string>
-    <string name="settings_contact_tap_copy">შეეხეთ დასაკოპირებლად</string>
     <string name="settings_vibration">ვიბრაცია</string>
-    <string name="coming_soon_title">მალე</string>
-    <string name="coming_soon_body">ეს ფუნქცია მზადდება.</string>
-    <string name="coming_soon_feedback_prompt">გაქვთ იდეა ან გამოხმაურება? სიამოვნებით მოვისმენ.</string>
-    <string name="coming_soon_contact">მიწერა</string>
-    <string name="coming_soon_no_email_app">ელფოსტის აპი ვერ მოიძებნა. მისწერეთ:</string>
-    <string name="coming_soon_copy">ელფოსტის კოპირება</string>
     <string name="coming_soon_copied">ელფოსტა დაკოპირდა</string>
     <string name="feedback_body">გამარჯობა! ჩემი გამოხმაურება:\n\n</string>
     <string name="settings_about">აპის შესახებ</string>
-    <string name="settings_section_app">აპი</string>
     <string name="back">უკან</string>
     <string name="settings_language">ენა</string>
     <string name="language_system_default">სისტემის ენა</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">გაშვების ბიბლიოთეკები</string>
     <string name="legal_notes">Lifepoints დამოუკიდებელი აპია. ის არ არის დაკავშირებული კოლექციური ბანქოს თამაშების არცერთ გამომცემელთან, არ არის მათ მიერ მოწონებული და არ შეიცავს მესამე პირების სავაჭრო ნიშნებს.</string>
     <string name="tip_jar_text">მოგწონთ Lifepoints? დაასკანერეთ კოდი სხვა ტელეფონით და დატოვეთ ჩაის ფული Ko-fi-ზე. ჩაის ფული ნებაყოფლობითია და არაფერს ხსნის.</string>
-    <string name="feature_players_3">3 მოთამაშე</string>
-    <string name="feature_players_4">4 მოთამაშე</string>
+    <string name="new_game">ახალი თამაში</string>
+    <string name="start_game">თამაშის დაწყება</string>
+    <string name="starting_life">საწყისი სიცოცხლე</string>
+    <string name="custom_life_range">შეიყვანეთ რიცხვი 1-დან 9999-მდე.</string>
+    <string name="custom_life_error">შეიყვანეთ სწორი რიცხვი 1-დან 9999-მდე.</string>
+    <string name="new_game_question">დაიწყოს ახალი თამაში?</string>
+    <string name="new_game_body">ეს ჩაანაცვლებს მიმდინარე თამაშს. თითოეული მოთამაშე დაიწყებს %1$d სიცოცხლით.</string>
+    <string name="layouts_more">მეტი</string>
+    <string name="layout_empty_bottom_left">ცარიელი ადგილი: ქვემოთ მარცხნივ.</string>
+    <string name="layout_empty_bottom_right">ცარიელი ადგილი: ქვემოთ მარჯვნივ.</string>
+    <string name="layout_empty_top_left">ცარიელი ადგილი: ზემოთ მარცხნივ.</string>
+    <string name="layout_empty_top_right">ცარიელი ადგილი: ზემოთ მარჯვნივ.</string>
+    <string name="layouts_title">განლაგებები</string>
+    <string name="layout_description">მოთამაშეები: %1$d. ქვემოთ: %2$d, მარცხნივ: %3$d, ზემოთ: %4$d, მარჯვნივ: %5$d.</string>
+    <string name="save_custom">შენახვა</string>
 </resources>

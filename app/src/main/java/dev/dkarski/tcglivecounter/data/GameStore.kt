@@ -6,18 +6,16 @@ import android.content.Context
 class GameStore(context: Context) {
     private val prefs = context.getSharedPreferences("game", Context.MODE_PRIVATE)
 
-    fun load(): GameState? {
-        val lives = prefs.getString(KEY_LIVES, null)
-            ?.split(',')
-            ?.mapNotNull { it.toIntOrNull() }
-            ?: return null
-        val playerCount = prefs.getInt(KEY_PLAYER_COUNT, 0)
-        if (playerCount < 1 || lives.size != playerCount) return null
-        return GameState(
+    fun load(): GameState? = try {
+        parseStoredGame(
             startingLife = prefs.getInt(KEY_STARTING_LIFE, GameState.DEFAULT_STARTING_LIFE),
-            playerCount = playerCount,
-            lives = lives,
+            playerCount = prefs.getInt(KEY_PLAYER_COUNT, 0),
+            storedLives = prefs.getString(KEY_LIVES, null),
+            layoutName = prefs.getString(KEY_LAYOUT, null),
         )
+    } catch (_: ClassCastException) {
+        // A preference with a wrong type is unreadable, just like missing or invalid values.
+        null
     }
 
     /** Asynchronous write; Android flushes pending writes before the Activity stops. */
@@ -26,6 +24,7 @@ class GameStore(context: Context) {
             .putInt(KEY_STARTING_LIFE, state.startingLife)
             .putInt(KEY_PLAYER_COUNT, state.playerCount)
             .putString(KEY_LIVES, state.lives.joinToString(","))
+            .putString(KEY_LAYOUT, state.layout.name)
             .apply()
     }
 
@@ -33,5 +32,6 @@ class GameStore(context: Context) {
         const val KEY_STARTING_LIFE = "starting_life"
         const val KEY_PLAYER_COUNT = "player_count"
         const val KEY_LIVES = "lives"
+        const val KEY_LAYOUT = "layout"
     }
 }

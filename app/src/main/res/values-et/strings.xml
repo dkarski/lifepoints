@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Peagi</string>
     <string name="settings_title">Seaded</string>
     <string name="home_unit_life">elu</string>
     <string name="home_custom_edit">Sisesta algelud</string>
     <string name="custom_life">Oma algelud</string>
     <string name="custom_life_value">Oma algelud: %1$d</string>
-    <string name="home_unit_players">mängijat</string>
     <string name="player_name">Mängija %1$d</string>
     <string name="counter_increase">Suurenda elusid: %1$s</string>
     <string name="counter_decrease">Vähenda elusid: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Elud lähevad tagasi %1$d peale.</string>
     <string name="cancel">Tühista</string>
     <string name="settings_contact_tap_email">Puuduta, et kirjutada e-kiri</string>
-    <string name="settings_contact_tap_copy">Puuduta kopeerimiseks</string>
     <string name="settings_vibration">Vibreerimine</string>
-    <string name="coming_soon_title">Tulekul</string>
-    <string name="coming_soon_body">See funktsioon on arendamisel.</string>
-    <string name="coming_soon_feedback_prompt">On sul idee või tagasisidet? Kuulen hea meelega.</string>
-    <string name="coming_soon_contact">Võta arendajaga ühendust</string>
-    <string name="coming_soon_no_email_app">E-posti rakendust ei leitud. Kirjuta aadressil:</string>
-    <string name="coming_soon_copy">Kopeeri e-post</string>
     <string name="coming_soon_copied">E-post kopeeritud</string>
     <string name="feedback_body">Tere! Minu tagasiside:\n\n</string>
     <string name="settings_about">Teave</string>
-    <string name="settings_section_app">Rakendus</string>
     <string name="back">Tagasi</string>
     <string name="settings_language">Keel</string>
     <string name="language_system_default">Süsteemi keel</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Käitusteegid</string>
     <string name="legal_notes">Lifepoints on sõltumatu rakendus. See ei ole seotud ühegi kogumiskaardimängude kirjastajaga ega nende poolt heaks kiidetud ning ei sisalda kolmandate osapoolte kaubamärke.</string>
     <string name="tip_jar_text">Meeldib Lifepoints? Skanni kood teise telefoniga, et jätta Ko-fis jootraha. Jootraha on vabatahtlik ega ava midagi.</string>
-    <string name="feature_players_3">3 mängijat</string>
-    <string name="feature_players_4">4 mängijat</string>
+    <string name="new_game">Uus mäng</string>
+    <string name="start_game">Alusta mängu</string>
+    <string name="starting_life">Algne elupunktide arv</string>
+    <string name="custom_life_range">Sisesta arv vahemikus 1 kuni 9999.</string>
+    <string name="custom_life_error">Sisesta sobiv arv vahemikus 1 kuni 9999.</string>
+    <string name="new_game_question">Kas alustada uut mängu?</string>
+    <string name="new_game_body">See asendab praeguse mängu. Iga mängija alustab %1$d elupunktiga.</string>
+    <string name="layouts_more">Veel</string>
+    <string name="layout_empty_bottom_left">Tühi koht: all vasakul.</string>
+    <string name="layout_empty_bottom_right">Tühi koht: all paremal.</string>
+    <string name="layout_empty_top_left">Tühi koht: üleval vasakul.</string>
+    <string name="layout_empty_top_right">Tühi koht: üleval paremal.</string>
+    <string name="layouts_title">Paigutused</string>
+    <string name="layout_description">Mängijaid: %1$d. All: %2$d, vasakul: %3$d, üleval: %4$d, paremal: %5$d.</string>
+    <string name="save_custom">Salvesta</string>
 </resources>

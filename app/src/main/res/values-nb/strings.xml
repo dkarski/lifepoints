@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Snart</string>
     <string name="settings_title">Innstillinger</string>
     <string name="home_unit_life">liv</string>
     <string name="home_custom_edit">Skriv inn startliv</string>
     <string name="custom_life">Eget startliv</string>
     <string name="custom_life_value">Eget startliv: %1$d</string>
-    <string name="home_unit_players">spillere</string>
     <string name="player_name">Spiller %1$d</string>
     <string name="counter_increase">Øk liv for %1$s</string>
     <string name="counter_decrease">Reduser liv for %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Livet går tilbake til %1$d.</string>
     <string name="cancel">Avbryt</string>
     <string name="settings_contact_tap_email">Trykk for å skrive en e-post</string>
-    <string name="settings_contact_tap_copy">Trykk for å kopiere</string>
     <string name="settings_vibration">Vibrering</string>
-    <string name="coming_soon_title">Kommer snart</string>
-    <string name="coming_soon_body">Denne funksjonen er under utvikling.</string>
-    <string name="coming_soon_feedback_prompt">Har du en idé eller tilbakemelding? Jeg vil gjerne høre den.</string>
-    <string name="coming_soon_contact">Kontakt utvikleren</string>
-    <string name="coming_soon_no_email_app">Fant ingen e-postapp. Skriv til:</string>
-    <string name="coming_soon_copy">Kopier e-post</string>
     <string name="coming_soon_copied">E-post kopiert</string>
     <string name="feedback_body">Hei! Tilbakemeldingen min:\n\n</string>
     <string name="settings_about">Om</string>
-    <string name="settings_section_app">App</string>
     <string name="back">Tilbake</string>
     <string name="settings_language">Språk</string>
     <string name="language_system_default">Systemspråk</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Kjøretidsbiblioteker</string>
     <string name="legal_notes">Lifepoints er en uavhengig app. Den er ikke tilknyttet eller godkjent av noen utgiver av samlekortspill og inneholder ingen tredjeparts varemerker.</string>
     <string name="tip_jar_text">Liker du Lifepoints? Skann koden med en annen telefon for å gi tips på Ko-fi. Tips er frivillig og låser ikke opp noe.</string>
-    <string name="feature_players_3">3 spillere</string>
-    <string name="feature_players_4">4 spillere</string>
+    <string name="new_game">Nytt spill</string>
+    <string name="start_game">Start spill</string>
+    <string name="starting_life">Liv ved start</string>
+    <string name="custom_life_range">Skriv inn et tall fra 1 til 9999.</string>
+    <string name="custom_life_error">Skriv inn et gyldig tall fra 1 til 9999.</string>
+    <string name="new_game_question">Starte et nytt spill?</string>
+    <string name="new_game_body">Dette erstatter det pågående spillet. Hver spiller starter med %1$d liv.</string>
+    <string name="layouts_more">Mer</string>
+    <string name="layout_empty_bottom_left">Tom plass: nederst til venstre.</string>
+    <string name="layout_empty_bottom_right">Tom plass: nederst til høyre.</string>
+    <string name="layout_empty_top_left">Tom plass: øverst til venstre.</string>
+    <string name="layout_empty_top_right">Tom plass: øverst til høyre.</string>
+    <string name="layouts_title">Oppsett</string>
+    <string name="layout_description">Spillere: %1$d. Nederst: %2$d, til venstre: %3$d, øverst: %4$d, til høyre: %5$d.</string>
+    <string name="save_custom">Lagre</string>
 </resources>

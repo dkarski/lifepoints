@@ -1,11 +1,7 @@
 package dev.dkarski.tcglivecounter.ui
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
@@ -17,32 +13,25 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
-import com.mudita.mmd.components.buttons.ButtonMMD
-import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.tcglivecounter.AppConfig
 import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.data.AppLanguages
 import dev.dkarski.tcglivecounter.data.GameState
 import dev.dkarski.tcglivecounter.ui.components.SecondaryLayout
-import dev.dkarski.tcglivecounter.ui.components.TileHeight
 
-/**
- * The counter is the main screen. Its center button opens the Menu (Back to game, Restart, Settings).
- * Settings has the table (starting life, players) and the app settings; Language, About, TipJar and
- * ComingSoon (3/4 players) open from it; About opens its Privacy, Terms and Licenses pages.
- */
-enum class Screen { Counter, Menu, Settings, ComingSoon, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
+/** The saved table is the entry screen; configuration is a separate, unsaved transaction. */
+enum class Screen { Counter, Menu, NewGame, CustomLife, Settings, Layouts, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
+
+internal enum class GameConfirmation { None, Restart, NewGame }
 
 /** Where Back goes from each screen; null = system Back (leaves the app; the game is already saved). */
 internal fun Screen.parent(): Screen? = when (this) {
     Screen.Counter -> null
     Screen.Menu -> Screen.Counter
-    Screen.Settings -> Screen.Menu
-    Screen.ComingSoon, Screen.Language, Screen.About, Screen.TipJar -> Screen.Settings
+    Screen.Settings, Screen.NewGame -> Screen.Menu
+    Screen.Layouts, Screen.CustomLife -> Screen.NewGame
+    Screen.Language, Screen.About, Screen.TipJar -> Screen.Settings
     Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> Screen.About
 }
 
@@ -70,23 +59,10 @@ fun App(
     // so Back returns to the screen exactly as it was.
     val screenStates = rememberSaveableStateHolder()
 
-    // Restart asks first only when the game has progress (life totals differ from the start).
-    var confirmingRestart by rememberSaveable { mutableStateOf(false) }
-    // The same confirmation, opened by Settings' Restart for a pending table change: Cancel returns to Settings.
-    var confirmingFromSettings by rememberSaveable { mutableStateOf(false) }
-    // Table change waiting for confirmation (only while the game has progress); null = no pending change.
-    // Dropped when Settings is left towards the Menu.
-    var pendingLife by rememberSaveable { mutableStateOf<Int?>(null) }
+    var confirmation by rememberSaveable { mutableStateOf(GameConfirmation.None) }
+    var draft by rememberSaveable(stateSaver = NewGameDraft.Saver) { mutableStateOf(NewGameDraft.from(initialGame)) }
 
-    // Coming soon (3/4 players) and contact.
-    var feature by rememberSaveable { mutableStateOf(Feature.Players3) }
     val feedbackEnabled = AppConfig.DEVELOPER_EMAIL.isNotBlank()
-    var feedback by rememberSaveable { mutableStateOf(FeedbackState.Ready) }
-    fun showComingSoon(f: Feature) {
-        feature = f
-        feedback = if (feedbackEnabled) FeedbackState.Ready else FeedbackState.Hidden
-        screen = Screen.ComingSoon
-    }
     // About & Support. Version comes from the installed package (versionName in app/build.gradle.kts).
     val about = remember {
         AboutInfo(
@@ -103,32 +79,29 @@ fun App(
         null
     }
 
-    fun cancelRestart() {
-        confirmingRestart = false
-        if (confirmingFromSettings) {
-            confirmingFromSettings = false
-            screen = Screen.Settings // the pending table change is kept
-        }
-    }
-
     val back: () -> Unit = {
-        when {
-            screen == Screen.Menu && confirmingRestart -> cancelRestart()
-            else -> screen.parent()?.let { parent ->
-                if (screen == Screen.Settings) pendingLife = null
+        if (confirmation != GameConfirmation.None) {
+            confirmation = GameConfirmation.None
+        } else {
+            screen.parent()?.let { parent ->
+                if (screen == Screen.NewGame) draft = NewGameDraft.from(game)
+                if (screen == Screen.CustomLife) screenStates.removeState(Screen.CustomLife.name)
                 screen = parent
             }
         }
     }
     BackHandler(enabled = screen.parent() != null, onBack = back)
 
-    /** Restarts with the pending table, if Settings has one, otherwise with the same table. */
-    fun restart() {
-        setGame(pendingLife?.let { GameState.new(it, game.playerCount) } ?: game.restarted())
-        pendingLife = null
-        confirmingRestart = false
-        confirmingFromSettings = false
+    fun finishGame(next: GameState) {
+        setGame(next)
+        draft = NewGameDraft.from(next)
+        confirmation = GameConfirmation.None
         screen = Screen.Counter
+    }
+
+    fun startNewGame() {
+        if (game.hasProgress) confirmation = GameConfirmation.NewGame
+        else finishGame(draft.newGame())
     }
 
     // Surface provides the theme's content colour (onBackground) to every screen, also the fullscreen ones.
@@ -136,6 +109,7 @@ fun App(
         screenStates.SaveableStateProvider(screen.name) {
             when (screen) {
                 Screen.Counter -> GameCounterScreen(
+                    layout = game.layout,
                     lives = game.lives,
                     onLifeChange = { player, delta ->
                         // At a life limit nothing changes: nothing to save, no indicator step, no vibration.
@@ -147,18 +121,73 @@ fun App(
                     vibration = vibration,
                 )
 
-                Screen.Menu -> GameMenuScreen(
-                    confirmingRestart = confirmingRestart,
-                    startingLife = (if (confirmingFromSettings) pendingLife else null) ?: game.startingLife,
-                    onResume = { screen = Screen.Counter },
-                    onRestart = { if (game.hasProgress) confirmingRestart = true else restart() },
-                    onConfirmRestart = ::restart,
-                    onCancelRestart = ::cancelRestart,
-                    onSettings = { screen = Screen.Settings },
+                Screen.Menu -> if (confirmation == GameConfirmation.Restart) {
+                    GameConfirmationScreen(
+                        title = stringResource(R.string.restart_question),
+                        body = stringResource(R.string.restart_body, game.startingLife),
+                        action = stringResource(R.string.menu_restart),
+                        onConfirm = { finishGame(game.restarted()) },
+                        onCancel = back,
+                    )
+                } else {
+                    GameMenuScreen(
+                        onResume = { screen = Screen.Counter },
+                        onRestart = {
+                            if (game.hasProgress) confirmation = GameConfirmation.Restart
+                            else finishGame(game.restarted())
+                        },
+                        onNewGame = {
+                            draft = NewGameDraft.from(game)
+                            screenStates.removeState(Screen.NewGame.name)
+                            screen = Screen.NewGame
+                        },
+                        onSettings = { screen = Screen.Settings },
+                    )
+                }
+
+                Screen.NewGame -> if (confirmation == GameConfirmation.NewGame) {
+                    GameConfirmationScreen(
+                        title = stringResource(R.string.new_game_question),
+                        body = stringResource(R.string.new_game_body, draft.startingLife),
+                        action = stringResource(R.string.start_game),
+                        onConfirm = { finishGame(draft.newGame()) },
+                        onCancel = back,
+                    )
+                } else {
+                    NewGameScreen(
+                        draft = draft,
+                        onDraftChange = { draft = it },
+                        onEditCustom = {
+                            screenStates.removeState(Screen.CustomLife.name)
+                            screen = Screen.CustomLife
+                        },
+                        onStart = ::startNewGame,
+                        onBack = back,
+                        onMoreLayouts = { screen = Screen.Layouts },
+                    )
+                }
+
+                Screen.CustomLife -> CustomLifeScreen(
+                    life = draft.startingLife,
+                    onSave = { life ->
+                        draft = draft.select(life)
+                        screenStates.removeState(Screen.CustomLife.name)
+                        screen = Screen.NewGame
+                    },
+                    onBack = back,
+                )
+
+                Screen.Layouts -> LayoutsScreen(
+                    selected = draft.layout,
+                    life = draft.startingLife,
+                    onSelect = { layout ->
+                        draft = draft.select(layout)
+                        screen = Screen.NewGame
+                    },
+                    onBack = back,
                 )
 
                 Screen.Settings -> SecondaryLayout(title = stringResource(R.string.settings_title), onBack = back) { padding ->
-                    val focusManager = LocalFocusManager.current
                     SettingsScreen(
                         vibration = vibration,
                         onVibrationChange = onVibrationChange,
@@ -170,60 +199,6 @@ fun App(
                             screen = Screen.About
                         },
                         onTipJar = if (TipJarQr.URL.isNotBlank()) { { screen = Screen.TipJar } } else null,
-                        contentPadding = padding,
-                        // The table comes first, without a heading: the life and player tiles say what they are.
-                        appSettings = {
-                            Column(Modifier.padding(top = 8.dp, end = 16.dp)) {
-                                TableSettings(
-                                    life = pendingLife ?: game.startingLife,
-                                    onLifeSelect = { life ->
-                                        when {
-                                            // Nothing to lose: the new table starts at once.
-                                            !game.hasProgress -> {
-                                                if (life != game.startingLife) setGame(GameState.new(life, game.playerCount))
-                                                pendingLife = null
-                                            }
-                                            life == game.startingLife -> pendingLife = null
-                                            else -> pendingLife = life
-                                        }
-                                    },
-                                    onComingSoonPlayers = ::showComingSoon,
-                                )
-                            }
-                        },
-                        // While a table change waits for confirmation (the game has progress), Restart stays below
-                        // the list, named like the menu's Restart. It opens the same confirmation as the menu, with
-                        // the new starting life; leaving Settings drops the change. No animation (E Ink refreshes).
-                        bottomAction = if (pendingLife == null) null else { {
-                            ButtonMMD(
-                                onClick = {
-                                    focusManager.clearFocus()
-                                    confirmingFromSettings = true
-                                    confirmingRestart = true
-                                    screen = Screen.Menu
-                                },
-                                modifier = Modifier.fillMaxWidth().padding(16.dp).height(TileHeight),
-                            ) {
-                                TextMMD(stringResource(R.string.menu_restart), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                            }
-                        } },
-                    )
-                }
-
-                Screen.ComingSoon -> SecondaryLayout(
-                    title = stringResource(if (feature == Feature.Players4) R.string.feature_players_4 else R.string.feature_players_3),
-                    onBack = back,
-                ) { padding ->
-                    ComingSoonScreen(
-                        feedback = feedback,
-                        email = AppConfig.DEVELOPER_EMAIL,
-                        onContact = {
-                            if (!openFeedbackEmail(context, feature)) feedback = FeedbackState.NoEmailApp
-                        },
-                        onCopyEmail = {
-                            copyDeveloperEmail(context)
-                            feedback = FeedbackState.Copied
-                        },
                         contentPadding = padding,
                     )
                 }

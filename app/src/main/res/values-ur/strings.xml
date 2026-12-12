@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">جلد</string>
     <string name="settings_title">ترتیبات</string>
     <string name="home_unit_life">زندگی</string>
     <string name="home_custom_edit">ابتدائی زندگی درج کریں</string>
     <string name="custom_life">اپنی ابتدائی زندگی</string>
     <string name="custom_life_value">اپنی ابتدائی زندگی: %1$d</string>
-    <string name="home_unit_players">کھلاڑی</string>
     <string name="player_name">کھلاڑی %1$d</string>
     <string name="counter_increase">%1$s کی زندگی بڑھائیں</string>
     <string name="counter_decrease">%1$s کی زندگی گھٹائیں</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">زندگی %1$d پر واپس آ جائے گی۔</string>
     <string name="cancel">منسوخ کریں</string>
     <string name="settings_contact_tap_email">ای میل لکھنے کے لیے تھپتھپائیں</string>
-    <string name="settings_contact_tap_copy">کاپی کرنے کے لیے تھپتھپائیں</string>
     <string name="settings_vibration">وائبریشن</string>
-    <string name="coming_soon_title">جلد آ رہا ہے</string>
-    <string name="coming_soon_body">یہ فیچر تیار ہو رہا ہے۔</string>
-    <string name="coming_soon_feedback_prompt">کوئی خیال یا رائے ہے؟ مجھے سن کر خوشی ہوگی۔</string>
-    <string name="coming_soon_contact">ڈیولپر سے رابطہ کریں</string>
-    <string name="coming_soon_no_email_app">کوئی ای میل ایپ نہیں ملی۔ اس پتے پر لکھیں:</string>
-    <string name="coming_soon_copy">ای میل کاپی کریں</string>
     <string name="coming_soon_copied">ای میل کاپی ہو گئی</string>
     <string name="feedback_body">السلام علیکم! میری رائے:\n\n</string>
     <string name="settings_about">ایپ کے بارے میں</string>
-    <string name="settings_section_app">ایپ</string>
     <string name="back">واپس</string>
     <string name="settings_language">زبان</string>
     <string name="language_system_default">سسٹم کی زبان</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">رن ٹائم لائبریریاں</string>
     <string name="legal_notes">Lifepoints ایک آزاد ایپ ہے۔ اس کا کسی بھی ٹریڈنگ کارڈ گیم پبلشر سے کوئی تعلق نہیں، نہ ہی وہ اس کی توثیق کرتے ہیں، اور اس میں کسی تیسرے فریق کے ٹریڈ مارک شامل نہیں۔</string>
     <string name="tip_jar_text">Lifepoints پسند آئی؟ Ko-fi پر ٹپ دینے کے لیے کوڈ کو دوسرے فون سے اسکین کریں۔ ٹپ اختیاری ہے اور کچھ بھی ان لاک نہیں کرتی۔</string>
-    <string name="feature_players_3">3 کھلاڑی</string>
-    <string name="feature_players_4">4 کھلاڑی</string>
+    <string name="new_game">نیا کھیل</string>
+    <string name="start_game">کھیل شروع کریں</string>
+    <string name="starting_life">ابتدائی زندگی</string>
+    <string name="custom_life_range">1 سے 9999 تک کوئی عدد درج کریں۔</string>
+    <string name="custom_life_error">1 سے 9999 تک کوئی درست عدد درج کریں۔</string>
+    <string name="new_game_question">نیا کھیل شروع کریں؟</string>
+    <string name="new_game_body">یہ موجودہ کھیل کی جگہ لے گا۔ ہر کھلاڑی کی ابتدائی زندگی: %1$d۔</string>
+    <string name="layouts_more">مزید</string>
+    <string name="layout_empty_bottom_left">خالی جگہ: نیچے بائیں۔</string>
+    <string name="layout_empty_bottom_right">خالی جگہ: نیچے دائیں۔</string>
+    <string name="layout_empty_top_left">خالی جگہ: اوپر بائیں۔</string>
+    <string name="layout_empty_top_right">خالی جگہ: اوپر دائیں۔</string>
+    <string name="layouts_title">ترتیبیں</string>
+    <string name="layout_description">کھلاڑی: %1$d۔ نیچے: %2$d، بائیں: %3$d، اوپر: %4$d، دائیں: %5$d۔</string>
+    <string name="save_custom">محفوظ کریں</string>
 </resources>

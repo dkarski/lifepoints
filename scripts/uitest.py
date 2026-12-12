@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Short UI checks on the device, only in the separate .test app (./gradlew :app:installDebug -PtestInstall).
 
-    python3 scripts/uitest.py smoke        # Counter > Menu > Settings > Language/About pages/licence document and back
+    python3 scripts/uitest.py flow         # Game configuration, custom editor, confirmations and persistence
+    python3 scripts/uitest.py smoke        # Shared Settings/Language/About shell and Back
 
 As a library for your own checks:
 
     import sys; sys.path.insert(0, "scripts"); from uitest import *
     wake(); reset(language="pl"); start(); tap("Ustawienia"); ok(find("Wibracje"), "settings"); shot("settings")
 
-Elements are found by text or content description; "Open source*" = starts with. Screenshots go to screenshots/uitest/.
+Device UI checks require exclusive use of the device; input aborts if another app is foreground.
+Elements are found within the .test package by text or content description; "Open source*" = starts with. Screenshots go to screenshots/uitest/.
 Add a reset of your app's own data (database, files) next to reset(). Remove the app at the end: adb uninstall <APP>
 """
 import re
@@ -62,6 +64,8 @@ def nodes():
 def find(text):
     prefix = text[:-1] if text.endswith("*") else None
     for n in nodes():
+        if n["pkg"] != APP:
+            continue
         if text in (n["t"], n["d"]) or prefix and (n["t"].startswith(prefix) or n["d"].startswith(prefix)):
             return n
 
@@ -74,11 +78,21 @@ def _center(text):
     return str((x1 + x2) // 2), str((y1 + y2) // 2)
 
 
+def require_app_foreground():
+    """Never inject input into another app when the device is shared or manually switched."""
+    info = adb("shell", "dumpsys", "activity", "activities")
+    resumed = [line for line in info.splitlines() if "mResumedActivity:" in line or "topResumedActivity=" in line]
+    if not resumed or any(f"{APP}/" not in line for line in resumed):
+        raise RuntimeError("Stopped: the disposable Lifepoints app is not in the foreground. Device UI checks require exclusive use.")
+
+
 def tap(text):
+    require_app_foreground()
     adb("shell", "input", "tap", *_center(text)); time.sleep(0.9)
 
 
 def hold(text):
+    require_app_foreground()
     x, y = _center(text)
     adb("shell", "input", "swipe", x, y, x, y, "900"); time.sleep(1)
 
@@ -86,6 +100,7 @@ def hold(text):
 def scroll_to(text, swipes=6):
     """Swipe the list up until [text] is on the screen (MMD lists jump a page per swipe)."""
     for _ in range(swipes):
+        require_app_foreground()
         if find(text):
             return True
         adb("shell", "input", "swipe", "240", "650", "240", "250", "300"); time.sleep(1.2)
@@ -93,10 +108,12 @@ def scroll_to(text, swipes=6):
 
 
 def back():
+    require_app_foreground()
     adb("shell", "input", "keyevent", "4"); time.sleep(0.9)
 
 
 def typ(text):
+    require_app_foreground()
     adb("shell", "input", "text", text.replace(" ", "%s")); time.sleep(0.9)
 
 
@@ -151,6 +168,50 @@ def reset(language=None, vibration=None):
             _put(prefs, "shared_prefs/settings.xml")
 
 
+def stored_game():
+    """Read only the disposable app's actual persisted game, not a copy of UI state."""
+    import xml.etree.ElementTree as ET
+    xml = adb("exec-out", "run-as", APP, "cat", "shared_prefs/game.xml")
+    return {n.get("name"): n.get("value", n.text) for n in ET.fromstring(xml)}
+
+
+def flow():
+    """Focused game/configuration check; the shared About/legal shell is covered separately by smoke."""
+    wake(); reset(language="en"); start()
+    original = stored_game()
+    tap("Game menu"); tap("New Game"); tap("30 life"); tap("Back")
+    ok(stored_game() == original, "canceling configuration leaves the active game unchanged")
+    tap("New Game"); tap("Custom starting life"); typ("25")
+    # Exercise the new saved configuration format together with the separate saved editor.
+    adb("shell", "input", "keyevent", "KEYCODE_HOME"); time.sleep(1)
+    adb("shell", "am", "kill", APP); start()
+    ok(find("25"), "editor text survives background process recreation")
+    tap("Save")
+    ok(stored_game() == original, "saving the editor updates only the draft")
+    tap("Custom starting life: 25"); typ("40"); tap("Back")
+    ok(find("Custom starting life: 25"), "canceling the editor keeps the selected custom value")
+    tap("Start Game")
+    ok(stored_game().get("starting_life") == "25" and stored_game().get("lives") == "25,25", "Start commits the selected configuration")
+    tap("Decrease life of Player 1"); played = stored_game()
+    tap("Game menu"); shot("final-flow-menu"); tap("Restart"); back()
+    ok(stored_game() == played, "Back from restart confirmation preserves the played game")
+    tap("New Game"); tap("40 life"); tap("Start Game"); tap("Cancel")
+    ok(stored_game() == played, "canceling replacement preserves the active game")
+    tap("Back"); tap("Restart"); tap("Restart")
+    ok(stored_game().get("lives") == "25,25", "Restart retains the active configuration after an abandoned draft")
+    tap("Game menu"); tap("Settings"); tap("Vibration")
+    ok(stored_game().get("lives") == "25,25", "global preference changes leave life totals unchanged")
+    kill(); start()
+    ok(stored_game().get("starting_life") == "25", "active game survives relaunch")
+    kill()
+    finish()
+
+
+def finish():
+    print(f"{sum(RESULTS)}/{len(RESULTS)} passed; screenshots in {SHOTS.relative_to(ROOT)}")
+    sys.exit(0 if all(RESULTS) else 1)
+
+
 def smoke():
     """The shared shell in English: every screen opens, and the arrow and system Back return to the right place."""
     if "package:" not in adb("shell", "pm", "path", APP):
@@ -173,11 +234,13 @@ def smoke():
     back(); back(); ok(find("Continue Game"), "system Back from settings returns to the menu")
     back(); ok(find("Game menu") and not find("Continue Game"), "back to the counter")
     kill()
-    print(f"{sum(RESULTS)}/{len(RESULTS)} passed; screenshots in {SHOTS.relative_to(ROOT)}")
-    sys.exit(0 if all(RESULTS) else 1)
+    finish()
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] != ["smoke"]:
+    if sys.argv[1:] == ["flow"]:
+        flow()
+    elif sys.argv[1:] == ["smoke"]:
+        smoke()
+    else:
         sys.exit(__doc__)
-    smoke()

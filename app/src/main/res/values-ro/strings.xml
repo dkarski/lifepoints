@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">În curând</string>
     <string name="settings_title">Setări</string>
     <string name="home_unit_life">vieți</string>
     <string name="home_custom_edit">Introduceți viețile inițiale</string>
     <string name="custom_life">Vieți inițiale personalizate</string>
     <string name="custom_life_value">Vieți inițiale personalizate: %1$d</string>
-    <string name="home_unit_players">jucători</string>
     <string name="player_name">Jucătorul %1$d</string>
     <string name="counter_increase">Crește viețile pentru %1$s</string>
     <string name="counter_decrease">Scade viețile pentru %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Viețile revin la %1$d.</string>
     <string name="cancel">Anulează</string>
     <string name="settings_contact_tap_email">Atingeți pentru a scrie un e-mail</string>
-    <string name="settings_contact_tap_copy">Atingeți pentru a copia</string>
     <string name="settings_vibration">Vibrații</string>
-    <string name="coming_soon_title">În curând</string>
-    <string name="coming_soon_body">Această funcție este în dezvoltare.</string>
-    <string name="coming_soon_feedback_prompt">Aveți o idee sau o sugestie? Mi-ar plăcea să o aflu.</string>
-    <string name="coming_soon_contact">Contactați dezvoltatorul</string>
-    <string name="coming_soon_no_email_app">Nu s-a găsit nicio aplicație de e-mail. Scrieți la:</string>
-    <string name="coming_soon_copy">Copiați e-mailul</string>
     <string name="coming_soon_copied">E-mail copiat</string>
     <string name="feedback_body">Bună! Părerea mea:\n\n</string>
     <string name="settings_about">Despre</string>
-    <string name="settings_section_app">Aplicație</string>
     <string name="back">Înapoi</string>
     <string name="settings_language">Limbă</string>
     <string name="language_system_default">Limba sistemului</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Biblioteci de rulare</string>
     <string name="legal_notes">Lifepoints este o aplicație independentă. Nu este afiliată și nu este susținută de niciun editor de jocuri de cărți de colecție și nu conține mărci comerciale ale terților.</string>
     <string name="tip_jar_text">Vă place Lifepoints? Scanați codul cu alt telefon pentru a lăsa un bacșiș pe Ko-fi. Bacșișurile sunt voluntare și nu deblochează nimic.</string>
-    <string name="feature_players_3">3 jucători</string>
-    <string name="feature_players_4">4 jucători</string>
+    <string name="new_game">Joc nou</string>
+    <string name="start_game">Începe jocul</string>
+    <string name="starting_life">Viață inițială</string>
+    <string name="custom_life_range">Introdu un număr de la 1 la 9999.</string>
+    <string name="custom_life_error">Introdu un număr valid de la 1 la 9999.</string>
+    <string name="new_game_question">Începi un joc nou?</string>
+    <string name="new_game_body">Acesta va înlocui jocul curent. Puncte de viață inițiale pentru fiecare jucător: %1$d.</string>
+    <string name="layouts_more">Altele</string>
+    <string name="layout_empty_bottom_left">Loc liber: stânga jos.</string>
+    <string name="layout_empty_bottom_right">Loc liber: dreapta jos.</string>
+    <string name="layout_empty_top_left">Loc liber: stânga sus.</string>
+    <string name="layout_empty_top_right">Loc liber: dreapta sus.</string>
+    <string name="layouts_title">Așezări</string>
+    <string name="layout_description">Jucători: %1$d. Jos: %2$d, stânga: %3$d, sus: %4$d, dreapta: %5$d.</string>
+    <string name="save_custom">Salvează</string>
 </resources>

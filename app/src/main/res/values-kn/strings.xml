@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">ಶೀಘ್ರದಲ್ಲೇ</string>
     <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="home_unit_life">ಲೈಫ್</string>
     <string name="home_custom_edit">ಆರಂಭಿಕ ಲೈಫ್ ನಮೂದಿಸಿ</string>
     <string name="custom_life">ಸ್ವಂತ ಆರಂಭಿಕ ಲೈಫ್</string>
     <string name="custom_life_value">ಸ್ವಂತ ಆರಂಭಿಕ ಲೈಫ್: %1$d</string>
-    <string name="home_unit_players">ಆಟಗಾರರು</string>
     <string name="player_name">ಆಟಗಾರ %1$d</string>
     <string name="counter_increase">%1$s ಲೈಫ್ ಹೆಚ್ಚಿಸಿ</string>
     <string name="counter_decrease">%1$s ಲೈಫ್ ಕಡಿಮೆ ಮಾಡಿ</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">ಲೈಫ್ ಮತ್ತೆ %1$d ಆಗುತ್ತದೆ.</string>
     <string name="cancel">ರದ್ದುಮಾಡಿ</string>
     <string name="settings_contact_tap_email">ಇಮೇಲ್ ಬರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
-    <string name="settings_contact_tap_copy">ನಕಲಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
     <string name="settings_vibration">ಕಂಪನ</string>
-    <string name="coming_soon_title">ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ</string>
-    <string name="coming_soon_body">ಈ ವೈಶಿಷ್ಟ್ಯ ಸಿದ್ಧವಾಗುತ್ತಿದೆ.</string>
-    <string name="coming_soon_feedback_prompt">ಏನಾದರೂ ಐಡಿಯಾ ಅಥವಾ ಅಭಿಪ್ರಾಯ ಇದೆಯೇ? ಕೇಳಲು ಸಂತೋಷ.</string>
-    <string name="coming_soon_contact">ಡೆವಲಪರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
-    <string name="coming_soon_no_email_app">ಇಮೇಲ್ ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ. ಈ ವಿಳಾಸಕ್ಕೆ ಬರೆಯಿರಿ:</string>
-    <string name="coming_soon_copy">ಇಮೇಲ್ ನಕಲಿಸಿ</string>
     <string name="coming_soon_copied">ಇಮೇಲ್ ನಕಲಿಸಲಾಗಿದೆ</string>
     <string name="feedback_body">ನಮಸ್ಕಾರ! ನನ್ನ ಅಭಿಪ್ರಾಯ:\n\n</string>
     <string name="settings_about">ಆ್ಯಪ್ ಕುರಿತು</string>
-    <string name="settings_section_app">ಆ್ಯಪ್</string>
     <string name="back">ಹಿಂದೆ</string>
     <string name="settings_language">ಭಾಷೆ</string>
     <string name="language_system_default">ಸಿಸ್ಟಮ್ ಭಾಷೆ</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">ರನ್‌ಟೈಮ್ ಲೈಬ್ರರಿಗಳು</string>
     <string name="legal_notes">Lifepoints ಒಂದು ಸ್ವತಂತ್ರ ಆ್ಯಪ್. ಇದು ಯಾವುದೇ ಟ್ರೇಡಿಂಗ್ ಕಾರ್ಡ್ ಗೇಮ್ ಪ್ರಕಾಶಕರೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ ಅಥವಾ ಅವರಿಂದ ಅನುಮೋದಿತವಲ್ಲ ಮತ್ತು ಮೂರನೇ ಪಕ್ಷದ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳನ್ನು ಹೊಂದಿಲ್ಲ.</string>
     <string name="tip_jar_text">Lifepoints ಇಷ್ಟವಾಯಿತೇ? Ko-fi ನಲ್ಲಿ ಟಿಪ್ ನೀಡಲು ಬೇರೆ ಫೋನ್‌ನಿಂದ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಟಿಪ್ ಸ್ವಯಂಪ್ರೇರಿತ ಮತ್ತು ಏನನ್ನೂ ಅನ್‌ಲಾಕ್ ಮಾಡುವುದಿಲ್ಲ.</string>
-    <string name="feature_players_3">3 ಆಟಗಾರರು</string>
-    <string name="feature_players_4">4 ಆಟಗಾರರು</string>
+    <string name="new_game">ಹೊಸ ಆಟ</string>
+    <string name="start_game">ಆಟ ಆರಂಭಿಸಿ</string>
+    <string name="starting_life">ಆರಂಭಿಕ ಜೀವ</string>
+    <string name="custom_life_range">1 ರಿಂದ 9999 ರವರೆಗಿನ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="custom_life_error">1 ರಿಂದ 9999 ರವರೆಗಿನ ಮಾನ್ಯ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="new_game_question">ಹೊಸ ಆಟ ಆರಂಭಿಸಬೇಕೇ?</string>
+    <string name="new_game_body">ಇದು ಪ್ರಸ್ತುತ ಆಟವನ್ನು ಬದಲಿಸುತ್ತದೆ. ಪ್ರತಿಯೊಬ್ಬ ಆಟಗಾರನ ಆರಂಭಿಕ ಜೀವ: %1$d.</string>
+    <string name="layouts_more">ಇನ್ನಷ್ಟು</string>
+    <string name="layout_empty_bottom_left">ಖಾಲಿ ಸ್ಥಳ: ಕೆಳಗೆ ಎಡ.</string>
+    <string name="layout_empty_bottom_right">ಖಾಲಿ ಸ್ಥಳ: ಕೆಳಗೆ ಬಲ.</string>
+    <string name="layout_empty_top_left">ಖಾಲಿ ಸ್ಥಳ: ಮೇಲೆ ಎಡ.</string>
+    <string name="layout_empty_top_right">ಖಾಲಿ ಸ್ಥಳ: ಮೇಲೆ ಬಲ.</string>
+    <string name="layouts_title">ವಿನ್ಯಾಸಗಳು</string>
+    <string name="layout_description">ಆಟಗಾರರು: %1$d. ಕೆಳಗೆ: %2$d, ಎಡಕ್ಕೆ: %3$d, ಮೇಲೆ: %4$d, ಬಲಕ್ಕೆ: %5$d.</string>
+    <string name="save_custom">ಉಳಿಸಿ</string>
 </resources>

@@ -33,5 +33,6 @@ SHOTS = [
     dict(name='02-menu', reset=dict(language='en'), prepare=game, steps=[menu('Game menu')]),
     dict(name='03-settings', reset=dict(language='en'), prepare=game, steps=[menu('Game menu'), menu('Settings')]),
     dict(name='04-menu-ja', reset=dict(language='ja'), prepare=game, steps=[menu('ゲームメニュー')]),
+    dict(name='06-new-game', reset=dict(language='en'), prepare=game, steps=[menu('Game menu'), menu('New Game')]),
     dict(name='05-settings-es', reset=dict(language='es'), prepare=game, steps=[menu('Menú de la partida'), menu('Ajustes')]),
 ]

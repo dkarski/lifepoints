@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">త్వరలో</string>
     <string name="settings_title">సెట్టింగ్‌లు</string>
     <string name="home_unit_life">లైఫ్</string>
     <string name="home_custom_edit">ప్రారంభ లైఫ్ నమోదు చేయండి</string>
     <string name="custom_life">సొంత ప్రారంభ లైఫ్</string>
     <string name="custom_life_value">సొంత ప్రారంభ లైఫ్: %1$d</string>
-    <string name="home_unit_players">ఆటగాళ్లు</string>
     <string name="player_name">ఆటగాడు %1$d</string>
     <string name="counter_increase">%1$s లైఫ్ పెంచండి</string>
     <string name="counter_decrease">%1$s లైఫ్ తగ్గించండి</string>
@@ -17,23 +14,15 @@
     <string name="counter_series">మార్పు: %1$s</string>
     <string name="counter_open_menu">ఆట మెనూ</string>
     <string name="menu_continue">ఆట కొనసాగించండి</string>
-    <string name="menu_restart">మళ్లీ ప్రారంభించండి</string>
+    <string name="menu_restart">మళ్లీ మొదలు</string>
     <string name="restart_question">ఆటను మళ్లీ ప్రారంభించాలా?</string>
     <string name="restart_body">లైఫ్ మళ్లీ %1$d అవుతుంది.</string>
     <string name="cancel">రద్దు చేయండి</string>
     <string name="settings_contact_tap_email">ఇమెయిల్ రాయడానికి నొక్కండి</string>
-    <string name="settings_contact_tap_copy">కాపీ చేయడానికి నొక్కండి</string>
     <string name="settings_vibration">వైబ్రేషన్</string>
-    <string name="coming_soon_title">త్వరలో రాబోతోంది</string>
-    <string name="coming_soon_body">ఈ ఫీచర్ తయారవుతోంది.</string>
-    <string name="coming_soon_feedback_prompt">ఏదైనా ఆలోచన లేదా అభిప్రాయం ఉందా? వినడానికి సంతోషిస్తాను.</string>
-    <string name="coming_soon_contact">డెవలపర్‌ను సంప్రదించండి</string>
-    <string name="coming_soon_no_email_app">ఇమెయిల్ యాప్ కనిపించలేదు. ఈ చిరునామాకు రాయండి:</string>
-    <string name="coming_soon_copy">ఇమెయిల్ కాపీ చేయండి</string>
     <string name="coming_soon_copied">ఇమెయిల్ కాపీ అయింది</string>
     <string name="feedback_body">నమస్కారం! నా అభిప్రాయం:\n\n</string>
     <string name="settings_about">యాప్ గురించి</string>
-    <string name="settings_section_app">యాప్</string>
     <string name="back">వెనుకకు</string>
     <string name="settings_language">భాష</string>
     <string name="language_system_default">సిస్టమ్ భాష</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">రన్‌టైమ్ లైబ్రరీలు</string>
     <string name="legal_notes">Lifepoints ఒక స్వతంత్ర యాప్. ఇది ఏ ట్రేడింగ్ కార్డ్ గేమ్ ప్రచురణకర్తతోనూ అనుబంధం కలిగినది కాదు, వారిచే ఆమోదించబడినది కాదు, ఇందులో మూడవ పక్ష ట్రేడ్‌మార్క్‌లు లేవు.</string>
     <string name="tip_jar_text">Lifepoints నచ్చిందా? Ko-fiలో టిప్ ఇవ్వడానికి వేరే ఫోన్‌తో కోడ్‌ను స్కాన్ చేయండి. టిప్‌లు స్వచ్ఛందం, ఏదీ అన్‌లాక్ చేయవు.</string>
-    <string name="feature_players_3">3 ఆటగాళ్లు</string>
-    <string name="feature_players_4">4 ఆటగాళ్లు</string>
+    <string name="new_game">కొత్త ఆట</string>
+    <string name="start_game">ఆట మొదలుపెట్టు</string>
+    <string name="starting_life">ప్రారంభ జీవితం</string>
+    <string name="custom_life_range">1 నుండి 9999 వరకు సంఖ్యను నమోదు చేయండి.</string>
+    <string name="custom_life_error">1 నుండి 9999 వరకు చెల్లుబాటు అయ్యే సంఖ్యను నమోదు చేయండి.</string>
+    <string name="new_game_question">కొత్త ఆట ప్రారంభించాలా?</string>
+    <string name="new_game_body">ఇది ప్రస్తుత ఆటను భర్తీ చేస్తుంది. ప్రతి ఆటగాడి ప్రారంభ జీవితం: %1$d.</string>
+    <string name="layouts_more">మరిన్ని</string>
+    <string name="layout_empty_bottom_left">ఖాళీ స్థలం: కింద ఎడమ.</string>
+    <string name="layout_empty_bottom_right">ఖాళీ స్థలం: కింద కుడి.</string>
+    <string name="layout_empty_top_left">ఖాళీ స్థలం: పైన ఎడమ.</string>
+    <string name="layout_empty_top_right">ఖాళీ స్థలం: పైన కుడి.</string>
+    <string name="layouts_title">అమరికలు</string>
+    <string name="layout_description">ఆటగాళ్లు: %1$d. కింద: %2$d, ఎడమ: %3$d, పైన: %4$d, కుడి: %5$d.</string>
+    <string name="save_custom">సేవ్ చేయండి</string>
 </resources>

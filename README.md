@@ -5,25 +5,32 @@ Made for the [Mudita Kompakt](https://mudita.com/products/phones/mudita-kompakt/
 
 <p>
   <img src="store/screenshots/01-counter.png" width="190" alt="Two-player life counter with a white top half and a black bottom half">
-  <img src="store/screenshots/02-menu.png" width="190" alt="Game menu with Continue Game, Restart and Settings">
-  <img src="store/screenshots/03-settings.png" width="190" alt="Settings with a new starting life selected and Restart ready to apply it">
+  <img src="store/screenshots/02-menu.png" width="190" alt="Game menu with Continue Game, Restart, New Game and the Settings icon">
+  <img src="store/screenshots/03-settings.png" width="190" alt="Global settings: vibration, language, About and Tip jar">
+  <img src="store/screenshots/06-new-game.png" width="190" alt="New Game with starting life tiles and player layouts for two to six players">
   <img src="store/screenshots/04-menu-ja.png" width="190" alt="Game menu in Japanese">
 </p>
 
 ## Features
 
-- Opens straight on the two-player table, ready to play.
+- Opens straight on the table, ready to play.
+- Two to six players, with several layouts to choose from: every player reads their field from their own side.
 - Tap the left or right side of your field to lose or gain 1 life, or hold to change it by 10 at a time.
 - The total of your last changes is shown above the life, for example −7 after an attack.
 - A short vibration confirms each change. You can turn it off in Settings.
 - The game is saved, so you can close the app and continue later.
-- Each half of the table has fixed colours: white at the top, black at the bottom.
-- Open the menu from the middle of the table to restart or go to Settings. Choose starting life 20, 30, 40 or
-  use the pencil to enter any custom value. Changing it during a game asks you to confirm a restart.
+- With two players the fields are white and black; larger tables are white with black lines.
+- Open the menu from the middle of the table to continue, restart with the same configuration, or configure a New Game.
+- New Game starts with your current configuration. Choose starting life 20, 30, 40 or use the pencil for a value
+  from 1 to 9999. The pencil opens an editor: Save updates the configuration, Back cancels the entry.
+  Nothing changes in the active game until you choose Start Game; going back cancels your choices. Replacing a game
+  with changed life totals asks for confirmation.
+- The gear in the menu opens Settings: vibration, language, About and Tip jar. Preferences apply immediately,
+  including to the current game.
 - 63 languages. The app follows the phone's language, or you can choose one in Settings.
 - Fully offline. No account, ads, tracking or permissions.
 
-Three- and four-player games and game history are planned.
+Game history is planned.
 
 ## Install
 

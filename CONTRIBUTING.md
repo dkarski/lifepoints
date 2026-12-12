@@ -26,11 +26,13 @@ python3 scripts/launcher_icon.py check   # themed icon: the monochrome layer mus
 ```
 
 UI checks on a connected Kompakt run in a separate `.test` app, so the game and settings in the `.debug` and store
-builds stay untouched. Remove it afterwards with `adb uninstall dev.dkarski.lifepoints.test`.
+builds stay untouched. Use an exclusively available device for UI checks; the script aborts if another app is
+foreground. Remove it afterwards with `adb uninstall dev.dkarski.lifepoints.test`.
 
 ```sh
 ./gradlew :app:installDebug -PtestInstall
-python3 scripts/uitest.py smoke                    # every shared screen opens, arrow and system Back return
+python3 scripts/uitest.py flow                     # focused game/configuration and custom editor check
+python3 scripts/uitest.py smoke                    # shared screens; run when the shared shell changes
 python3 scripts/upgrade_test.py v1.2.1             # update over an older version keeps the settings and the game
 DEBUG_APP_ID=dev.dkarski.lifepoints.test scripts/l10n_shots.sh pl fa   # screenshots per language, .test only
 ./gradlew :app:assembleMinifiedTest                # release-mode (R8) build of the .test app

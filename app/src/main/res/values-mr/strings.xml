@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">लवकरच</string>
     <string name="settings_title">सेटिंग्ज</string>
     <string name="home_unit_life">लाइफ</string>
     <string name="home_custom_edit">सुरुवातीची लाइफ टाका</string>
     <string name="custom_life">स्वतःची सुरुवातीची लाइफ</string>
     <string name="custom_life_value">स्वतःची सुरुवातीची लाइफ: %1$d</string>
-    <string name="home_unit_players">खेळाडू</string>
     <string name="player_name">खेळाडू %1$d</string>
     <string name="counter_increase">%1$s ची लाइफ वाढवा</string>
     <string name="counter_decrease">%1$s ची लाइफ कमी करा</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">लाइफ पुन्हा %1$d होईल.</string>
     <string name="cancel">रद्द करा</string>
     <string name="settings_contact_tap_email">ईमेल लिहिण्यासाठी टॅप करा</string>
-    <string name="settings_contact_tap_copy">कॉपी करण्यासाठी टॅप करा</string>
     <string name="settings_vibration">व्हायब्रेशन</string>
-    <string name="coming_soon_title">लवकरच येत आहे</string>
-    <string name="coming_soon_body">हे वैशिष्ट्य तयार होत आहे.</string>
-    <string name="coming_soon_feedback_prompt">काही कल्पना किंवा अभिप्राय आहे? ऐकायला आवडेल.</string>
-    <string name="coming_soon_contact">डेव्हलपरशी संपर्क साधा</string>
-    <string name="coming_soon_no_email_app">ईमेल ॲप सापडले नाही. या पत्त्यावर लिहा:</string>
-    <string name="coming_soon_copy">ईमेल कॉपी करा</string>
     <string name="coming_soon_copied">ईमेल कॉपी झाला</string>
     <string name="feedback_body">नमस्कार! माझा अभिप्राय:\n\n</string>
     <string name="settings_about">ॲपबद्दल</string>
-    <string name="settings_section_app">अ‍ॅप</string>
     <string name="back">मागे</string>
     <string name="settings_language">भाषा</string>
     <string name="language_system_default">सिस्टमची भाषा</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">रनटाइम लायब्ररी</string>
     <string name="legal_notes">Lifepoints हे स्वतंत्र ॲप आहे. ते कोणत्याही ट्रेडिंग कार्ड गेम प्रकाशकाशी संबंधित किंवा त्यांनी मान्य केलेले नाही आणि त्यात तृतीय पक्षाचे ट्रेडमार्क नाहीत.</string>
     <string name="tip_jar_text">Lifepoints आवडले? Ko-fi वर टिप देण्यासाठी दुसऱ्या फोनने कोड स्कॅन करा. टिप ऐच्छिक आहे आणि काहीही अनलॉक करत नाही.</string>
-    <string name="feature_players_3">3 खेळाडू</string>
-    <string name="feature_players_4">4 खेळाडू</string>
+    <string name="new_game">नवीन खेळ</string>
+    <string name="start_game">खेळ सुरू करा</string>
+    <string name="starting_life">सुरुवातीचे जीवन</string>
+    <string name="custom_life_range">1 ते 9999 मधील संख्या लिहा.</string>
+    <string name="custom_life_error">1 ते 9999 मधील वैध संख्या लिहा.</string>
+    <string name="new_game_question">नवीन खेळ सुरू करायचा?</string>
+    <string name="new_game_body">सध्याच्या खेळाऐवजी हा खेळ सुरू होईल. प्रत्येक खेळाडूचे सुरुवातीचे जीवन: %1$d.</string>
+    <string name="layouts_more">आणखी</string>
+    <string name="layout_empty_bottom_left">रिकामी जागा: खाली डावीकडे.</string>
+    <string name="layout_empty_bottom_right">रिकामी जागा: खाली उजवीकडे.</string>
+    <string name="layout_empty_top_left">रिकामी जागा: वर डावीकडे.</string>
+    <string name="layout_empty_top_right">रिकामी जागा: वर उजवीकडे.</string>
+    <string name="layouts_title">मांडण्या</string>
+    <string name="layout_description">खेळाडू: %1$d. खाली: %2$d, डावीकडे: %3$d, वर: %4$d, उजवीकडे: %5$d.</string>
+    <string name="save_custom">जतन करा</string>
 </resources>

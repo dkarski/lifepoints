@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Hivi karibuni</string>
     <string name="settings_title">Mipangilio</string>
     <string name="home_unit_life">maisha</string>
     <string name="home_custom_edit">Weka maisha ya kuanzia</string>
     <string name="custom_life">Maisha ya kuanzia maalum</string>
     <string name="custom_life_value">Maisha ya kuanzia maalum: %1$d</string>
-    <string name="home_unit_players">wachezaji</string>
     <string name="player_name">Mchezaji %1$d</string>
     <string name="counter_increase">Ongeza maisha ya %1$s</string>
     <string name="counter_decrease">Punguza maisha ya %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Maisha yanarudi kuwa %1$d.</string>
     <string name="cancel">Ghairi</string>
     <string name="settings_contact_tap_email">Gusa ili kuandika barua pepe</string>
-    <string name="settings_contact_tap_copy">Gusa ili kunakili</string>
     <string name="settings_vibration">Mtetemo</string>
-    <string name="coming_soon_title">Inakuja hivi karibuni</string>
-    <string name="coming_soon_body">Kipengele hiki kinatengenezwa.</string>
-    <string name="coming_soon_feedback_prompt">Una wazo au maoni? Ningependa kuyasikia.</string>
-    <string name="coming_soon_contact">Wasiliana na msanidi</string>
-    <string name="coming_soon_no_email_app">Hakuna programu ya barua pepe. Andika kwa:</string>
-    <string name="coming_soon_copy">Nakili barua pepe</string>
     <string name="coming_soon_copied">Barua pepe imenakiliwa</string>
     <string name="feedback_body">Habari! Maoni yangu:\n\n</string>
     <string name="settings_about">Kuhusu</string>
-    <string name="settings_section_app">Programu</string>
     <string name="back">Rudi</string>
     <string name="settings_language">Lugha</string>
     <string name="language_system_default">Lugha ya mfumo</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Maktaba za utekelezaji</string>
     <string name="legal_notes">Lifepoints ni programu huru. Haihusiani na wala haiungwi mkono na mchapishaji yeyote wa michezo ya kadi za kukusanya na haina chapa za biashara za wengine.</string>
     <string name="tip_jar_text">Unapenda Lifepoints? Changanua msimbo kwa simu nyingine ili kuacha bakshishi kwenye Ko-fi. Bakshishi ni ya hiari na haifungui chochote.</string>
-    <string name="feature_players_3">Wachezaji 3</string>
-    <string name="feature_players_4">Wachezaji 4</string>
+    <string name="new_game">Mchezo Mpya</string>
+    <string name="start_game">Anza Mchezo</string>
+    <string name="starting_life">Maisha ya kuanzia</string>
+    <string name="custom_life_range">Weka nambari kuanzia 1 hadi 9999.</string>
+    <string name="custom_life_error">Weka nambari halali kuanzia 1 hadi 9999.</string>
+    <string name="new_game_question">Uanze mchezo mpya?</string>
+    <string name="new_game_body">Hii itachukua nafasi ya mchezo wa sasa. Kila mchezaji huanza na maisha %1$d.</string>
+    <string name="layouts_more">Zaidi</string>
+    <string name="layout_empty_bottom_left">Nafasi tupu: chini kushoto.</string>
+    <string name="layout_empty_bottom_right">Nafasi tupu: chini kulia.</string>
+    <string name="layout_empty_top_left">Nafasi tupu: juu kushoto.</string>
+    <string name="layout_empty_top_right">Nafasi tupu: juu kulia.</string>
+    <string name="layouts_title">Mipangilio</string>
+    <string name="layout_description">Wachezaji: %1$d. Chini: %2$d, kushoto: %3$d, juu: %4$d, kulia: %5$d.</string>
+    <string name="save_custom">Hifadhi</string>
 </resources>

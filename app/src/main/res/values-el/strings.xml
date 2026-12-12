@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Σύντομα</string>
     <string name="settings_title">Ρυθμίσεις</string>
     <string name="home_unit_life">ζωές</string>
     <string name="home_custom_edit">Εισαγάγετε αρχικές ζωές</string>
     <string name="custom_life">Προσαρμοσμένες αρχικές ζωές</string>
     <string name="custom_life_value">Προσαρμοσμένες αρχικές ζωές: %1$d</string>
-    <string name="home_unit_players">παίκτες</string>
     <string name="player_name">Παίκτης %1$d</string>
     <string name="counter_increase">Αύξηση ζωών: %1$s</string>
     <string name="counter_decrease">Μείωση ζωών: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Οι ζωές επιστρέφουν στο %1$d.</string>
     <string name="cancel">Ακύρωση</string>
     <string name="settings_contact_tap_email">Πατήστε για να γράψετε email</string>
-    <string name="settings_contact_tap_copy">Πατήστε για αντιγραφή</string>
     <string name="settings_vibration">Δόνηση</string>
-    <string name="coming_soon_title">Έρχεται σύντομα</string>
-    <string name="coming_soon_body">Αυτή η λειτουργία βρίσκεται υπό ανάπτυξη.</string>
-    <string name="coming_soon_feedback_prompt">Έχετε μια ιδέα ή σχόλιο; Θα χαρώ να το ακούσω.</string>
-    <string name="coming_soon_contact">Επικοινωνία με τον δημιουργό</string>
-    <string name="coming_soon_no_email_app">Δεν βρέθηκε εφαρμογή email. Γράψτε στο:</string>
-    <string name="coming_soon_copy">Αντιγραφή email</string>
     <string name="coming_soon_copied">Το email αντιγράφηκε</string>
     <string name="feedback_body">Γεια! Τα σχόλιά μου:\n\n</string>
     <string name="settings_about">Πληροφορίες</string>
-    <string name="settings_section_app">Εφαρμογή</string>
     <string name="back">Πίσω</string>
     <string name="settings_language">Γλώσσα</string>
     <string name="language_system_default">Γλώσσα συστήματος</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Βιβλιοθήκες χρόνου εκτέλεσης</string>
     <string name="legal_notes">Το Lifepoints είναι ανεξάρτητη εφαρμογή. Δεν συνδέεται ούτε εγκρίνεται από κανέναν εκδότη συλλεκτικών παιχνιδιών καρτών και δεν περιέχει εμπορικά σήματα τρίτων.</string>
     <string name="tip_jar_text">Σας αρέσει το Lifepoints; Σαρώστε τον κωδικό με άλλο τηλέφωνο για να αφήσετε φιλοδώρημα στο Ko-fi. Τα φιλοδωρήματα είναι προαιρετικά και δεν ξεκλειδώνουν τίποτα.</string>
-    <string name="feature_players_3">3 παίκτες</string>
-    <string name="feature_players_4">4 παίκτες</string>
+    <string name="new_game">Νέο παιχνίδι</string>
+    <string name="start_game">Έναρξη παιχνιδιού</string>
+    <string name="starting_life">Αρχικές ζωές</string>
+    <string name="custom_life_range">Εισαγάγετε έναν αριθμό από 1 έως 9999.</string>
+    <string name="custom_life_error">Εισαγάγετε έναν έγκυρο αριθμό από 1 έως 9999.</string>
+    <string name="new_game_question">Έναρξη νέου παιχνιδιού;</string>
+    <string name="new_game_body">Αυτό θα αντικαταστήσει το τρέχον παιχνίδι. Αρχικές ζωές κάθε παίκτη: %1$d.</string>
+    <string name="layouts_more">Άλλα</string>
+    <string name="layout_empty_bottom_left">Κενή θέση: κάτω αριστερά.</string>
+    <string name="layout_empty_bottom_right">Κενή θέση: κάτω δεξιά.</string>
+    <string name="layout_empty_top_left">Κενή θέση: πάνω αριστερά.</string>
+    <string name="layout_empty_top_right">Κενή θέση: πάνω δεξιά.</string>
+    <string name="layouts_title">Διατάξεις</string>
+    <string name="layout_description">Παίκτες: %1$d. Κάτω: %2$d, αριστερά: %3$d, πάνω: %4$d, δεξιά: %5$d.</string>
+    <string name="save_custom">Αποθήκευση</string>
 </resources>

@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Uskoro</string>
     <string name="settings_title">Postavke</string>
     <string name="home_unit_life">života</string>
     <string name="home_custom_edit">Unesi početne živote</string>
     <string name="custom_life">Vlastiti početni životi</string>
     <string name="custom_life_value">Vlastiti početni životi: %1$d</string>
-    <string name="home_unit_players">igrača</string>
     <string name="player_name">Igrač %1$d</string>
     <string name="counter_increase">Povećaj živote: %1$s</string>
     <string name="counter_decrease">Smanji živote: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Životi se vraćaju na %1$d.</string>
     <string name="cancel">Odustani</string>
     <string name="settings_contact_tap_email">Dodirni za pisanje e-pošte</string>
-    <string name="settings_contact_tap_copy">Dodirni za kopiranje</string>
     <string name="settings_vibration">Vibracija</string>
-    <string name="coming_soon_title">Uskoro</string>
-    <string name="coming_soon_body">Ova je značajka u izradi.</string>
-    <string name="coming_soon_feedback_prompt">Imaš ideju ili povratnu informaciju? Rado ću je čuti.</string>
-    <string name="coming_soon_contact">Piši programeru</string>
-    <string name="coming_soon_no_email_app">Nije pronađena aplikacija za e-poštu. Piši na:</string>
-    <string name="coming_soon_copy">Kopiraj e-poštu</string>
     <string name="coming_soon_copied">E-pošta kopirana</string>
     <string name="feedback_body">Bok! Moja povratna informacija:\n\n</string>
     <string name="settings_about">O aplikaciji</string>
-    <string name="settings_section_app">Aplikacija</string>
     <string name="back">Natrag</string>
     <string name="settings_language">Jezik</string>
     <string name="language_system_default">Jezik sustava</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Biblioteke za izvođenje</string>
     <string name="legal_notes">Lifepoints je neovisna aplikacija. Nije povezana s nijednim izdavačem kolekcionarskih kartaških igara niti je oni podržavaju i ne sadrži tuđe zaštitne znakove.</string>
     <string name="tip_jar_text">Sviđa ti se Lifepoints? Skeniraj kôd drugim telefonom i ostavi napojnicu na Ko-fiju. Napojnice su dobrovoljne i ništa ne otključavaju.</string>
-    <string name="feature_players_3">3 igrača</string>
-    <string name="feature_players_4">4 igrača</string>
+    <string name="new_game">Nova igra</string>
+    <string name="start_game">Započni igru</string>
+    <string name="starting_life">Početni životi</string>
+    <string name="custom_life_range">Unesi broj od 1 do 9999.</string>
+    <string name="custom_life_error">Unesi valjan broj od 1 do 9999.</string>
+    <string name="new_game_question">Započeti novu igru?</string>
+    <string name="new_game_body">Ovo će zamijeniti trenutačnu igru. Svaki igrač započinje s ovim brojem života: %1$d.</string>
+    <string name="layouts_more">Više</string>
+    <string name="layout_empty_bottom_left">Prazno mjesto: dolje lijevo.</string>
+    <string name="layout_empty_bottom_right">Prazno mjesto: dolje desno.</string>
+    <string name="layout_empty_top_left">Prazno mjesto: gore lijevo.</string>
+    <string name="layout_empty_top_right">Prazno mjesto: gore desno.</string>
+    <string name="layouts_title">Rasporedi</string>
+    <string name="layout_description">Igrači: %1$d. Dolje: %2$d, lijevo: %3$d, gore: %4$d, desno: %5$d.</string>
+    <string name="save_custom">Spremi</string>
 </resources>

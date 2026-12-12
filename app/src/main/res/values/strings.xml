@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">Lifepoints</string>
-    <string name="soon">Soon</string>
 
     <string name="settings_title">Settings</string>
 
@@ -12,7 +11,6 @@
     <string name="custom_life">Custom starting life</string>
     <!-- Screen reader label of the pencil tile once a value is set. %1$d: the value. -->
     <string name="custom_life_value">Custom starting life: %1$d</string>
-    <string name="home_unit_players">players</string>
 
     <string name="player_name">Player %1$d</string>
     <string name="counter_increase">Increase life of %1$s</string>
@@ -38,23 +36,14 @@
     <string name="restart_body">Life totals go back to %1$d.</string>
     <string name="cancel">Cancel</string>
     <string name="settings_contact_tap_email">Tap to write an email</string>
-    <string name="settings_contact_tap_copy">Tap to copy</string>
     <!-- Settings switch: vibration on life changes. -->
     <string name="settings_vibration">Vibration</string>
 
-    <string name="coming_soon_title">Coming soon</string>
-    <string name="coming_soon_body">This feature is in development.</string>
-    <string name="coming_soon_feedback_prompt">Have an idea or feedback? I\'d love to hear from you.</string>
-    <string name="coming_soon_contact">Contact developer</string>
-    <string name="coming_soon_no_email_app">No email app found. Write to:</string>
-    <string name="coming_soon_copy">Copy email</string>
     <string name="coming_soon_copied">Email copied</string>
     <string name="feedback_body">Hi! My feedback:\n\n</string>
 
     <!-- Settings and About & Support -->
     <string name="settings_about">About</string>
-    <!-- Settings section heading above vibration, language, about and tip jar. -->
-    <string name="settings_section_app">App</string>
     <string name="back">Back</string>
 
     <!-- Settings > Language. Language names in the list are shown in their own language and are not translated. -->
@@ -97,6 +86,26 @@
     <string name="runtime_libraries">Runtime libraries</string>
     <string name="legal_notes">Lifepoints is an independent app. It is not affiliated with or endorsed by any trading card game publisher and contains no third-party trademarks.</string>
     <string name="tip_jar_text">Enjoying Lifepoints? Scan the code with another phone to leave a tip on Ko-fi. Tips are voluntary and unlock nothing.</string>
-    <string name="feature_players_3">3 players</string>
-    <string name="feature_players_4">4 players</string>
+
+    <!-- New Game edits an unsaved draft; Restart always keeps the active configuration. -->
+    <string name="new_game">New Game</string>
+    <string name="start_game">Start Game</string>
+    <string name="starting_life">Starting life</string>
+    <string name="custom_life_range">Enter a number from 1 to 9999.</string>
+    <string name="custom_life_error">Enter a valid number from 1 to 9999.</string>
+    <string name="new_game_question">Start a new game?</string>
+    <string name="new_game_body">This replaces the current game. Each player starts with %1$d life.</string>
+    <!-- In the cell after the table miniatures, opens all layouts. Keep very short. -->
+    <string name="layouts_more">More</string>
+    <!-- Added to layout_description: the corner of the phone where nobody sits. -->
+    <string name="layout_empty_bottom_left">Empty place: bottom left.</string>
+    <string name="layout_empty_bottom_right">Empty place: bottom right.</string>
+    <string name="layout_empty_top_left">Empty place: top left.</string>
+    <string name="layout_empty_top_right">Empty place: top right.</string>
+    <!-- Title of the screen with all layouts. -->
+    <string name="layouts_title">Layouts</string>
+    <!-- Screen reader label of a table miniature. %1$d: number of players; then how many of them sit at the bottom,
+         left, top and right edge of the phone (0 is possible). -->
+    <string name="layout_description">Players: %1$d. Bottom: %2$d, left: %3$d, top: %4$d, right: %5$d.</string>
+    <string name="save_custom">Save</string>
 </resources>

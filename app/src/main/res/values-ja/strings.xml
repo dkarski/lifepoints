@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">近日公開</string>
     <string name="settings_title">設定</string>
     <string name="home_unit_life">ライフ</string>
     <string name="home_custom_edit">初期ライフを入力</string>
     <string name="custom_life">カスタム初期ライフ</string>
     <string name="custom_life_value">カスタム初期ライフ：%1$d</string>
-    <string name="home_unit_players">人</string>
     <string name="player_name">プレイヤー%1$d</string>
     <string name="counter_increase">%1$sのライフを増やす</string>
     <string name="counter_decrease">%1$sのライフを減らす</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">ライフは %1$d に戻ります。</string>
     <string name="cancel">キャンセル</string>
     <string name="settings_contact_tap_email">タップしてメールを書く</string>
-    <string name="settings_contact_tap_copy">タップしてコピー</string>
     <string name="settings_vibration">バイブレーション</string>
-    <string name="coming_soon_title">近日公開</string>
-    <string name="coming_soon_body">この機能は開発中です。</string>
-    <string name="coming_soon_feedback_prompt">アイデアやご意見はありますか？ぜひお聞かせください。</string>
-    <string name="coming_soon_contact">開発者に連絡</string>
-    <string name="coming_soon_no_email_app">メールアプリが見つかりません。宛先：</string>
-    <string name="coming_soon_copy">メールアドレスをコピー</string>
     <string name="coming_soon_copied">メールアドレスをコピーしました</string>
     <string name="feedback_body">こんにちは！ご意見：\n\n</string>
     <string name="settings_about">このアプリについて</string>
-    <string name="settings_section_app">アプリ</string>
     <string name="back">戻る</string>
     <string name="settings_language">言語</string>
     <string name="language_system_default">システムのデフォルト</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">ランタイムライブラリ</string>
     <string name="legal_notes">Lifepoints は独立したアプリです。トレーディングカードゲームの発行元とは一切関係がなく、承認も受けておらず、第三者の商標も含みません。</string>
     <string name="tip_jar_text">Lifepoints を気に入りましたか？別のスマートフォンでコードを読み取ると、Ko-fi でチップを送れます。チップは任意で、何も解除されません。</string>
-    <string name="feature_players_3">3人</string>
-    <string name="feature_players_4">4人</string>
+    <string name="new_game">新しいゲーム</string>
+    <string name="start_game">ゲーム開始</string>
+    <string name="starting_life">初期ライフ</string>
+    <string name="custom_life_range">1～9999の数値を入力してください。</string>
+    <string name="custom_life_error">1～9999の有効な数値を入力してください。</string>
+    <string name="new_game_question">新しいゲームを開始しますか？</string>
+    <string name="new_game_body">現在のゲームは置き換えられます。各プレイヤーはライフ%1$dで開始します。</string>
+    <string name="layouts_more">その他</string>
+    <string name="layout_empty_bottom_left">空き位置: 左下。</string>
+    <string name="layout_empty_bottom_right">空き位置: 右下。</string>
+    <string name="layout_empty_top_left">空き位置: 左上。</string>
+    <string name="layout_empty_top_right">空き位置: 右上。</string>
+    <string name="layouts_title">配置</string>
+    <string name="layout_description">プレイヤー: %1$d。下: %2$d、左: %3$d、上: %4$d、右: %5$d。</string>
+    <string name="save_custom">保存</string>
 </resources>

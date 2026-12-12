@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Akan datang</string>
     <string name="settings_title">Tetapan</string>
     <string name="home_unit_life">nyawa</string>
     <string name="home_custom_edit">Masukkan nyawa permulaan</string>
     <string name="custom_life">Nyawa permulaan tersuai</string>
     <string name="custom_life_value">Nyawa permulaan tersuai: %1$d</string>
-    <string name="home_unit_players">pemain</string>
     <string name="player_name">Pemain %1$d</string>
     <string name="counter_increase">Tambah nyawa %1$s</string>
     <string name="counter_decrease">Kurangkan nyawa %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Nyawa kembali kepada %1$d.</string>
     <string name="cancel">Batal</string>
     <string name="settings_contact_tap_email">Ketik untuk menulis e-mel</string>
-    <string name="settings_contact_tap_copy">Ketik untuk menyalin</string>
     <string name="settings_vibration">Getaran</string>
-    <string name="coming_soon_title">Akan datang</string>
-    <string name="coming_soon_body">Ciri ini sedang dibangunkan.</string>
-    <string name="coming_soon_feedback_prompt">Ada idea atau maklum balas? Saya ingin mendengarnya.</string>
-    <string name="coming_soon_contact">Hubungi pembangun</string>
-    <string name="coming_soon_no_email_app">Tiada aplikasi e-mel ditemui. Tulis kepada:</string>
-    <string name="coming_soon_copy">Salin e-mel</string>
     <string name="coming_soon_copied">E-mel disalin</string>
     <string name="feedback_body">Hai! Maklum balas saya:\n\n</string>
     <string name="settings_about">Perihal</string>
-    <string name="settings_section_app">Aplikasi</string>
     <string name="back">Kembali</string>
     <string name="settings_language">Bahasa</string>
     <string name="language_system_default">Lalai sistem</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Pustaka masa jalan</string>
     <string name="legal_notes">Lifepoints ialah aplikasi bebas. Ia tidak bergabung dengan atau disokong oleh mana-mana penerbit permainan kad dagangan dan tidak mengandungi tanda dagangan pihak ketiga.</string>
     <string name="tip_jar_text">Suka Lifepoints? Imbas kod dengan telefon lain untuk memberi tip di Ko-fi. Tip adalah sukarela dan tidak membuka apa-apa.</string>
-    <string name="feature_players_3">3 pemain</string>
-    <string name="feature_players_4">4 pemain</string>
+    <string name="new_game">Permainan Baharu</string>
+    <string name="start_game">Mula Permainan</string>
+    <string name="starting_life">Nyawa permulaan</string>
+    <string name="custom_life_range">Masukkan nombor dari 1 hingga 9999.</string>
+    <string name="custom_life_error">Masukkan nombor yang sah dari 1 hingga 9999.</string>
+    <string name="new_game_question">Mulakan permainan baharu?</string>
+    <string name="new_game_body">Ini menggantikan permainan semasa. Setiap pemain bermula dengan %1$d nyawa.</string>
+    <string name="layouts_more">Lagi</string>
+    <string name="layout_empty_bottom_left">Tempat kosong: bawah kiri.</string>
+    <string name="layout_empty_bottom_right">Tempat kosong: bawah kanan.</string>
+    <string name="layout_empty_top_left">Tempat kosong: atas kiri.</string>
+    <string name="layout_empty_top_right">Tempat kosong: atas kanan.</string>
+    <string name="layouts_title">Susun atur</string>
+    <string name="layout_description">Pemain: %1$d. Bawah: %2$d, kiri: %3$d, atas: %4$d, kanan: %5$d.</string>
+    <string name="save_custom">Simpan</string>
 </resources>

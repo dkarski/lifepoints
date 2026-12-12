@@ -3,19 +3,14 @@ package dev.dkarski.tcglivecounter.ui
 import androidx.annotation.DrawableRes
 import com.mudita.mmd.components.switcher.SwitchMMD
 import androidx.compose.foundation.selection.toggleable
-import androidx.compose.ui.platform.LocalFocusManager
-import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.padding
@@ -31,7 +26,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.text.TextMMD
@@ -42,7 +36,7 @@ import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 /** Rows of every list. MMD draws 65 to 80 dp; 64 dp shows one more row per E Ink page. */
 val ListRowHeight = 64.dp
 
-/** Common settings. App-specific controls precede the App section; actions stay below the scroll area. */
+/** Global preferences apply immediately and never modify the active game. */
 @Composable
 fun SettingsScreen(
     vibration: Boolean,
@@ -52,26 +46,14 @@ fun SettingsScreen(
     onAbout: () -> Unit,
     onTipJar: (() -> Unit)?,
     contentPadding: PaddingValues = PaddingValues(),
-    appSettings: (@Composable () -> Unit)? = null,
-    bottomAction: (@Composable () -> Unit)? = null,
 ) {
-    val focusManager = LocalFocusManager.current
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
         Column(
             modifier = Modifier
                 .weight(1f)
                 .verticalScroll(rememberScrollState())
-                // Tapping empty space ends editing of the domain fields.
-                .pointerInput(Unit) { detectTapGestures { focusManager.clearFocus() } }
                 .padding(start = 16.dp),
         ) {
-            appSettings?.let { content ->
-                content()
-                // Lifepoints: 16 dp instead of the template's 32 dp, so the whole list fits without scrolling (UI_DECISIONS).
-                Spacer(Modifier.height(16.dp))
-                SettingsSection(stringResource(R.string.settings_section_app)) // a heading only when there is another group
-                DottedDivider()
-            }
             // The one switch first, then rows that open screens, so the list reads as one block of chevrons.
             SettingsSwitchRow(stringResource(R.string.settings_vibration), checked = vibration, onCheckedChange = onVibrationChange)
             DottedDivider()
@@ -84,7 +66,6 @@ fun SettingsScreen(
                 DottedDivider()
             }
         }
-        bottomAction?.invoke()
     }
 }
 
@@ -109,13 +90,6 @@ fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange: (Boolean
         // The row handles the toggle (bigger touch area, one semantics node).
         SwitchMMD(checked = checked, onCheckedChange = null)
     }
-}
-
-/** Section heading (like "System" / "Information" in the system Settings). */
-@Composable
-fun SettingsSection(text: String) {
-    TextMMD(text = text, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-    Spacer(Modifier.height(8.dp))
 }
 
 @Composable

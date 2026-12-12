@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Netrukus</string>
     <string name="settings_title">Nustatymai</string>
     <string name="home_unit_life">gyvybių</string>
     <string name="home_custom_edit">Įveskite pradines gyvybes</string>
     <string name="custom_life">Savos pradinės gyvybės</string>
     <string name="custom_life_value">Savos pradinės gyvybės: %1$d</string>
-    <string name="home_unit_players">žaidėjai</string>
     <string name="player_name">Žaidėjas %1$d</string>
     <string name="counter_increase">Padidinti gyvybes: %1$s</string>
     <string name="counter_decrease">Sumažinti gyvybes: %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Gyvybės grįš į %1$d.</string>
     <string name="cancel">Atšaukti</string>
     <string name="settings_contact_tap_email">Palieskite, kad parašytumėte el. laišką</string>
-    <string name="settings_contact_tap_copy">Palieskite, kad nukopijuotumėte</string>
     <string name="settings_vibration">Vibracija</string>
-    <string name="coming_soon_title">Netrukus</string>
-    <string name="coming_soon_body">Ši funkcija kuriama.</string>
-    <string name="coming_soon_feedback_prompt">Turite idėją ar atsiliepimą? Mielai išklausysiu.</string>
-    <string name="coming_soon_contact">Susisiekti su kūrėju</string>
-    <string name="coming_soon_no_email_app">Nerasta el. pašto programėlė. Rašykite:</string>
-    <string name="coming_soon_copy">Kopijuoti el. paštą</string>
     <string name="coming_soon_copied">El. paštas nukopijuotas</string>
     <string name="feedback_body">Labas! Mano atsiliepimas:\n\n</string>
     <string name="settings_about">Apie</string>
-    <string name="settings_section_app">Programa</string>
     <string name="back">Atgal</string>
     <string name="settings_language">Kalba</string>
     <string name="language_system_default">Sistemos kalba</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Vykdymo bibliotekos</string>
     <string name="legal_notes">Lifepoints yra nepriklausoma programėlė. Ji nesusijusi su jokiu kolekcionuojamų kortų žaidimų leidėju, jų neremiama ir neturi trečiųjų šalių prekių ženklų.</string>
     <string name="tip_jar_text">Patinka Lifepoints? Nuskaitykite kodą kitu telefonu ir palikite arbatpinigių Ko-fi. Arbatpinigiai yra savanoriški ir nieko neatrakina.</string>
-    <string name="feature_players_3">3 žaidėjai</string>
-    <string name="feature_players_4">4 žaidėjai</string>
+    <string name="new_game">Naujas žaidimas</string>
+    <string name="start_game">Pradėti žaidimą</string>
+    <string name="starting_life">Pradiniai gyvybės taškai</string>
+    <string name="custom_life_range">Įvesk skaičių nuo 1 iki 9999.</string>
+    <string name="custom_life_error">Įvesk tinkamą skaičių nuo 1 iki 9999.</string>
+    <string name="new_game_question">Pradėti naują žaidimą?</string>
+    <string name="new_game_body">Tai pakeis dabartinį žaidimą. Kiekvieno žaidėjo pradinis gyvybės taškų skaičius: %1$d.</string>
+    <string name="layouts_more">Daugiau</string>
+    <string name="layout_empty_bottom_left">Tuščia vieta: apačioje kairėje.</string>
+    <string name="layout_empty_bottom_right">Tuščia vieta: apačioje dešinėje.</string>
+    <string name="layout_empty_top_left">Tuščia vieta: viršuje kairėje.</string>
+    <string name="layout_empty_top_right">Tuščia vieta: viršuje dešinėje.</string>
+    <string name="layouts_title">Išdėstymai</string>
+    <string name="layout_description">Žaidėjai: %1$d. Apačioje: %2$d, kairėje: %3$d, viršuje: %4$d, dešinėje: %5$d.</string>
+    <string name="save_custom">Išsaugoti</string>
 </resources>

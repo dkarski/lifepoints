@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Жақында</string>
     <string name="settings_title">Параметрлер</string>
     <string name="home_unit_life">өмір</string>
     <string name="home_custom_edit">Бастапқы өмірді енгізіңіз</string>
     <string name="custom_life">Өз бастапқы өмірі</string>
     <string name="custom_life_value">Өз бастапқы өмірі: %1$d</string>
-    <string name="home_unit_players">ойыншы</string>
     <string name="player_name">%1$d-ойыншы</string>
     <string name="counter_increase">%1$s: өмірді көбейту</string>
     <string name="counter_decrease">%1$s: өмірді азайту</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Өмір %1$d мәніне оралады.</string>
     <string name="cancel">Бас тарту</string>
     <string name="settings_contact_tap_email">Хат жазу үшін түртіңіз</string>
-    <string name="settings_contact_tap_copy">Көшіру үшін түртіңіз</string>
     <string name="settings_vibration">Діріл</string>
-    <string name="coming_soon_title">Жақында</string>
-    <string name="coming_soon_body">Бұл функция әзірленуде.</string>
-    <string name="coming_soon_feedback_prompt">Идеяңыз не пікіріңіз бар ма? Естуге қуаныштымын.</string>
-    <string name="coming_soon_contact">Әзірлеушіге жазу</string>
-    <string name="coming_soon_no_email_app">Пошта қолданбасы табылмады. Мына мекенжайға жазыңыз:</string>
-    <string name="coming_soon_copy">Мекенжайды көшіру</string>
     <string name="coming_soon_copied">Мекенжай көшірілді</string>
     <string name="feedback_body">Сәлеметсіз бе! Менің пікірім:\n\n</string>
     <string name="settings_about">Қолданба туралы</string>
-    <string name="settings_section_app">Қолданба</string>
     <string name="back">Артқа</string>
     <string name="settings_language">Тіл</string>
     <string name="language_system_default">Жүйе тілі</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Орындау кітапханалары</string>
     <string name="legal_notes">Lifepoints — тәуелсіз қолданба. Ол ешбір коллекциялық карта ойындары баспасымен байланысты емес, олар мақұлдамаған және үшінші тараптың сауда белгілерін қамтымайды.</string>
     <string name="tip_jar_text">Lifepoints ұнай ма? Ko-fi-да шайпұл қалдыру үшін кодты басқа телефонмен сканерлеңіз. Шайпұл ерікті және ештеңені ашпайды.</string>
-    <string name="feature_players_3">3 ойыншы</string>
-    <string name="feature_players_4">4 ойыншы</string>
+    <string name="new_game">Жаңа ойын</string>
+    <string name="start_game">Ойынды бастау</string>
+    <string name="starting_life">Бастапқы өмір</string>
+    <string name="custom_life_range">1 мен 9999 аралығындағы санды енгізіңіз.</string>
+    <string name="custom_life_error">1 мен 9999 аралығындағы жарамды санды енгізіңіз.</string>
+    <string name="new_game_question">Жаңа ойын басталсын ба?</string>
+    <string name="new_game_body">Бұл ағымдағы ойынды ауыстырады. Әр ойыншы %1$d өмірмен бастайды.</string>
+    <string name="layouts_more">Тағы</string>
+    <string name="layout_empty_bottom_left">Бос орын: төменгі сол жақ.</string>
+    <string name="layout_empty_bottom_right">Бос орын: төменгі оң жақ.</string>
+    <string name="layout_empty_top_left">Бос орын: жоғарғы сол жақ.</string>
+    <string name="layout_empty_top_right">Бос орын: жоғарғы оң жақ.</string>
+    <string name="layouts_title">Орналасулар</string>
+    <string name="layout_description">Ойыншылар: %1$d. Төменде: %2$d, сол жақта: %3$d, жоғарыда: %4$d, оң жақта: %5$d.</string>
+    <string name="save_custom">Сақтау</string>
 </resources>

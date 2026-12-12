@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">即将推出</string>
     <string name="settings_title">设置</string>
     <string name="home_unit_life">生命值</string>
     <string name="home_custom_edit">输入初始生命值</string>
     <string name="custom_life">自定义初始生命值</string>
     <string name="custom_life_value">自定义初始生命值：%1$d</string>
-    <string name="home_unit_players">名玩家</string>
     <string name="player_name">玩家 %1$d</string>
     <string name="counter_increase">增加%1$s的生命值</string>
     <string name="counter_decrease">减少%1$s的生命值</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">生命值将恢复为 %1$d。</string>
     <string name="cancel">取消</string>
     <string name="settings_contact_tap_email">点按即可写邮件</string>
-    <string name="settings_contact_tap_copy">点按即可复制</string>
     <string name="settings_vibration">振动</string>
-    <string name="coming_soon_title">即将推出</string>
-    <string name="coming_soon_body">此功能正在开发中。</string>
-    <string name="coming_soon_feedback_prompt">有想法或建议吗？很乐意听听。</string>
-    <string name="coming_soon_contact">联系开发者</string>
-    <string name="coming_soon_no_email_app">未找到邮件应用。请写信至：</string>
-    <string name="coming_soon_copy">复制邮箱</string>
     <string name="coming_soon_copied">邮箱已复制</string>
     <string name="feedback_body">你好！我的反馈：\n\n</string>
     <string name="settings_about">关于</string>
-    <string name="settings_section_app">应用</string>
     <string name="back">返回</string>
     <string name="settings_language">语言</string>
     <string name="language_system_default">跟随系统</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">运行时库</string>
     <string name="legal_notes">Lifepoints 是一款独立应用，与任何集换式卡牌游戏发行商均无关联，也未获其认可，且不包含任何第三方商标。</string>
     <string name="tip_jar_text">喜欢 Lifepoints 吗？用另一部手机扫描二维码，即可在 Ko-fi 上打赏。打赏完全自愿，不会解锁任何内容。</string>
-    <string name="feature_players_3">3 名玩家</string>
-    <string name="feature_players_4">4 名玩家</string>
+    <string name="new_game">新游戏</string>
+    <string name="start_game">开始游戏</string>
+    <string name="starting_life">初始生命值</string>
+    <string name="custom_life_range">请输入1到9999之间的数字。</string>
+    <string name="custom_life_error">请输入1到9999之间的有效数字。</string>
+    <string name="new_game_question">开始新游戏？</string>
+    <string name="new_game_body">这将替换当前游戏。每位玩家的初始生命值为%1$d。</string>
+    <string name="layouts_more">更多</string>
+    <string name="layout_empty_bottom_left">空位：左下。</string>
+    <string name="layout_empty_bottom_right">空位：右下。</string>
+    <string name="layout_empty_top_left">空位：左上。</string>
+    <string name="layout_empty_top_right">空位：右上。</string>
+    <string name="layouts_title">布局</string>
+    <string name="layout_description">玩家：%1$d。下方：%2$d，左侧：%3$d，上方：%4$d，右侧：%5$d。</string>
+    <string name="save_custom">保存</string>
 </resources>

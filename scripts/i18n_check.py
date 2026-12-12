@@ -28,7 +28,7 @@ SPECIAL = {"he": "iw", "id": "in", "zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant
 # These are the shared screens' labels; an app lists its own in scripts/i18n_short_labels.txt (one key per line,
 # "#" starts a comment), so this script stays the same in every app.
 SHORT_LABELS = {
-    "settings_title", "settings_vibration", "settings_section_app", "settings_language", "settings_about",
+    "settings_title", "settings_vibration", "settings_language", "settings_about",
     "language_system_default", "about_tip_jar", "back", "cancel",
 }
 APP_LABELS_FILE = ROOT / "scripts/i18n_short_labels.txt"

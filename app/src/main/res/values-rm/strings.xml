@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AI-generated translation, not yet reviewed by a native speaker. See docs/TRANSLATIONS.md. -->
 <resources>
-    <string name="soon">Prest</string>
     <string name="settings_title">Parameters</string>
     <string name="home_unit_life">vitas</string>
     <string name="home_custom_edit">Endatar las vitas da partenza</string>
     <string name="custom_life">Atgnas vitas da partenza</string>
     <string name="custom_life_value">Atgnas vitas da partenza: %1$d</string>
-    <string name="home_unit_players">giugaders</string>
     <string name="player_name">Giugader %1$d</string>
     <string name="counter_increase">Augmentar las vitas da %1$s</string>
     <string name="counter_decrease">Reducir las vitas da %1$s</string>
@@ -22,18 +19,10 @@
     <string name="restart_body">Las vitas turnan a %1$d.</string>
     <string name="cancel">Interrumper</string>
     <string name="settings_contact_tap_email">Tutgar per scriver in e-mail</string>
-    <string name="settings_contact_tap_copy">Tutgar per copiar</string>
     <string name="settings_vibration">Vibraziun</string>
-    <string name="coming_soon_title">Prest disponibel</string>
-    <string name="coming_soon_body">Questa funcziun è en svilup.</string>
-    <string name="coming_soon_feedback_prompt">Has ti ina idea u in resun? Jau fiss led da l\'udir.</string>
-    <string name="coming_soon_contact">Contactar il sviluppader</string>
-    <string name="coming_soon_no_email_app">Nagina app dad e-mail chattada. Scriva a:</string>
-    <string name="coming_soon_copy">Copiar l\'e-mail</string>
     <string name="coming_soon_copied">E-mail copià</string>
     <string name="feedback_body">Allegra! Mes resun:\n\n</string>
     <string name="settings_about">Davart</string>
-    <string name="settings_section_app">App</string>
     <string name="back">Enavos</string>
     <string name="settings_language">Lingua</string>
     <string name="language_system_default">Lingua dal sistem</string>
@@ -67,6 +56,19 @@
     <string name="runtime_libraries">Bibliotecas da runtime</string>
     <string name="legal_notes">Lifepoints è ina app independenta. Ella n\'è betg affiliada cun ni sustegnida d\'in editur da gieus da cartas da collecziun e na cuntegna naginas marcas da terzas persunas.</string>
     <string name="tip_jar_text">Ta plascha Lifepoints? Scanna il code cun in auter telefon per laschar in bunamaun sin Ko-fi. Ils bunamauns èn voluntaris e na deblocheschan nagut.</string>
-    <string name="feature_players_3">3 giugaders</string>
-    <string name="feature_players_4">4 giugaders</string>
+    <string name="new_game">Nov gieu</string>
+    <string name="start_game">Cumenzar il gieu</string>
+    <string name="starting_life">Vita iniziala</string>
+    <string name="custom_life_range">Endatescha in dumber dad 1 fin 9999.</string>
+    <string name="custom_life_error">Endatescha in dumber valid dad 1 fin 9999.</string>
+    <string name="new_game_question">Cumenzar in nov gieu?</string>
+    <string name="new_game_body">Quai remplazza il gieu actual. Puncts da vita inizials per mintga giugader: %1$d.</string>
+    <string name="layouts_more">Dapli</string>
+    <string name="layout_empty_bottom_left">Plazza vida: sutvart a sanestra.</string>
+    <string name="layout_empty_bottom_right">Plazza vida: sutvart a dretga.</string>
+    <string name="layout_empty_top_left">Plazza vida: sisum a sanestra.</string>
+    <string name="layout_empty_top_right">Plazza vida: sisum a dretga.</string>
+    <string name="layouts_title">Disposiziuns</string>
+    <string name="layout_description">Giugaders: %1$d. Sutvart: %2$d, a sanestra: %3$d, sisum: %4$d, a dretga: %5$d.</string>
+    <string name="save_custom">Memorisar</string>
 </resources>

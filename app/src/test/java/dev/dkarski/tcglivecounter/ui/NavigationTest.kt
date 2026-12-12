@@ -9,10 +9,13 @@ class NavigationTest {
         assertNull(Screen.Counter.parent())
         assertEquals(Screen.Counter, Screen.Menu.parent())
         assertEquals(Screen.Menu, Screen.Settings.parent())
+        assertEquals(Screen.Menu, Screen.NewGame.parent())
+        assertEquals(Screen.NewGame, Screen.Layouts.parent())
+        assertEquals(Screen.NewGame, Screen.CustomLife.parent())
     }
 
     @Test fun `settings screens return to settings`() {
-        listOf(Screen.ComingSoon, Screen.Language, Screen.About, Screen.TipJar).forEach { assertEquals(Screen.Settings, it.parent()) }
+        listOf(Screen.Language, Screen.About, Screen.TipJar).forEach { assertEquals(Screen.Settings, it.parent()) }
     }
 
     @Test fun `about pages return to about`() {

@@ -13,12 +13,12 @@ class GameStateTest {
     }
 
     @Test fun appliedChangeStopsAtTheLimits() {
-        val low = GameState(20, 2, listOf(GameState.MIN_LIFE + 4, 20))
+        val low = GameState(20, TableLayout.TwoOpposite, listOf(GameState.MIN_LIFE + 4, 20))
         assertEquals(-4, low.appliedChange(0, -10))
         assertEquals(GameState.MIN_LIFE, low.withLifeChange(0, -10).lives[0])
         val atMin = low.withLifeChange(0, -10)
         assertEquals(0, atMin.appliedChange(0, -1))
-        val high = GameState(20, 2, listOf(20, GameState.MAX_LIFE - 3))
+        val high = GameState(20, TableLayout.TwoOpposite, listOf(20, GameState.MAX_LIFE - 3))
         assertEquals(3, high.appliedChange(1, 10))
     }
 
