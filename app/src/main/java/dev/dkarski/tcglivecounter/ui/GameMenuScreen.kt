@@ -4,6 +4,7 @@ import androidx.annotation.StringRes
 import androidx.compose.ui.res.painterResource
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -62,7 +63,7 @@ fun GameMenuScreen(
             Spacer(Modifier.height(ButtonGap))
             MenuButton(R.string.new_game, filled = false, onClick = onNewGame)
         }
-        Box(modifier = Modifier.align(AbsoluteAlignment.TopRight).padding(8.dp).size(48.dp)
+        Box(modifier = Modifier.align(AbsoluteAlignment.TopRight).statusBarsPadding().padding(8.dp).size(48.dp)
             .clickable(onClick = onSettings, role = Role.Button, interactionSource = null, indication = null), contentAlignment = Alignment.Center) {
             Icon(painterResource(R.drawable.ic_settings), contentDescription = stringResource(R.string.settings_title), modifier = Modifier.size(28.dp))
         }
