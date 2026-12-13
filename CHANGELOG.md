@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/dkarski/lifepoints/compare/v1.3.0...v1.3.1) (2026-12-13)
+
+
+### Improvements
+
+* The app icon was refined to better match the native Mudita Kompakt icon style ([#41](https://github.com/dkarski/lifepoints/issues/41)) ([8bee27a](https://github.com/dkarski/lifepoints/commit/8bee27ad231258e8319b7da8a26e0a987cea0d24))
+
 ## [1.3.0](https://github.com/dkarski/lifepoints/compare/v1.2.1...v1.3.0) (2026-12-12)
 
 
