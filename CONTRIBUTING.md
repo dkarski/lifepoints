@@ -30,7 +30,8 @@ builds stay untouched. Use an exclusively available device for UI checks; the sc
 foreground. Remove it afterwards with `adb uninstall dev.dkarski.lifepoints.test`.
 
 ```sh
-./gradlew :app:installDebug -PtestInstall
+./gradlew :app:assembleDebug -PtestInstall
+adb -s "$ANDROID_SERIAL" install -r "$(python3 -c 'import json,pathlib; p=pathlib.Path("app/build/outputs/apk/debug/output-metadata.json"); print(p.parent / json.loads(p.read_text())["elements"][0]["outputFile"])')"
 python3 scripts/uitest.py flow                     # focused game/configuration and custom editor check
 python3 scripts/uitest.py smoke                    # shared screens; run when the shared shell changes
 python3 scripts/upgrade_test.py v1.2.1             # update over an older version keeps the settings and the game
@@ -149,3 +150,5 @@ release.keyPassword=...
 ## License
 
 By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).
+
+Device commands require the intended `ANDROID_SERIAL`. Read [device readiness](docs/DEVICE.md) before installation or UI checks; build first and install on that serial only.
