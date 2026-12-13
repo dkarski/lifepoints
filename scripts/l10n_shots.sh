@@ -70,7 +70,7 @@ for n in ET.fromstring(sys.stdin.read()).iter("node"):
 
 # Fresh app with the given language: a new 20-20 game on the counter.
 fresh() {
-  adb shell input keyevent KEYCODE_WAKEUP; adb shell wm dismiss-keyguard
+  python3 "$PROJECT_ROOT/scripts/kompakt_device.py" >/dev/null
   adb shell pm clear "$PKG" >/dev/null
   adb shell run-as "$PKG" mkdir -p shared_prefs
   printf '<?xml version="1.0" encoding="utf-8" standalone="yes" ?>\n<map>\n    <string name="language">%s</string>\n</map>\n' "$1" \
