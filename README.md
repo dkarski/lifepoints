@@ -8,7 +8,6 @@ Made for the [Mudita Kompakt](https://mudita.com/products/phones/mudita-kompakt/
   <img src="store/screenshots/02-menu.png" width="190" alt="Game menu with Continue Game, Restart, New Game and the Settings icon">
   <img src="store/screenshots/03-settings.png" width="190" alt="Global settings: vibration, language, About and Tip jar">
   <img src="store/screenshots/06-new-game.png" width="190" alt="New Game with starting life tiles and player layouts for two to six players">
-  <img src="store/screenshots/04-menu-ja.png" width="190" alt="Game menu in Japanese">
 </p>
 
 ## Features
