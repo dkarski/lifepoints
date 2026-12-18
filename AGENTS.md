@@ -22,8 +22,8 @@ E Ink 4.3" 800×480, no Google services). Real-device behaviour beats emulator b
 
 ## E Ink rules
 - Black and white only: no grey, also not for disabled states (draw them dotted, see `components/AppButton.kt`).
-  No gradients, no shadows (borders/dividers instead). A dark theme swaps black and white (`DarkColors` in
-  `ui/theme/AppTheme.kt`).
+  No gradients, no shadows (borders/dividers instead). Use the fixed AppColors scheme and local player palettes in
+  `ui/theme/AppTheme.kt`.
 - No animations, transitions, ripples, spinners or auto-refreshing content. Loading states are static.
 - Prefer paging/jump scrolling over smooth scrolling; avoid state changes that redraw the whole screen.
 - Do not intercept long-press Home (system screen refresh) or the control button (task manager).
@@ -57,6 +57,8 @@ Do not implement another wake/unlock fallback. The helper handles Android keygua
 selects one device, verifies the active window and captures screenshot evidence. Inspect the image or confirm a touch.
 Never change security settings or screen timeouts to make tests pass. Explicit restrictions on physical-device use
 still apply; an authorized install/review includes normal wake and dismissal. A real credential prompt needs the user.
+
+Follow [Ink Shared](CONTRIBUTING.md#ink-shared) for Gradle inputs, upgrades and rollback.
 
 ## Commands (run from the repo root)
 - `scripts/run.sh`: build debug, install on the connected device, launch.
