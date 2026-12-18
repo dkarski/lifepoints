@@ -39,7 +39,7 @@ import dev.dkarski.tcglivecounter.AboutHeader
 import dev.dkarski.tcglivecounter.AppConfig
 import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.ui.components.Illustration
-import dev.dkarski.tcglivecounter.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
