@@ -72,3 +72,11 @@ earlier design experiments are not a backlog.
 The README and changelog describe the current feature scope. Source details live in `ui/GameCounterScreen.kt`,
 `ui/theme/AppTheme.kt`, `data/LifeSeries.kt`, and `data/SettingsStore.kt`, under
 `app/src/main/java/dev/dkarski/tcglivecounter/`.
+
+## Shared dividers
+
+Ink UI replaces nine uses of the same dotted rule across Settings, Language and About
+with one maintained implementation. It reads the MMD outline and keeps the existing
+insets. The solid top bar rule and game controls stay local. The table uses opposite
+player palettes and swaps colours on press. The editor uses HeaderButton with a
+dotted disabled state. The generic AppButton has no callers here.

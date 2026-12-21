@@ -1,5 +1,7 @@
 # Contributing
 
+Set up [Ink Shared](#ink-shared) before running Gradle.
+
 Bug reports and ideas are welcome as [issues](https://github.com/dkarski/lifepoints/issues). For larger changes,
 open an issue first.
 
@@ -30,7 +32,8 @@ builds stay untouched. Use an exclusively available device for UI checks; the sc
 foreground. Remove it afterwards with `adb uninstall dev.dkarski.lifepoints.test`.
 
 ```sh
-./gradlew :app:installDebug -PtestInstall
+./gradlew :app:assembleDebug -PtestInstall
+adb -s "$ANDROID_SERIAL" install -r "$(python3 -c 'import json,pathlib; p=pathlib.Path("app/build/outputs/apk/debug/output-metadata.json"); print(p.parent / json.loads(p.read_text())["elements"][0]["outputFile"])')"
 python3 scripts/uitest.py flow                     # focused game/configuration and custom editor check
 python3 scripts/uitest.py smoke                    # shared screens; run when the shared shell changes
 python3 scripts/upgrade_test.py v1.2.1             # update over an older version keeps the settings and the game
@@ -149,3 +152,26 @@ release.keyPassword=...
 ## License
 
 By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).
+
+Device commands require the intended `ANDROID_SERIAL`. Read [device readiness](docs/DEVICE.md) before installation or UI checks; build first and install on that serial only.
+
+## Ink Shared
+
+Gradle downloads the Ink UI version in `gradle/libs.versions.toml` from the public
+[Ink Shared](https://github.com/dkarski/ink-shared) repository. No extra setup is needed. To test a locally
+built library, pass `-PinkUiRepo=<directory>`.
+
+For work on Ink UI sources, `./gradlew --include-build "$UI" :app:assembleDebug`
+uses the Ink Shared ui directory in place of the pinned artifact. Verify the pin without
+substitution. Change the version, affected imports and [runtime notices](docs/licenses/README.md)
+together. Revert that set together. Both 0.1.0 and 0.2.0 provide DottedDivider. Switching between them needs only
+the catalog pin and regenerated notices. Check Settings, Language and About, the two player
+palettes and the custom editor's disabled and enabled Save action. Run both flow and smoke
+with scripts/uitest.py on the disposable .test package.
+
+Ink Tools runs from the checkout. Before and after a delivery, run
+`python3 scripts/check-ink-tools.py` and compare `python3 scripts/store_shots.py --plan`.
+Stop if integrity fails. Update the manifest `scripts/ink_tools.lock.json` and the files
+it lists from one trusted delivery in a separate commit. Revert that commit to roll back.
+Keep game fixtures and scenes in `scripts/store_shots_config.py` and device operations in
+`scripts/uitest.py`. Tools and UI can be updated independently.

@@ -47,7 +47,7 @@ import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.tcglivecounter.R
 import dev.dkarski.tcglivecounter.data.AppLanguage
 import dev.dkarski.tcglivecounter.data.AppLanguages
-import dev.dkarski.tcglivecounter.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.tcglivecounter.ui.components.SecondaryLayout
 import dev.dkarski.tcglivecounter.ui.theme.AppTheme
 
